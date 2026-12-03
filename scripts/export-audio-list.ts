@@ -1,5 +1,6 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { courses, lessonsOf } from '../src/data/courses';
+import { verbSentences } from '../src/data/verbSentences';
 import { audioFile } from '../src/lib/audioFile';
 import { conjugate, spokenForm, tensesOf, verbNames } from '../src/lib/conjugation';
 import { phraseLessons, phraseTracks } from '../src/lib/phrases';
@@ -27,7 +28,10 @@ const entries = courses.flatMap((course) => {
     for (const sentence of word.sentences) texts.add(sentence.text);
   }
   for (const family of verbFamilies(course)) {
-    for (const verb of family.verbs) texts.add(spokenVerb(verb));
+    for (const verb of family.verbs) {
+      texts.add(spokenVerb(verb));
+      for (const sentence of verbSentences(course, verb.name)) texts.add(sentence.text);
+    }
   }
   for (const lesson of phraseTracks(course).flatMap(phraseLessons)) {
     for (const [target] of lesson.rule.examples) texts.add(target);

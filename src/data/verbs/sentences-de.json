@@ -1,0 +1,5353 @@
+{
+ "sein": [
+  {
+   "slot": "inf",
+   "text": "Ich möchte Arzt sein.",
+   "fr": "Je voudrais être médecin.",
+   "words": [
+    "sein"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Gestern war sie sehr müde.",
+   "fr": "Hier, elle était très fatiguée.",
+   "words": [
+    "war"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er ist noch nie in London gewesen.",
+   "fr": "Il n'a jamais été à Londres.",
+   "words": [
+    "ist",
+    "gewesen"
+   ]
+  }
+ ],
+ "haben": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen einen Hund haben.",
+   "fr": "Nous voulons avoir un chien.",
+   "words": [
+    "haben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Als Kind hatte er ein rotes Fahrrad.",
+   "fr": "Enfant, il avait un vélo rouge.",
+   "words": [
+    "hatte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat großes Glück gehabt.",
+   "fr": "Elle a eu beaucoup de chance.",
+   "words": [
+    "hat",
+    "gehabt"
+   ]
+  }
+ ],
+ "werden": [
+  {
+   "slot": "inf",
+   "text": "Ich möchte Pilot werden.",
+   "fr": "Je voudrais devenir pilote.",
+   "words": [
+    "werden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Im Herbst wurde das Wetter schnell kalt.",
+   "fr": "En automne, le temps est vite devenu froid.",
+   "words": [
+    "wurde"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist Lehrerin geworden.",
+   "fr": "Elle est devenue professeure.",
+   "words": [
+    "ist",
+    "geworden"
+   ]
+  }
+ ],
+ "gehen": [
+  {
+   "slot": "inf",
+   "text": "Ich muss jetzt zur Arbeit gehen.",
+   "fr": "Je dois aller au travail maintenant.",
+   "words": [
+    "gehen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Gestern ging er früh ins Bett.",
+   "fr": "Hier, il est allé se coucher tôt.",
+   "words": [
+    "ging"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist in den Park gegangen.",
+   "fr": "Elle est allée au parc.",
+   "words": [
+    "ist",
+    "gegangen"
+   ]
+  }
+ ],
+ "kommen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du morgen kommen?",
+   "fr": "Tu peux venir demain ?",
+   "words": [
+    "kommen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Am Sonntag kam mein Onkel zum Essen.",
+   "fr": "Dimanche, mon oncle est venu manger.",
+   "words": [
+    "kam"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist mit dem Zug gekommen.",
+   "fr": "Elle est venue en train.",
+   "words": [
+    "ist",
+    "gekommen"
+   ]
+  }
+ ],
+ "stehen": [
+  {
+   "slot": "inf",
+   "text": "Im Bus muss ich oft stehen.",
+   "fr": "Dans le bus, je dois souvent rester debout.",
+   "words": [
+    "stehen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er stand den ganzen Abend an der Tür.",
+   "fr": "Il est resté debout toute la soirée à la porte.",
+   "words": [
+    "stand"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat eine Stunde an der Kasse gestanden.",
+   "fr": "Elle est restée debout une heure à la caisse.",
+   "words": [
+    "hat",
+    "gestanden"
+   ]
+  }
+ ],
+ "tun": [
+  {
+   "slot": "inf",
+   "text": "Was kann ich für dich tun?",
+   "fr": "Que puis-je faire pour toi ?",
+   "words": [
+    "tun"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er tat alles für seine Kinder.",
+   "fr": "Il faisait tout pour ses enfants.",
+   "words": [
+    "tat"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihr Bestes getan.",
+   "fr": "Elle a fait de son mieux.",
+   "words": [
+    "hat",
+    "getan"
+   ]
+  }
+ ],
+ "bleiben": [
+  {
+   "slot": "inf",
+   "text": "Ich will heute zu Hause bleiben.",
+   "fr": "Je veux rester à la maison aujourd'hui.",
+   "words": [
+    "bleiben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er blieb eine Woche in Berlin.",
+   "fr": "Il est resté une semaine à Berlin.",
+   "words": [
+    "blieb"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist den ganzen Tag im Bett geblieben.",
+   "fr": "Elle est restée au lit toute la journée.",
+   "words": [
+    "ist",
+    "geblieben"
+   ]
+  }
+ ],
+ "schreiben": [
+  {
+   "slot": "inf",
+   "text": "Ich muss eine E-Mail schreiben.",
+   "fr": "Je dois écrire un mail.",
+   "words": [
+    "schreiben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er schrieb seiner Oma einen Brief.",
+   "fr": "Il a écrit une lettre à sa grand-mère.",
+   "words": [
+    "schrieb"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat drei Bücher geschrieben.",
+   "fr": "Elle a écrit trois livres.",
+   "words": [
+    "hat",
+    "geschrieben"
+   ]
+  }
+ ],
+ "steigen": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen auf den Berg steigen.",
+   "fr": "Nous voulons monter en haut de la montagne.",
+   "words": [
+    "steigen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er stieg schnell in den Zug.",
+   "fr": "Il est vite monté dans le train.",
+   "words": [
+    "stieg"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Preis ist stark gestiegen.",
+   "fr": "Le prix a beaucoup monté.",
+   "words": [
+    "ist",
+    "gestiegen"
+   ]
+  }
+ ],
+ "schweigen": [
+  {
+   "slot": "inf",
+   "text": "Manchmal ist es besser zu schweigen.",
+   "fr": "Parfois, il vaut mieux se taire.",
+   "words": [
+    "schweigen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Als sie die Nachricht hörte, schwieg sie.",
+   "fr": "Quand elle a appris la nouvelle, elle s'est tue.",
+   "words": [
+    "schwieg"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat zu diesem Thema geschwiegen.",
+   "fr": "Il s'est tu sur ce sujet.",
+   "words": [
+    "hat",
+    "geschwiegen"
+   ]
+  }
+ ],
+ "leihen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du mir dein Fahrrad leihen?",
+   "fr": "Tu peux me prêter ton vélo ?",
+   "words": [
+    "leihen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er lieh mir zehn Euro.",
+   "fr": "Il m'a prêté dix euros.",
+   "words": [
+    "lieh"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat mir ihr Auto geliehen.",
+   "fr": "Elle m'a prêté sa voiture.",
+   "words": [
+    "hat",
+    "geliehen"
+   ]
+  }
+ ],
+ "scheinen": [
+  {
+   "slot": "inf",
+   "text": "Morgen soll die Sonne scheinen.",
+   "fr": "Demain, le soleil devrait briller.",
+   "words": [
+    "scheinen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Gestern schien die Sonne den ganzen Tag.",
+   "fr": "Hier, le soleil a brillé toute la journée.",
+   "words": [
+    "schien"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Sonne hat die ganze Woche geschienen.",
+   "fr": "Le soleil a brillé toute la semaine.",
+   "words": [
+    "hat",
+    "geschienen"
+   ]
+  }
+ ],
+ "entscheiden": [
+  {
+   "slot": "inf",
+   "text": "Du musst dich jetzt entscheiden.",
+   "fr": "Tu dois te décider maintenant.",
+   "words": [
+    "entscheiden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie entschied, nach Berlin zu ziehen.",
+   "fr": "Elle a décidé de déménager à Berlin.",
+   "words": [
+    "entschied"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat sich für das rote Kleid entschieden.",
+   "fr": "Elle s'est décidée pour la robe rouge.",
+   "words": [
+    "hat",
+    "entschieden"
+   ]
+  }
+ ],
+ "beweisen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du das beweisen?",
+   "fr": "Tu peux le prouver ?",
+   "words": [
+    "beweisen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Test bewies seine Unschuld.",
+   "fr": "Le test a prouvé son innocence.",
+   "words": [
+    "bewies"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat seinen Mut bewiesen.",
+   "fr": "Il a prouvé son courage.",
+   "words": [
+    "hat",
+    "bewiesen"
+   ]
+  }
+ ],
+ "verzeihen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du mir verzeihen?",
+   "fr": "Tu peux me pardonner ?",
+   "words": [
+    "verzeihen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie verzieh ihm am Ende.",
+   "fr": "Elle lui a pardonné à la fin.",
+   "words": [
+    "verzieh"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat seinem Bruder verziehen.",
+   "fr": "Il a pardonné à son frère.",
+   "words": [
+    "hat",
+    "verziehen"
+   ]
+  }
+ ],
+ "treiben": [
+  {
+   "slot": "inf",
+   "text": "Der Hirte will die Kühe auf die Weide treiben.",
+   "fr": "Le berger veut pousser les vaches vers le pré.",
+   "words": [
+    "treiben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Wind trieb das Boot ans Ufer.",
+   "fr": "Le vent a poussé le bateau vers la rive.",
+   "words": [
+    "trieb"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Hunger hat ihn in die Stadt getrieben.",
+   "fr": "La faim l'a poussé vers la ville.",
+   "words": [
+    "hat",
+    "getrieben"
+   ]
+  }
+ ],
+ "gedeihen": [
+  {
+   "slot": "inf",
+   "text": "Tomaten können nur in der Sonne gedeihen.",
+   "fr": "Les tomates ne peuvent bien pousser qu'au soleil.",
+   "words": [
+    "gedeihen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Garten gedieh prächtig.",
+   "fr": "Le jardin poussait à merveille.",
+   "words": [
+    "gedieh"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Tomate ist dieses Jahr gut gediehen.",
+   "fr": "La tomate a bien poussé cette année.",
+   "words": [
+    "ist",
+    "gediehen"
+   ]
+  }
+ ],
+ "meiden": [
+  {
+   "slot": "inf",
+   "text": "Er versucht, Streit zu meiden.",
+   "fr": "Il essaie d'éviter les disputes.",
+   "words": [
+    "meiden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie mied die laute Straße.",
+   "fr": "Elle évitait la rue bruyante.",
+   "words": [
+    "mied"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Nach dem Streit hat er mich gemieden.",
+   "fr": "Après la dispute, il m'a évité.",
+   "words": [
+    "hat",
+    "gemieden"
+   ]
+  }
+ ],
+ "preisen": [
+  {
+   "slot": "inf",
+   "text": "Man kann dieses Buch nicht genug preisen.",
+   "fr": "On ne peut pas assez vanter ce livre.",
+   "words": [
+    "preisen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Kritiker pries das Buch.",
+   "fr": "Le critique a vanté le livre.",
+   "words": [
+    "pries"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Man hat ihn als Helden gepriesen.",
+   "fr": "On l'a loué comme un héros.",
+   "words": [
+    "hat",
+    "gepriesen"
+   ]
+  }
+ ],
+ "reiben": [
+  {
+   "slot": "inf",
+   "text": "Du musst den Fleck kräftig reiben.",
+   "fr": "Tu dois frotter fort la tache.",
+   "words": [
+    "reiben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er rieb sich die Augen.",
+   "fr": "Il s'est frotté les yeux.",
+   "words": [
+    "rieb"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat den Tisch blank gerieben.",
+   "fr": "Elle a frotté la table jusqu'à ce qu'elle brille.",
+   "words": [
+    "hat",
+    "gerieben"
+   ]
+  }
+ ],
+ "scheiden": [
+  {
+   "slot": "inf",
+   "text": "Hier werden sich unsere Wege scheiden.",
+   "fr": "Ici, nos chemins vont se séparer.",
+   "words": [
+    "scheiden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Fluss schied die beiden Dörfer.",
+   "fr": "Le fleuve séparait les deux villages.",
+   "words": [
+    "schied"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Gericht hat die beiden Eheleute geschieden.",
+   "fr": "Le tribunal a séparé les deux époux.",
+   "words": [
+    "hat",
+    "geschieden"
+   ]
+  }
+ ],
+ "schreien": [
+  {
+   "slot": "inf",
+   "text": "Du musst nicht so laut schreien.",
+   "fr": "Tu n'as pas besoin de crier si fort.",
+   "words": [
+    "schreien"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Das Baby schrie die ganze Nacht.",
+   "fr": "Le bébé a crié toute la nuit.",
+   "words": [
+    "schrie"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat vor Schmerz geschrien.",
+   "fr": "Il a crié de douleur.",
+   "words": [
+    "hat",
+    "geschrien"
+   ]
+  }
+ ],
+ "weisen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du mir den Weg weisen?",
+   "fr": "Tu peux m'indiquer le chemin ?",
+   "words": [
+    "weisen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Polizist wies uns den Weg.",
+   "fr": "Le policier nous a indiqué le chemin.",
+   "words": [
+    "wies"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Lehrerin hat auf die Tafel gewiesen.",
+   "fr": "La maîtresse a montré le tableau.",
+   "words": [
+    "hat",
+    "gewiesen"
+   ]
+  }
+ ],
+ "beißen": [
+  {
+   "slot": "inf",
+   "text": "Keine Angst, der Hund wird nicht beißen.",
+   "fr": "N'aie pas peur, le chien ne va pas mordre.",
+   "words": [
+    "beißen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Hund biss den Briefträger.",
+   "fr": "Le chien a mordu le facteur.",
+   "words": [
+    "biss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Eine Schlange hat ihn gebissen.",
+   "fr": "Un serpent l'a mordu.",
+   "words": [
+    "hat",
+    "gebissen"
+   ]
+  }
+ ],
+ "reiten": [
+  {
+   "slot": "inf",
+   "text": "Sie möchte reiten lernen.",
+   "fr": "Elle voudrait apprendre à monter à cheval.",
+   "words": [
+    "reiten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er ritt jeden Morgen durch den Wald.",
+   "fr": "Il montait à cheval chaque matin dans la forêt.",
+   "words": [
+    "ritt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist zum ersten Mal geritten.",
+   "fr": "Elle est montée à cheval pour la première fois.",
+   "words": [
+    "ist",
+    "geritten"
+   ]
+  }
+ ],
+ "schneiden": [
+  {
+   "slot": "inf",
+   "text": "Kannst du das Brot schneiden?",
+   "fr": "Tu peux couper le pain ?",
+   "words": [
+    "schneiden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie schnitt den Kuchen in acht Stücke.",
+   "fr": "Elle a coupé le gâteau en huit parts.",
+   "words": [
+    "schnitt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat sich in den Finger geschnitten.",
+   "fr": "Il s'est coupé le doigt.",
+   "words": [
+    "hat",
+    "geschnitten"
+   ]
+  }
+ ],
+ "streiten": [
+  {
+   "slot": "inf",
+   "text": "Ihr sollt euch nicht streiten.",
+   "fr": "Vous ne devez pas vous disputer.",
+   "words": [
+    "streiten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er stritt mit seinem Bruder.",
+   "fr": "Il s'est disputé avec son frère.",
+   "words": [
+    "stritt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat sich mit ihrer Mutter gestritten.",
+   "fr": "Elle s'est disputée avec sa mère.",
+   "words": [
+    "hat",
+    "gestritten"
+   ]
+  }
+ ],
+ "leiden": [
+  {
+   "slot": "inf",
+   "text": "Tiere sollen nicht leiden.",
+   "fr": "Les animaux ne doivent pas souffrir.",
+   "words": [
+    "leiden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er litt unter der Hitze.",
+   "fr": "Il souffrait de la chaleur.",
+   "words": [
+    "litt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat lange an Kopfschmerzen gelitten.",
+   "fr": "Elle a longtemps souffert de maux de tête.",
+   "words": [
+    "hat",
+    "gelitten"
+   ]
+  }
+ ],
+ "greifen": [
+  {
+   "slot": "inf",
+   "text": "Das Baby will nach dem Löffel greifen.",
+   "fr": "Le bébé veut saisir la cuillère.",
+   "words": [
+    "greifen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er griff nach meiner Hand.",
+   "fr": "Il a saisi ma main.",
+   "words": [
+    "griff"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat zum Telefon gegriffen.",
+   "fr": "Elle a saisi le téléphone.",
+   "words": [
+    "hat",
+    "gegriffen"
+   ]
+  }
+ ],
+ "pfeifen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du pfeifen?",
+   "fr": "Tu sais siffler ?",
+   "words": [
+    "pfeifen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Junge pfiff nach seinem Hund.",
+   "fr": "Le garçon a sifflé son chien.",
+   "words": [
+    "pfiff"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat ein Lied gepfiffen.",
+   "fr": "Il a sifflé une chanson.",
+   "words": [
+    "hat",
+    "gepfiffen"
+   ]
+  }
+ ],
+ "gleichen": [
+  {
+   "slot": "inf",
+   "text": "Er wird seinem Vater immer mehr gleichen.",
+   "fr": "Il va ressembler de plus en plus à son père.",
+   "words": [
+    "gleichen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Das alte Haus glich einer Burg.",
+   "fr": "La vieille maison ressemblait à un château fort.",
+   "words": [
+    "glich"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Als Kind hat er seinem Vater sehr geglichen.",
+   "fr": "Enfant, il ressemblait beaucoup à son père.",
+   "words": [
+    "hat",
+    "geglichen"
+   ]
+  }
+ ],
+ "gleiten": [
+  {
+   "slot": "inf",
+   "text": "Auf dem Eis kann man gut gleiten.",
+   "fr": "Sur la glace, on peut bien glisser.",
+   "words": [
+    "gleiten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Das Boot glitt über den See.",
+   "fr": "Le bateau a glissé sur le lac.",
+   "words": [
+    "glitt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Teller ist ihm aus der Hand geglitten.",
+   "fr": "L'assiette lui a glissé des mains.",
+   "words": [
+    "ist",
+    "geglitten"
+   ]
+  }
+ ],
+ "kneifen": [
+  {
+   "slot": "inf",
+   "text": "Hör auf, mich zu kneifen!",
+   "fr": "Arrête de me pincer !",
+   "words": [
+    "kneifen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er kniff mich in den Arm.",
+   "fr": "Il m'a pincé le bras.",
+   "words": [
+    "kniff"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Ein Krebs hat ihn in den Zeh gekniffen.",
+   "fr": "Un crabe lui a pincé l'orteil.",
+   "words": [
+    "hat",
+    "gekniffen"
+   ]
+  }
+ ],
+ "reißen": [
+  {
+   "slot": "inf",
+   "text": "Pass auf, das Papier kann reißen.",
+   "fr": "Attention, le papier peut se déchirer.",
+   "words": [
+    "reißen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er riss den Brief in Stücke.",
+   "fr": "Il a déchiré la lettre en morceaux.",
+   "words": [
+    "riss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Wind hat das Dach vom Haus gerissen.",
+   "fr": "Le vent a arraché le toit de la maison.",
+   "words": [
+    "hat",
+    "gerissen"
+   ]
+  }
+ ],
+ "schleichen": [
+  {
+   "slot": "inf",
+   "text": "Die Katze will ins Haus schleichen.",
+   "fr": "Le chat veut se faufiler dans la maison.",
+   "words": [
+    "schleichen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er schlich leise aus dem Zimmer.",
+   "fr": "Il s'est faufilé sans bruit hors de la pièce.",
+   "words": [
+    "schlich"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Dieb ist ins Haus geschlichen.",
+   "fr": "Le voleur s'est faufilé dans la maison.",
+   "words": [
+    "ist",
+    "geschlichen"
+   ]
+  }
+ ],
+ "schleifen": [
+  {
+   "slot": "inf",
+   "text": "Du musst das Messer schleifen.",
+   "fr": "Tu dois aiguiser le couteau.",
+   "words": [
+    "schleifen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Koch schliff seine Messer.",
+   "fr": "Le cuisinier a aiguisé ses couteaux.",
+   "words": [
+    "schliff"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat den Diamanten geschliffen.",
+   "fr": "Il a poli le diamant.",
+   "words": [
+    "hat",
+    "geschliffen"
+   ]
+  }
+ ],
+ "schmeißen": [
+  {
+   "slot": "inf",
+   "text": "Du sollst nicht mit Steinen schmeißen.",
+   "fr": "Tu ne dois pas jeter de pierres.",
+   "words": [
+    "schmeißen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er schmiss die Tasche auf das Bett.",
+   "fr": "Il a balancé son sac sur le lit.",
+   "words": [
+    "schmiss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat den Ball über den Zaun geschmissen.",
+   "fr": "Il a balancé le ballon par-dessus la clôture.",
+   "words": [
+    "hat",
+    "geschmissen"
+   ]
+  }
+ ],
+ "schreiten": [
+  {
+   "slot": "inf",
+   "text": "Die Braut wird langsam zum Altar schreiten.",
+   "fr": "La mariée va marcher lentement jusqu'à l'autel.",
+   "words": [
+    "schreiten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der König schritt durch den Saal.",
+   "fr": "Le roi a traversé la salle à grands pas.",
+   "words": [
+    "schritt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er ist stolz durch die Tür geschritten.",
+   "fr": "Il a passé la porte à grands pas, fièrement.",
+   "words": [
+    "ist",
+    "geschritten"
+   ]
+  }
+ ],
+ "streichen": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen das Zimmer gelb streichen.",
+   "fr": "Nous voulons peindre la pièce en jaune.",
+   "words": [
+    "streichen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er strich den Zaun weiß.",
+   "fr": "Il a peint la clôture en blanc.",
+   "words": [
+    "strich"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat seinen Namen von der Liste gestrichen.",
+   "fr": "Elle a rayé son nom de la liste.",
+   "words": [
+    "hat",
+    "gestrichen"
+   ]
+  }
+ ],
+ "weichen": [
+  {
+   "slot": "inf",
+   "text": "Er will keinen Schritt weichen.",
+   "fr": "Il ne veut pas reculer d'un pas.",
+   "words": [
+    "weichen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Das alte Haus wich einem Parkplatz.",
+   "fr": "La vieille maison a cédé la place à un parking.",
+   "words": [
+    "wich"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Angst ist der Freude gewichen.",
+   "fr": "La peur a cédé la place à la joie.",
+   "words": [
+    "ist",
+    "gewichen"
+   ]
+  }
+ ],
+ "fliegen": [
+  {
+   "slot": "inf",
+   "text": "Im Sommer wollen wir nach Spanien fliegen.",
+   "fr": "En été, nous voulons aller en Espagne en avion.",
+   "words": [
+    "fliegen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Ein Vogel flog in die Küche.",
+   "fr": "Un oiseau est entré dans la cuisine en volant.",
+   "words": [
+    "flog"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er ist noch nie geflogen.",
+   "fr": "Il n'a jamais pris l'avion.",
+   "words": [
+    "ist",
+    "geflogen"
+   ]
+  }
+ ],
+ "ziehen": [
+  {
+   "slot": "inf",
+   "text": "Du musst an der Tür ziehen, nicht drücken.",
+   "fr": "Tu dois tirer la porte, pas pousser.",
+   "words": [
+    "ziehen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Das Pferd zog den Wagen.",
+   "fr": "Le cheval tirait la charrette.",
+   "words": [
+    "zog"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Kind hat die Katze am Schwanz gezogen.",
+   "fr": "L'enfant a tiré la queue du chat.",
+   "words": [
+    "hat",
+    "gezogen"
+   ]
+  }
+ ],
+ "bieten": [
+  {
+   "slot": "inf",
+   "text": "Was kann ich Ihnen bieten?",
+   "fr": "Que puis-je vous offrir ?",
+   "words": [
+    "bieten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er bot zehn Euro für das alte Buch.",
+   "fr": "Il a offert dix euros pour le vieux livre.",
+   "words": [
+    "bot"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Man hat ihr eine gute Stelle geboten.",
+   "fr": "On lui a offert un bon poste.",
+   "words": [
+    "hat",
+    "geboten"
+   ]
+  }
+ ],
+ "verlieren": [
+  {
+   "slot": "inf",
+   "text": "Ich will das Spiel nicht verlieren.",
+   "fr": "Je ne veux pas perdre le match.",
+   "words": [
+    "verlieren"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie verlor ihren Schlüssel im Park.",
+   "fr": "Elle a perdu sa clé dans le parc.",
+   "words": [
+    "verlor"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat sein Handy verloren.",
+   "fr": "Il a perdu son portable.",
+   "words": [
+    "hat",
+    "verloren"
+   ]
+  }
+ ],
+ "frieren": [
+  {
+   "slot": "inf",
+   "text": "Ohne Jacke wirst du frieren.",
+   "fr": "Sans veste, tu vas avoir froid.",
+   "words": [
+    "frieren"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Im Winter fror er oft.",
+   "fr": "En hiver, il avait souvent froid.",
+   "words": [
+    "fror"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat die ganze Nacht gefroren.",
+   "fr": "Elle a eu froid toute la nuit.",
+   "words": [
+    "hat",
+    "gefroren"
+   ]
+  }
+ ],
+ "schließen": [
+  {
+   "slot": "inf",
+   "text": "Bitte vergiss nicht, die Tür zu schließen.",
+   "fr": "S'il te plaît, n'oublie pas de fermer la porte.",
+   "words": [
+    "schließen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie schloss das Fenster.",
+   "fr": "Elle a fermé la fenêtre.",
+   "words": [
+    "schloss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat die Augen geschlossen.",
+   "fr": "Il a fermé les yeux.",
+   "words": [
+    "hat",
+    "geschlossen"
+   ]
+  }
+ ],
+ "fließen": [
+  {
+   "slot": "inf",
+   "text": "Hier soll bald wieder Wasser fließen.",
+   "fr": "Ici, l'eau doit bientôt couler de nouveau.",
+   "words": [
+    "fließen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Fluss floss durch die Stadt.",
+   "fr": "Le fleuve coulait à travers la ville.",
+   "words": [
+    "floss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Viel Wasser ist ins Tal geflossen.",
+   "fr": "Beaucoup d'eau a coulé dans la vallée.",
+   "words": [
+    "ist",
+    "geflossen"
+   ]
+  }
+ ],
+ "riechen": [
+  {
+   "slot": "inf",
+   "text": "Ich kann nichts riechen.",
+   "fr": "Je ne sens rien.",
+   "words": [
+    "riechen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Küche roch nach Kuchen.",
+   "fr": "La cuisine sentait le gâteau.",
+   "words": [
+    "roch"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Hund hat das Fleisch gerochen.",
+   "fr": "Le chien a senti la viande.",
+   "words": [
+    "hat",
+    "gerochen"
+   ]
+  }
+ ],
+ "schieben": [
+  {
+   "slot": "inf",
+   "text": "Kannst du mir helfen, das Auto zu schieben?",
+   "fr": "Tu peux m'aider à pousser la voiture ?",
+   "words": [
+    "schieben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er schob den Kinderwagen durch den Park.",
+   "fr": "Il a poussé la poussette dans le parc.",
+   "words": [
+    "schob"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat den Tisch an die Wand geschoben.",
+   "fr": "Elle a poussé la table contre le mur.",
+   "words": [
+    "hat",
+    "geschoben"
+   ]
+  }
+ ],
+ "wiegen": [
+  {
+   "slot": "inf",
+   "text": "Der Arzt will das Baby wiegen.",
+   "fr": "Le médecin veut peser le bébé.",
+   "words": [
+    "wiegen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Koffer wog zwanzig Kilo.",
+   "fr": "La valise pesait vingt kilos.",
+   "words": [
+    "wog"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Verkäuferin hat die Äpfel gewogen.",
+   "fr": "La vendeuse a pesé les pommes.",
+   "words": [
+    "hat",
+    "gewogen"
+   ]
+  }
+ ],
+ "biegen": [
+  {
+   "slot": "inf",
+   "text": "Du kannst den Draht leicht biegen.",
+   "fr": "Tu peux facilement plier le fil de fer.",
+   "words": [
+    "biegen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er bog die Stange mit den Händen.",
+   "fr": "Il a plié la barre avec les mains.",
+   "words": [
+    "bog"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Sturm hat die Bäume gebogen.",
+   "fr": "La tempête a plié les arbres.",
+   "words": [
+    "hat",
+    "gebogen"
+   ]
+  }
+ ],
+ "fliehen": [
+  {
+   "slot": "inf",
+   "text": "Die Gefangenen wollen fliehen.",
+   "fr": "Les prisonniers veulent fuir.",
+   "words": [
+    "fliehen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Dieb floh vor der Polizei.",
+   "fr": "Le voleur a fui devant la police.",
+   "words": [
+    "floh"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist vor dem Krieg geflohen.",
+   "fr": "Elle a fui la guerre.",
+   "words": [
+    "ist",
+    "geflohen"
+   ]
+  }
+ ],
+ "genießen": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen den Urlaub genießen.",
+   "fr": "Nous voulons profiter des vacances.",
+   "words": [
+    "genießen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie genoss die Sonne am Strand.",
+   "fr": "Elle a profité du soleil à la plage.",
+   "words": [
+    "genoss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat das Essen sehr genossen.",
+   "fr": "Il a beaucoup savouré le repas.",
+   "words": [
+    "hat",
+    "genossen"
+   ]
+  }
+ ],
+ "gießen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du die Blumen gießen?",
+   "fr": "Tu peux arroser les fleurs ?",
+   "words": [
+    "gießen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er goss Wasser in das Glas.",
+   "fr": "Il a versé de l'eau dans le verre.",
+   "words": [
+    "goss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat die Pflanzen gegossen.",
+   "fr": "Elle a arrosé les plantes.",
+   "words": [
+    "hat",
+    "gegossen"
+   ]
+  }
+ ],
+ "kriechen": [
+  {
+   "slot": "inf",
+   "text": "Das Baby kann schon kriechen.",
+   "fr": "Le bébé sait déjà ramper.",
+   "words": [
+    "kriechen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Schlange kroch unter den Stein.",
+   "fr": "Le serpent a rampé sous la pierre.",
+   "words": [
+    "kroch"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Soldat ist durch den Schlamm gekrochen.",
+   "fr": "Le soldat a rampé dans la boue.",
+   "words": [
+    "ist",
+    "gekrochen"
+   ]
+  }
+ ],
+ "schießen": [
+  {
+   "slot": "inf",
+   "text": "Der Jäger will auf den Hirsch schießen.",
+   "fr": "Le chasseur veut tirer sur le cerf.",
+   "words": [
+    "schießen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Soldat schoss in die Luft.",
+   "fr": "Le soldat a tiré en l'air.",
+   "words": [
+    "schoss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat auf die Scheibe geschossen.",
+   "fr": "Il a tiré sur la cible.",
+   "words": [
+    "hat",
+    "geschossen"
+   ]
+  }
+ ],
+ "finden": [
+  {
+   "slot": "inf",
+   "text": "Ich kann meine Brille nicht finden.",
+   "fr": "Je ne trouve pas mes lunettes.",
+   "words": [
+    "finden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er fand einen Euro auf der Straße.",
+   "fr": "Il a trouvé un euro dans la rue.",
+   "words": [
+    "fand"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat eine neue Wohnung gefunden.",
+   "fr": "Elle a trouvé un nouvel appartement.",
+   "words": [
+    "hat",
+    "gefunden"
+   ]
+  }
+ ],
+ "singen": [
+  {
+   "slot": "inf",
+   "text": "Sie möchte im Chor singen.",
+   "fr": "Elle voudrait chanter dans la chorale.",
+   "words": [
+    "singen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er sang ein Lied für seine Mutter.",
+   "fr": "Il a chanté une chanson pour sa mère.",
+   "words": [
+    "sang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat auf der Hochzeit gesungen.",
+   "fr": "Elle a chanté au mariage.",
+   "words": [
+    "hat",
+    "gesungen"
+   ]
+  }
+ ],
+ "trinken": [
+  {
+   "slot": "inf",
+   "text": "Du musst mehr Wasser trinken.",
+   "fr": "Tu dois boire plus d'eau.",
+   "words": [
+    "trinken"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er trank einen Kaffee am Bahnhof.",
+   "fr": "Il a bu un café à la gare.",
+   "words": [
+    "trank"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat die ganze Milch getrunken.",
+   "fr": "Elle a bu tout le lait.",
+   "words": [
+    "hat",
+    "getrunken"
+   ]
+  }
+ ],
+ "springen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du über den Bach springen?",
+   "fr": "Tu peux sauter par-dessus le ruisseau ?",
+   "words": [
+    "springen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Katze sprang auf den Tisch.",
+   "fr": "Le chat a sauté sur la table.",
+   "words": [
+    "sprang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er ist ins Wasser gesprungen.",
+   "fr": "Il a sauté dans l'eau.",
+   "words": [
+    "ist",
+    "gesprungen"
+   ]
+  }
+ ],
+ "sinken": [
+  {
+   "slot": "inf",
+   "text": "Die Preise werden bald sinken.",
+   "fr": "Les prix vont bientôt baisser.",
+   "words": [
+    "sinken"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "In der Nacht sank die Temperatur.",
+   "fr": "Dans la nuit, la température a baissé.",
+   "words": [
+    "sank"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Wasserstand ist stark gesunken.",
+   "fr": "Le niveau de l'eau a fortement baissé.",
+   "words": [
+    "ist",
+    "gesunken"
+   ]
+  }
+ ],
+ "binden": [
+  {
+   "slot": "inf",
+   "text": "Kannst du dir die Schuhe binden?",
+   "fr": "Tu sais lacer tes chaussures ?",
+   "words": [
+    "binden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er band das Pferd an den Baum.",
+   "fr": "Il a attaché le cheval à l'arbre.",
+   "words": [
+    "band"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat die Blumen zu einem Strauß gebunden.",
+   "fr": "Elle a lié les fleurs en bouquet.",
+   "words": [
+    "hat",
+    "gebunden"
+   ]
+  }
+ ],
+ "gelingen": [
+  {
+   "slot": "inf",
+   "text": "Der Kuchen wird bestimmt gelingen.",
+   "fr": "Le gâteau va sûrement être réussi.",
+   "words": [
+    "gelingen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Plan gelang beim ersten Versuch.",
+   "fr": "Le plan a réussi du premier coup.",
+   "words": [
+    "gelang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Experiment ist gelungen.",
+   "fr": "L'expérience a réussi.",
+   "words": [
+    "ist",
+    "gelungen"
+   ]
+  }
+ ],
+ "zwingen": [
+  {
+   "slot": "inf",
+   "text": "Niemand kann dich zwingen.",
+   "fr": "Personne ne peut te forcer.",
+   "words": [
+    "zwingen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Regen zwang uns, nach Hause zu gehen.",
+   "fr": "La pluie nous a forcés à rentrer.",
+   "words": [
+    "zwang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Man hat ihn zum Rücktritt gezwungen.",
+   "fr": "On l'a forcé à démissionner.",
+   "words": [
+    "hat",
+    "gezwungen"
+   ]
+  }
+ ],
+ "verschwinden": [
+  {
+   "slot": "inf",
+   "text": "Der Fleck wird nicht verschwinden.",
+   "fr": "La tache ne va pas disparaître.",
+   "words": [
+    "verschwinden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Katze verschwand hinter dem Haus.",
+   "fr": "Le chat a disparu derrière la maison.",
+   "words": [
+    "verschwand"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Mein Schlüssel ist verschwunden.",
+   "fr": "Ma clé a disparu.",
+   "words": [
+    "ist",
+    "verschwunden"
+   ]
+  }
+ ],
+ "dringen": [
+  {
+   "slot": "inf",
+   "text": "Kein Licht soll in den Raum dringen.",
+   "fr": "Aucune lumière ne doit pénétrer dans la pièce.",
+   "words": [
+    "dringen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Wasser drang in den Keller.",
+   "fr": "L'eau a pénétré dans la cave.",
+   "words": [
+    "drang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Lärm ist durch die Wand gedrungen.",
+   "fr": "Le bruit a pénétré à travers le mur.",
+   "words": [
+    "ist",
+    "gedrungen"
+   ]
+  }
+ ],
+ "klingen": [
+  {
+   "slot": "inf",
+   "text": "Das wird komisch klingen.",
+   "fr": "Ça va avoir l'air bizarre.",
+   "words": [
+    "klingen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Seine Stimme klang müde.",
+   "fr": "Sa voix avait l'air fatiguée.",
+   "words": [
+    "klang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Glocke hat hell geklungen.",
+   "fr": "La cloche a sonné clair.",
+   "words": [
+    "hat",
+    "geklungen"
+   ]
+  }
+ ],
+ "ringen": [
+  {
+   "slot": "inf",
+   "text": "Die beiden Männer wollen ringen.",
+   "fr": "Les deux hommes veulent lutter.",
+   "words": [
+    "ringen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er rang lange mit sich selbst.",
+   "fr": "Il a longtemps lutté contre lui-même.",
+   "words": [
+    "rang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat nach Luft gerungen.",
+   "fr": "Elle a lutté pour respirer.",
+   "words": [
+    "hat",
+    "gerungen"
+   ]
+  }
+ ],
+ "schlingen": [
+  {
+   "slot": "inf",
+   "text": "Du kannst den Schal um den Hals schlingen.",
+   "fr": "Tu peux nouer l'écharpe autour du cou.",
+   "words": [
+    "schlingen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie schlang die Arme um ihn.",
+   "fr": "Elle l'a enlacé de ses bras.",
+   "words": [
+    "schlang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat ein Seil um den Baum geschlungen.",
+   "fr": "Il a noué une corde autour de l'arbre.",
+   "words": [
+    "hat",
+    "geschlungen"
+   ]
+  }
+ ],
+ "schwinden": [
+  {
+   "slot": "inf",
+   "text": "Die Hoffnung begann zu schwinden.",
+   "fr": "L'espoir a commencé à diminuer.",
+   "words": [
+    "schwinden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Seine Kraft schwand mit dem Alter.",
+   "fr": "Sa force diminuait avec l'âge.",
+   "words": [
+    "schwand"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Ihr Mut ist geschwunden.",
+   "fr": "Son courage s'est évanoui.",
+   "words": [
+    "ist",
+    "geschwunden"
+   ]
+  }
+ ],
+ "schwingen": [
+  {
+   "slot": "inf",
+   "text": "Die Kinder wollen auf der Schaukel schwingen.",
+   "fr": "Les enfants veulent se balancer sur la balançoire.",
+   "words": [
+    "schwingen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Ritter schwang sein Schwert.",
+   "fr": "Le chevalier a brandi son épée.",
+   "words": [
+    "schwang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat die Fahne geschwungen.",
+   "fr": "Il a brandi le drapeau.",
+   "words": [
+    "hat",
+    "geschwungen"
+   ]
+  }
+ ],
+ "stinken": [
+  {
+   "slot": "inf",
+   "text": "Ohne Kühlschrank wird der Fisch bald stinken.",
+   "fr": "Sans frigo, le poisson va bientôt puer.",
+   "words": [
+    "stinken"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Müll stank in der Hitze.",
+   "fr": "Les poubelles puaient dans la chaleur.",
+   "words": [
+    "stank"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Käse hat fürchterlich gestunken.",
+   "fr": "Le fromage a horriblement pué.",
+   "words": [
+    "hat",
+    "gestunken"
+   ]
+  }
+ ],
+ "winden": [
+  {
+   "slot": "inf",
+   "text": "Wir müssen das Seil um den Pfahl winden.",
+   "fr": "Nous devons enrouler la corde autour du poteau.",
+   "words": [
+    "winden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie wand sich ein Tuch um den Kopf.",
+   "fr": "Elle s'est enroulé un foulard autour de la tête.",
+   "words": [
+    "wand"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat den Draht um den Stab gewunden.",
+   "fr": "Il a enroulé le fil de fer autour de la tige.",
+   "words": [
+    "hat",
+    "gewunden"
+   ]
+  }
+ ],
+ "wringen": [
+  {
+   "slot": "inf",
+   "text": "Du musst das nasse Tuch wringen.",
+   "fr": "Tu dois essorer le linge mouillé.",
+   "words": [
+    "wringen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie wrang die nasse Wäsche über der Wanne.",
+   "fr": "Elle a essoré le linge mouillé au-dessus de la baignoire.",
+   "words": [
+    "wrang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat das Handtuch gewrungen.",
+   "fr": "Il a essoré la serviette.",
+   "words": [
+    "hat",
+    "gewrungen"
+   ]
+  }
+ ],
+ "beginnen": [
+  {
+   "slot": "inf",
+   "text": "Der Film wird um acht beginnen.",
+   "fr": "Le film va commencer à huit heures.",
+   "words": [
+    "beginnen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Nach dem Essen begann es zu regnen.",
+   "fr": "Après le repas, il a commencé à pleuvoir.",
+   "words": [
+    "begann"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Schule hat schon begonnen.",
+   "fr": "L'école a déjà commencé.",
+   "words": [
+    "hat",
+    "begonnen"
+   ]
+  }
+ ],
+ "gewinnen": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen das Spiel gewinnen.",
+   "fr": "Nous voulons gagner le match.",
+   "words": [
+    "gewinnen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie gewann den ersten Preis.",
+   "fr": "Elle a gagné le premier prix.",
+   "words": [
+    "gewann"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat im Lotto gewonnen.",
+   "fr": "Il a gagné au loto.",
+   "words": [
+    "hat",
+    "gewonnen"
+   ]
+  }
+ ],
+ "schwimmen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du schwimmen?",
+   "fr": "Tu sais nager ?",
+   "words": [
+    "schwimmen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er schwamm jeden Morgen im See.",
+   "fr": "Il nageait chaque matin dans le lac.",
+   "words": [
+    "schwamm"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist noch nie im Meer geschwommen.",
+   "fr": "Elle n'a jamais nagé dans la mer.",
+   "words": [
+    "ist",
+    "geschwommen"
+   ]
+  }
+ ],
+ "rinnen": [
+  {
+   "slot": "inf",
+   "text": "Bei Regen kann Wasser durch die Decke rinnen.",
+   "fr": "Quand il pleut, l'eau peut couler à travers le plafond.",
+   "words": [
+    "rinnen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Eine Träne rann über ihre Wange.",
+   "fr": "Une larme a coulé sur sa joue.",
+   "words": [
+    "rann"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Schweiß ist ihm über die Stirn geronnen.",
+   "fr": "La sueur a ruisselé sur son front.",
+   "words": [
+    "ist",
+    "geronnen"
+   ]
+  }
+ ],
+ "spinnen": [
+  {
+   "slot": "inf",
+   "text": "Die Spinne kann ein Netz spinnen.",
+   "fr": "L'araignée sait filer une toile.",
+   "words": [
+    "spinnen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die alte Frau spann Wolle.",
+   "fr": "La vieille femme filait de la laine.",
+   "words": [
+    "spann"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat Garn aus Flachs gesponnen.",
+   "fr": "Elle a filé du fil de lin.",
+   "words": [
+    "hat",
+    "gesponnen"
+   ]
+  }
+ ],
+ "helfen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du mir helfen?",
+   "fr": "Tu peux m'aider ?",
+   "words": [
+    "helfen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er half seiner Mutter in der Küche.",
+   "fr": "Il a aidé sa mère à la cuisine.",
+   "words": [
+    "half"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat mir sehr geholfen.",
+   "fr": "Elle m'a beaucoup aidé.",
+   "words": [
+    "hat",
+    "geholfen"
+   ]
+  }
+ ],
+ "nehmen": [
+  {
+   "slot": "inf",
+   "text": "Du kannst ein Stück Kuchen nehmen.",
+   "fr": "Tu peux prendre un morceau de gâteau.",
+   "words": [
+    "nehmen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie nahm den Bus zur Arbeit.",
+   "fr": "Elle a pris le bus pour aller au travail.",
+   "words": [
+    "nahm"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Wer hat meinen Stift genommen?",
+   "fr": "Qui a pris mon stylo ?",
+   "words": [
+    "hat",
+    "genommen"
+   ]
+  }
+ ],
+ "sprechen": [
+  {
+   "slot": "inf",
+   "text": "Ich möchte mit dem Chef sprechen.",
+   "fr": "Je voudrais parler au chef.",
+   "words": [
+    "sprechen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er sprach drei Sprachen.",
+   "fr": "Il parlait trois langues.",
+   "words": [
+    "sprach"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat mit dem Arzt gesprochen.",
+   "fr": "Elle a parlé au médecin.",
+   "words": [
+    "hat",
+    "gesprochen"
+   ]
+  }
+ ],
+ "treffen": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen uns im Café treffen.",
+   "fr": "Nous voulons nous retrouver au café.",
+   "words": [
+    "treffen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er traf seine Frau in Paris.",
+   "fr": "Il a rencontré sa femme à Paris.",
+   "words": [
+    "traf"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat einen alten Freund getroffen.",
+   "fr": "Elle a rencontré un vieil ami.",
+   "words": [
+    "hat",
+    "getroffen"
+   ]
+  }
+ ],
+ "werfen": [
+  {
+   "slot": "inf",
+   "text": "Du sollst den Ball werfen.",
+   "fr": "Tu dois lancer le ballon.",
+   "words": [
+    "werfen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er warf einen Stein in den See.",
+   "fr": "Il a lancé une pierre dans le lac.",
+   "words": [
+    "warf"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Wer hat diesen Stein geworfen?",
+   "fr": "Qui a lancé cette pierre ?",
+   "words": [
+    "hat",
+    "geworfen"
+   ]
+  }
+ ],
+ "sterben": [
+  {
+   "slot": "inf",
+   "text": "Ohne Wasser werden die Pflanzen sterben.",
+   "fr": "Sans eau, les plantes vont mourir.",
+   "words": [
+    "sterben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Ihr Großvater starb im Jahr 2010.",
+   "fr": "Son grand-père est mort en 2010.",
+   "words": [
+    "starb"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der alte Hund ist gestern gestorben.",
+   "fr": "Le vieux chien est mort hier.",
+   "words": [
+    "ist",
+    "gestorben"
+   ]
+  }
+ ],
+ "brechen": [
+  {
+   "slot": "inf",
+   "text": "Pass auf, das Eis kann brechen.",
+   "fr": "Attention, la glace peut casser.",
+   "words": [
+    "brechen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er brach sich das Bein beim Skifahren.",
+   "fr": "Il s'est cassé la jambe au ski.",
+   "words": [
+    "brach"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat sich den Arm gebrochen.",
+   "fr": "Elle s'est cassé le bras.",
+   "words": [
+    "hat",
+    "gebrochen"
+   ]
+  }
+ ],
+ "stehlen": [
+  {
+   "slot": "inf",
+   "text": "Man darf nicht stehlen.",
+   "fr": "On n'a pas le droit de voler.",
+   "words": [
+    "stehlen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Jemand stahl ihr Fahrrad.",
+   "fr": "Quelqu'un a volé son vélo.",
+   "words": [
+    "stahl"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Dieb hat ihr Geld gestohlen.",
+   "fr": "Le voleur a volé son argent.",
+   "words": [
+    "hat",
+    "gestohlen"
+   ]
+  }
+ ],
+ "empfehlen": [
+  {
+   "slot": "inf",
+   "text": "Können Sie mir ein Hotel empfehlen?",
+   "fr": "Pouvez-vous me recommander un hôtel ?",
+   "words": [
+    "empfehlen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Kellner empfahl den Fisch.",
+   "fr": "Le serveur a recommandé le poisson.",
+   "words": [
+    "empfahl"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Arzt hat ihm Ruhe empfohlen.",
+   "fr": "Le médecin lui a recommandé du repos.",
+   "words": [
+    "hat",
+    "empfohlen"
+   ]
+  }
+ ],
+ "gelten": [
+  {
+   "slot": "inf",
+   "text": "Die Fahrkarte soll eine Woche gelten.",
+   "fr": "Le billet doit être valable une semaine.",
+   "words": [
+    "gelten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Pass galt nur noch einen Monat.",
+   "fr": "Le passeport n'était plus valable qu'un mois.",
+   "words": [
+    "galt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Diese Regel hat immer gegolten.",
+   "fr": "Cette règle a toujours été valable.",
+   "words": [
+    "hat",
+    "gegolten"
+   ]
+  }
+ ],
+ "befehlen": [
+  {
+   "slot": "inf",
+   "text": "Er will immer befehlen.",
+   "fr": "Il veut toujours ordonner.",
+   "words": [
+    "befehlen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Kapitän befahl den Rückzug.",
+   "fr": "Le capitaine a ordonné la retraite.",
+   "words": [
+    "befahl"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der König hat es so befohlen.",
+   "fr": "Le roi l'a ordonné ainsi.",
+   "words": [
+    "hat",
+    "befohlen"
+   ]
+  }
+ ],
+ "bergen": [
+  {
+   "slot": "inf",
+   "text": "Die Retter wollen die Verletzten bergen.",
+   "fr": "Les secouristes veulent mettre les blessés à l'abri.",
+   "words": [
+    "bergen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Feuerwehr barg zwei Verletzte aus dem Auto.",
+   "fr": "Les pompiers ont sauvé deux blessés de la voiture.",
+   "words": [
+    "barg"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Man hat das Schiff aus dem Meer geborgen.",
+   "fr": "On a récupéré le navire dans la mer.",
+   "words": [
+    "hat",
+    "geborgen"
+   ]
+  }
+ ],
+ "erschrecken": [
+  {
+   "slot": "inf",
+   "text": "Bei Gewitter kann der Hund erschrecken.",
+   "fr": "Pendant l'orage, le chien peut s'effrayer.",
+   "words": [
+    "erschrecken"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie erschrak, als das Telefon klingelte.",
+   "fr": "Elle s'est effrayée quand le téléphone a sonné.",
+   "words": [
+    "erschrak"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Kind ist vor dem Hund erschrocken.",
+   "fr": "L'enfant a eu peur du chien.",
+   "words": [
+    "ist",
+    "erschrocken"
+   ]
+  }
+ ],
+ "gebären": [
+  {
+   "slot": "inf",
+   "text": "Sie wird im Mai ein Kind gebären.",
+   "fr": "Elle va mettre au monde un enfant en mai.",
+   "words": [
+    "gebären"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Kuh gebar ein Kalb.",
+   "fr": "La vache a mis bas un veau.",
+   "words": [
+    "gebar"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat Zwillinge geboren.",
+   "fr": "Elle a mis au monde des jumeaux.",
+   "words": [
+    "hat",
+    "geboren"
+   ]
+  }
+ ],
+ "stechen": [
+  {
+   "slot": "inf",
+   "text": "Diese Biene wird dich nicht stechen.",
+   "fr": "Cette abeille ne va pas te piquer.",
+   "words": [
+    "stechen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Eine Wespe stach ihn in den Arm.",
+   "fr": "Une guêpe l'a piqué au bras.",
+   "words": [
+    "stach"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Eine Mücke hat mich gestochen.",
+   "fr": "Un moustique m'a piqué.",
+   "words": [
+    "hat",
+    "gestochen"
+   ]
+  }
+ ],
+ "verderben": [
+  {
+   "slot": "inf",
+   "text": "Der Regen wird uns das Picknick verderben.",
+   "fr": "La pluie va nous gâcher le pique-nique.",
+   "words": [
+    "verderben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Milch verdarb in der Hitze.",
+   "fr": "Le lait s'est abîmé avec la chaleur.",
+   "words": [
+    "verdarb"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Streit hat den ganzen Abend verdorben.",
+   "fr": "La dispute a gâché toute la soirée.",
+   "words": [
+    "hat",
+    "verdorben"
+   ]
+  }
+ ],
+ "werben": [
+  {
+   "slot": "inf",
+   "text": "Die Firma will im Fernsehen werben.",
+   "fr": "L'entreprise veut faire de la publicité à la télévision.",
+   "words": [
+    "werben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Partei warb um neue Mitglieder.",
+   "fr": "Le parti cherchait à recruter de nouveaux membres.",
+   "words": [
+    "warb"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Verein hat viele neue Mitglieder geworben.",
+   "fr": "Le club a recruté beaucoup de nouveaux membres.",
+   "words": [
+    "hat",
+    "geworben"
+   ]
+  }
+ ],
+ "essen": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen im Garten essen.",
+   "fr": "Nous voulons manger dans le jardin.",
+   "words": [
+    "essen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er aß eine Pizza zum Abendessen.",
+   "fr": "Il a mangé une pizza au dîner.",
+   "words": [
+    "aß"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat heute noch nichts gegessen.",
+   "fr": "Elle n'a encore rien mangé aujourd'hui.",
+   "words": [
+    "hat",
+    "gegessen"
+   ]
+  }
+ ],
+ "geben": [
+  {
+   "slot": "inf",
+   "text": "Kannst du mir das Salz geben?",
+   "fr": "Tu peux me donner le sel ?",
+   "words": [
+    "geben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er gab mir ein Buch zum Geburtstag.",
+   "fr": "Il m'a donné un livre pour mon anniversaire.",
+   "words": [
+    "gab"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat mir ihre Nummer gegeben.",
+   "fr": "Elle m'a donné son numéro.",
+   "words": [
+    "hat",
+    "gegeben"
+   ]
+  }
+ ],
+ "lesen": [
+  {
+   "slot": "inf",
+   "text": "Ich möchte im Bett lesen.",
+   "fr": "Je voudrais lire au lit.",
+   "words": [
+    "lesen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie las das ganze Buch an einem Tag.",
+   "fr": "Elle a lu tout le livre en un jour.",
+   "words": [
+    "las"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat die Zeitung schon gelesen.",
+   "fr": "Il a déjà lu le journal.",
+   "words": [
+    "hat",
+    "gelesen"
+   ]
+  }
+ ],
+ "sehen": [
+  {
+   "slot": "inf",
+   "text": "Von hier kann man das Meer sehen.",
+   "fr": "D'ici, on peut voir la mer.",
+   "words": [
+    "sehen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er sah einen Fuchs im Garten.",
+   "fr": "Il a vu un renard dans le jardin.",
+   "words": [
+    "sah"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat den Film schon gesehen.",
+   "fr": "Elle a déjà vu le film.",
+   "words": [
+    "hat",
+    "gesehen"
+   ]
+  }
+ ],
+ "treten": [
+  {
+   "slot": "inf",
+   "text": "Du darfst nicht auf den Rasen treten.",
+   "fr": "Tu n'as pas le droit de marcher sur la pelouse.",
+   "words": [
+    "treten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er trat mir auf den Fuß.",
+   "fr": "Il m'a marché sur le pied.",
+   "words": [
+    "trat"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist in eine Pfütze getreten.",
+   "fr": "Elle a marché dans une flaque.",
+   "words": [
+    "ist",
+    "getreten"
+   ]
+  }
+ ],
+ "vergessen": [
+  {
+   "slot": "inf",
+   "text": "Du darfst deinen Schlüssel nicht vergessen.",
+   "fr": "Tu ne dois pas oublier ta clé.",
+   "words": [
+    "vergessen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er vergaß ihren Geburtstag.",
+   "fr": "Il a oublié son anniversaire.",
+   "words": [
+    "vergaß"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat seinen Namen vergessen.",
+   "fr": "Elle a oublié son nom.",
+   "words": [
+    "hat",
+    "vergessen"
+   ]
+  }
+ ],
+ "messen": [
+  {
+   "slot": "inf",
+   "text": "Der Arzt will dein Fieber messen.",
+   "fr": "Le médecin veut mesurer ta fièvre.",
+   "words": [
+    "messen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er maß die Länge des Zimmers.",
+   "fr": "Il a mesuré la longueur de la pièce.",
+   "words": [
+    "maß"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat das Fenster gemessen.",
+   "fr": "Elle a mesuré la fenêtre.",
+   "words": [
+    "hat",
+    "gemessen"
+   ]
+  }
+ ],
+ "liegen": [
+  {
+   "slot": "inf",
+   "text": "Nach dem Essen möchte ich auf dem Sofa liegen.",
+   "fr": "Après le repas, je voudrais être allongé sur le canapé.",
+   "words": [
+    "liegen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er lag den ganzen Tag im Bett.",
+   "fr": "Il est resté allongé au lit toute la journée.",
+   "words": [
+    "lag"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat in der Sonne gelegen.",
+   "fr": "Elle est restée allongée au soleil.",
+   "words": [
+    "hat",
+    "gelegen"
+   ]
+  }
+ ],
+ "sitzen": [
+  {
+   "slot": "inf",
+   "text": "Ich möchte am Fenster sitzen.",
+   "fr": "Je voudrais être assis près de la fenêtre.",
+   "words": [
+    "sitzen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er saß allein im Café.",
+   "fr": "Il était assis seul au café.",
+   "words": [
+    "saß"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat den ganzen Tag am Schreibtisch gesessen.",
+   "fr": "Elle est restée assise à son bureau toute la journée.",
+   "words": [
+    "hat",
+    "gesessen"
+   ]
+  }
+ ],
+ "bitten": [
+  {
+   "slot": "inf",
+   "text": "Ich möchte dich um einen Gefallen bitten.",
+   "fr": "Je voudrais te demander un service.",
+   "words": [
+    "bitten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er bat mich um Hilfe.",
+   "fr": "Il m'a demandé de l'aide.",
+   "words": [
+    "bat"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat um ein Glas Wasser gebeten.",
+   "fr": "Elle a demandé un verre d'eau.",
+   "words": [
+    "hat",
+    "gebeten"
+   ]
+  }
+ ],
+ "fressen": [
+  {
+   "slot": "inf",
+   "text": "Der Hund soll nur aus seinem Napf fressen.",
+   "fr": "Le chien ne doit manger que dans sa gamelle.",
+   "words": [
+    "fressen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Hund fraß die ganze Wurst.",
+   "fr": "Le chien a mangé toute la saucisse.",
+   "words": [
+    "fraß"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Katze hat den Fisch gefressen.",
+   "fr": "Le chat a mangé le poisson.",
+   "words": [
+    "hat",
+    "gefressen"
+   ]
+  }
+ ],
+ "geschehen": [
+  {
+   "slot": "inf",
+   "text": "So etwas darf nicht wieder geschehen.",
+   "fr": "Une chose pareille ne doit plus arriver.",
+   "words": [
+    "geschehen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Unfall geschah am Abend.",
+   "fr": "L'accident est arrivé le soir.",
+   "words": [
+    "geschah"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Was ist hier geschehen?",
+   "fr": "Que s'est-il passé ici ?",
+   "words": [
+    "ist",
+    "geschehen"
+   ]
+  }
+ ],
+ "fahren": [
+  {
+   "slot": "inf",
+   "text": "Morgen wollen wir nach Berlin fahren.",
+   "fr": "Demain, nous voulons aller à Berlin.",
+   "words": [
+    "fahren"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er fuhr mit dem Auto zur Arbeit.",
+   "fr": "Il est allé au travail en voiture.",
+   "words": [
+    "fuhr"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist mit dem Zug nach Paris gefahren.",
+   "fr": "Elle est allée à Paris en train.",
+   "words": [
+    "ist",
+    "gefahren"
+   ]
+  }
+ ],
+ "tragen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du die Tasche tragen?",
+   "fr": "Tu peux porter le sac ?",
+   "words": [
+    "tragen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie trug ein rotes Kleid.",
+   "fr": "Elle portait une robe rouge.",
+   "words": [
+    "trug"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat die Kiste in den Keller getragen.",
+   "fr": "Il a porté la caisse à la cave.",
+   "words": [
+    "hat",
+    "getragen"
+   ]
+  }
+ ],
+ "schlagen": [
+  {
+   "slot": "inf",
+   "text": "Man darf Tiere nicht schlagen.",
+   "fr": "On ne doit pas frapper les animaux.",
+   "words": [
+    "schlagen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Blitz schlug in den Baum.",
+   "fr": "La foudre a frappé l'arbre.",
+   "words": [
+    "schlug"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat mit der Faust auf den Tisch geschlagen.",
+   "fr": "Il a frappé du poing sur la table.",
+   "words": [
+    "hat",
+    "geschlagen"
+   ]
+  }
+ ],
+ "waschen": [
+  {
+   "slot": "inf",
+   "text": "Ich muss mir die Hände waschen.",
+   "fr": "Je dois me laver les mains.",
+   "words": [
+    "waschen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er wusch das Auto am Samstag.",
+   "fr": "Il a lavé la voiture samedi.",
+   "words": [
+    "wusch"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat die Wäsche gewaschen.",
+   "fr": "Elle a lavé le linge.",
+   "words": [
+    "hat",
+    "gewaschen"
+   ]
+  }
+ ],
+ "laden": [
+  {
+   "slot": "inf",
+   "text": "Wir müssen das Auto laden.",
+   "fr": "Nous devons charger la voiture.",
+   "words": [
+    "laden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er lud die Kisten in den Wagen.",
+   "fr": "Il a chargé les caisses dans la voiture.",
+   "words": [
+    "lud"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihr Handy geladen.",
+   "fr": "Elle a chargé son portable.",
+   "words": [
+    "hat",
+    "geladen"
+   ]
+  }
+ ],
+ "wachsen": [
+  {
+   "slot": "inf",
+   "text": "Unser Sohn wird noch wachsen.",
+   "fr": "Notre fils va encore grandir.",
+   "words": [
+    "wachsen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Junge wuchs sehr schnell.",
+   "fr": "Le garçon a grandi très vite.",
+   "words": [
+    "wuchs"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist dieses Jahr zehn Zentimeter gewachsen.",
+   "fr": "Elle a grandi de dix centimètres cette année.",
+   "words": [
+    "ist",
+    "gewachsen"
+   ]
+  }
+ ],
+ "graben": [
+  {
+   "slot": "inf",
+   "text": "Der Hund will ein Loch graben.",
+   "fr": "Le chien veut creuser un trou.",
+   "words": [
+    "graben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er grub ein Loch für den Baum.",
+   "fr": "Il a creusé un trou pour l'arbre.",
+   "words": [
+    "grub"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat einen Brunnen gegraben.",
+   "fr": "Elle a creusé un puits.",
+   "words": [
+    "hat",
+    "gegraben"
+   ]
+  }
+ ],
+ "schaffen": [
+  {
+   "slot": "inf",
+   "text": "Der Künstler will ein neues Werk schaffen.",
+   "fr": "L'artiste veut créer une nouvelle œuvre.",
+   "words": [
+    "schaffen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Gott schuf die Welt in sechs Tagen.",
+   "fr": "Dieu a créé le monde en six jours.",
+   "words": [
+    "schuf"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat ein großes Kunstwerk geschaffen.",
+   "fr": "Il a créé une grande œuvre d'art.",
+   "words": [
+    "hat",
+    "geschaffen"
+   ]
+  }
+ ],
+ "fallen": [
+  {
+   "slot": "inf",
+   "text": "Pass auf, du könntest fallen!",
+   "fr": "Attention, tu pourrais tomber !",
+   "words": [
+    "fallen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Das Glas fiel auf den Boden.",
+   "fr": "Le verre est tombé par terre.",
+   "words": [
+    "fiel"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er ist vom Fahrrad gefallen.",
+   "fr": "Il est tombé de vélo.",
+   "words": [
+    "ist",
+    "gefallen"
+   ]
+  }
+ ],
+ "halten": [
+  {
+   "slot": "inf",
+   "text": "Kannst du kurz meine Tasche halten?",
+   "fr": "Tu peux tenir mon sac un instant ?",
+   "words": [
+    "halten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie hielt das Baby im Arm.",
+   "fr": "Elle tenait le bébé dans ses bras.",
+   "words": [
+    "hielt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat ihre Hand gehalten.",
+   "fr": "Il lui a tenu la main.",
+   "words": [
+    "hat",
+    "gehalten"
+   ]
+  }
+ ],
+ "lassen": [
+  {
+   "slot": "inf",
+   "text": "Du kannst das Fenster offen lassen.",
+   "fr": "Tu peux laisser la fenêtre ouverte.",
+   "words": [
+    "lassen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er ließ den Hund im Auto.",
+   "fr": "Il a laissé le chien dans la voiture.",
+   "words": [
+    "ließ"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihre Tasche im Zug gelassen.",
+   "fr": "Elle a laissé son sac dans le train.",
+   "words": [
+    "hat",
+    "gelassen"
+   ]
+  }
+ ],
+ "schlafen": [
+  {
+   "slot": "inf",
+   "text": "Ich kann nicht schlafen.",
+   "fr": "Je n'arrive pas à dormir.",
+   "words": [
+    "schlafen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Das Baby schlief die ganze Nacht.",
+   "fr": "Le bébé a dormi toute la nuit.",
+   "words": [
+    "schlief"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat schlecht geschlafen.",
+   "fr": "Il a mal dormi.",
+   "words": [
+    "hat",
+    "geschlafen"
+   ]
+  }
+ ],
+ "raten": [
+  {
+   "slot": "inf",
+   "text": "Was kannst du mir raten?",
+   "fr": "Que peux-tu me conseiller ?",
+   "words": [
+    "raten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Arzt riet ihm, weniger zu rauchen.",
+   "fr": "Le médecin lui a conseillé de moins fumer.",
+   "words": [
+    "riet"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat mir zu diesem Buch geraten.",
+   "fr": "Elle m'a conseillé ce livre.",
+   "words": [
+    "hat",
+    "geraten"
+   ]
+  }
+ ],
+ "laufen": [
+  {
+   "slot": "inf",
+   "text": "Ich will jeden Morgen laufen.",
+   "fr": "Je veux courir tous les matins.",
+   "words": [
+    "laufen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er lief schnell zum Bus.",
+   "fr": "Il a couru vite jusqu'au bus.",
+   "words": [
+    "lief"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist zehn Kilometer gelaufen.",
+   "fr": "Elle a couru dix kilomètres.",
+   "words": [
+    "ist",
+    "gelaufen"
+   ]
+  }
+ ],
+ "rufen": [
+  {
+   "slot": "inf",
+   "text": "Du musst den Arzt rufen.",
+   "fr": "Tu dois appeler le médecin.",
+   "words": [
+    "rufen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Mutter rief die Kinder zum Essen.",
+   "fr": "La mère a appelé les enfants pour manger.",
+   "words": [
+    "rief"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat die Polizei gerufen.",
+   "fr": "Il a appelé la police.",
+   "words": [
+    "hat",
+    "gerufen"
+   ]
+  }
+ ],
+ "heißen": [
+  {
+   "slot": "inf",
+   "text": "Wie soll das Baby heißen?",
+   "fr": "Comment le bébé doit-il s'appeler ?",
+   "words": [
+    "heißen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sein Hund hieß Max.",
+   "fr": "Son chien s'appelait Max.",
+   "words": [
+    "hieß"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Straße hat früher anders geheißen.",
+   "fr": "La rue s'appelait autrement autrefois.",
+   "words": [
+    "hat",
+    "geheißen"
+   ]
+  }
+ ],
+ "blasen": [
+  {
+   "slot": "inf",
+   "text": "Du darfst nicht so fest blasen.",
+   "fr": "Tu ne dois pas souffler si fort.",
+   "words": [
+    "blasen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Wind blies die ganze Nacht.",
+   "fr": "Le vent a soufflé toute la nuit.",
+   "words": [
+    "blies"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat in die Trompete geblasen.",
+   "fr": "Il a soufflé dans la trompette.",
+   "words": [
+    "hat",
+    "geblasen"
+   ]
+  }
+ ],
+ "braten": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen Fisch braten.",
+   "fr": "Nous voulons faire frire du poisson.",
+   "words": [
+    "braten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er briet zwei Eier.",
+   "fr": "Il a fait cuire deux œufs à la poêle.",
+   "words": [
+    "briet"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat das Fleisch in der Pfanne gebraten.",
+   "fr": "Elle a fait rôtir la viande à la poêle.",
+   "words": [
+    "hat",
+    "gebraten"
+   ]
+  }
+ ],
+ "fangen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du den Ball fangen?",
+   "fr": "Tu peux attraper le ballon ?",
+   "words": [
+    "fangen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Katze fing eine Maus.",
+   "fr": "Le chat a attrapé une souris.",
+   "words": [
+    "fing"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Polizei hat den Dieb gefangen.",
+   "fr": "La police a attrapé le voleur.",
+   "words": [
+    "hat",
+    "gefangen"
+   ]
+  }
+ ],
+ "hängen": [
+  {
+   "slot": "inf",
+   "text": "Das Bild soll über dem Sofa hängen.",
+   "fr": "Le tableau doit être accroché au-dessus du canapé.",
+   "words": [
+    "hängen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Seine Jacke hing an der Tür.",
+   "fr": "Sa veste était accrochée à la porte.",
+   "words": [
+    "hing"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Foto hat lange an der Wand gehangen.",
+   "fr": "La photo est restée longtemps accrochée au mur.",
+   "words": [
+    "hat",
+    "gehangen"
+   ]
+  }
+ ],
+ "stoßen": [
+  {
+   "slot": "inf",
+   "text": "Du sollst die anderen nicht stoßen.",
+   "fr": "Tu ne dois pas pousser les autres.",
+   "words": [
+    "stoßen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er stieß mit dem Kopf gegen die Tür.",
+   "fr": "Il s'est cogné la tête contre la porte.",
+   "words": [
+    "stieß"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Jemand hat mich in der Menge gestoßen.",
+   "fr": "Quelqu'un m'a poussé dans la foule.",
+   "words": [
+    "hat",
+    "gestoßen"
+   ]
+  }
+ ],
+ "bringen": [
+  {
+   "slot": "inf",
+   "text": "Kannst du mir ein Glas Wasser bringen?",
+   "fr": "Tu peux m'apporter un verre d'eau ?",
+   "words": [
+    "bringen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er brachte Blumen zur Party.",
+   "fr": "Il a apporté des fleurs à la fête.",
+   "words": [
+    "brachte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat einen Kuchen gebracht.",
+   "fr": "Elle a apporté un gâteau.",
+   "words": [
+    "hat",
+    "gebracht"
+   ]
+  }
+ ],
+ "denken": [
+  {
+   "slot": "inf",
+   "text": "Ich muss an meine Mutter denken.",
+   "fr": "Je dois penser à ma mère.",
+   "words": [
+    "denken"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er dachte, du wärst krank.",
+   "fr": "Il pensait que tu étais malade.",
+   "words": [
+    "dachte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat oft an ihn gedacht.",
+   "fr": "Elle a souvent pensé à lui.",
+   "words": [
+    "hat",
+    "gedacht"
+   ]
+  }
+ ],
+ "kennen": [
+  {
+   "slot": "inf",
+   "text": "Man muss seine Nachbarn kennen.",
+   "fr": "Il faut connaître ses voisins.",
+   "words": [
+    "kennen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er kannte jeden im Dorf.",
+   "fr": "Il connaissait tout le monde au village.",
+   "words": [
+    "kannte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihn gut gekannt.",
+   "fr": "Elle l'a bien connu.",
+   "words": [
+    "hat",
+    "gekannt"
+   ]
+  }
+ ],
+ "nennen": [
+  {
+   "slot": "inf",
+   "text": "Wie wollt ihr das Baby nennen?",
+   "fr": "Comment voulez-vous nommer le bébé ?",
+   "words": [
+    "nennen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Man nannte ihn den Großen.",
+   "fr": "On le nommait le Grand.",
+   "words": [
+    "nannte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihren Hund Bello genannt.",
+   "fr": "Elle a nommé son chien Bello.",
+   "words": [
+    "hat",
+    "genannt"
+   ]
+  }
+ ],
+ "rennen": [
+  {
+   "slot": "inf",
+   "text": "Du musst nicht so rennen.",
+   "fr": "Tu n'as pas besoin de courir comme ça.",
+   "words": [
+    "rennen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er rannte zum Bahnhof.",
+   "fr": "Il a couru jusqu'à la gare.",
+   "words": [
+    "rannte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Kind ist über die Straße gerannt.",
+   "fr": "L'enfant a traversé la rue en courant.",
+   "words": [
+    "ist",
+    "gerannt"
+   ]
+  }
+ ],
+ "wissen": [
+  {
+   "slot": "inf",
+   "text": "Ich möchte die Wahrheit wissen.",
+   "fr": "Je voudrais savoir la vérité.",
+   "words": [
+    "wissen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er wusste die Antwort nicht.",
+   "fr": "Il ne savait pas la réponse.",
+   "words": [
+    "wusste"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat es die ganze Zeit gewusst.",
+   "fr": "Elle le savait depuis le début.",
+   "words": [
+    "hat",
+    "gewusst"
+   ]
+  }
+ ],
+ "brennen": [
+  {
+   "slot": "inf",
+   "text": "Das Holz wird gut brennen.",
+   "fr": "Le bois va bien brûler.",
+   "words": [
+    "brennen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Im Kamin brannte ein Feuer.",
+   "fr": "Un feu brûlait dans la cheminée.",
+   "words": [
+    "brannte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Haus hat die ganze Nacht gebrannt.",
+   "fr": "La maison a brûlé toute la nuit.",
+   "words": [
+    "hat",
+    "gebrannt"
+   ]
+  }
+ ],
+ "senden": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen ihm einen Brief senden.",
+   "fr": "Nous voulons lui envoyer une lettre.",
+   "words": [
+    "senden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der König sandte einen Boten.",
+   "fr": "Le roi a envoyé un messager.",
+   "words": [
+    "sandte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat mir herzliche Grüße gesandt.",
+   "fr": "Elle m'a envoyé ses amitiés.",
+   "words": [
+    "hat",
+    "gesandt"
+   ]
+  }
+ ],
+ "wenden": [
+  {
+   "slot": "inf",
+   "text": "Hier kannst du das Auto wenden.",
+   "fr": "Ici, tu peux faire demi-tour avec la voiture.",
+   "words": [
+    "wenden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er wandte den Kopf zur Tür.",
+   "fr": "Il a tourné la tête vers la porte.",
+   "words": [
+    "wandte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat den Kopf zur Seite gewandt.",
+   "fr": "Il a tourné la tête sur le côté.",
+   "words": [
+    "hat",
+    "gewandt"
+   ]
+  }
+ ],
+ "aufstehen": [
+  {
+   "slot": "inf",
+   "text": "Morgen muss ich früh aufstehen.",
+   "fr": "Demain, je dois me lever tôt.",
+   "words": [
+    "aufstehen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er stand um sechs Uhr auf.",
+   "fr": "Il s'est levé à six heures.",
+   "words": [
+    "stand",
+    "auf"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist heute spät aufgestanden.",
+   "fr": "Elle s'est levée tard aujourd'hui.",
+   "words": [
+    "ist",
+    "aufgestanden"
+   ]
+  }
+ ],
+ "anrufen": [
+  {
+   "slot": "inf",
+   "text": "Ich muss meine Mutter anrufen.",
+   "fr": "Je dois téléphoner à ma mère.",
+   "words": [
+    "anrufen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er rief mich gestern Abend an.",
+   "fr": "Il m'a téléphoné hier soir.",
+   "words": [
+    "rief",
+    "an"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat den Arzt angerufen.",
+   "fr": "Elle a téléphoné au médecin.",
+   "words": [
+    "hat",
+    "angerufen"
+   ]
+  }
+ ],
+ "einladen": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen alle Freunde einladen.",
+   "fr": "Nous voulons inviter tous les amis.",
+   "words": [
+    "einladen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er lud uns zum Essen ein.",
+   "fr": "Il nous a invités à manger.",
+   "words": [
+    "lud",
+    "ein"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat mich zu ihrer Hochzeit eingeladen.",
+   "fr": "Elle m'a invité à son mariage.",
+   "words": [
+    "hat",
+    "eingeladen"
+   ]
+  }
+ ],
+ "ankommen": [
+  {
+   "slot": "inf",
+   "text": "Wann wird der Zug ankommen?",
+   "fr": "Quand le train va-t-il arriver ?",
+   "words": [
+    "ankommen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er kam spät in der Nacht an.",
+   "fr": "Il est arrivé tard dans la nuit.",
+   "words": [
+    "kam",
+    "an"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Paket ist heute angekommen.",
+   "fr": "Le colis est arrivé aujourd'hui.",
+   "words": [
+    "ist",
+    "angekommen"
+   ]
+  }
+ ],
+ "abfahren": [
+  {
+   "slot": "inf",
+   "text": "Der Bus wird gleich abfahren.",
+   "fr": "Le bus va bientôt partir.",
+   "words": [
+    "abfahren"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Zug fuhr pünktlich ab.",
+   "fr": "Le train est parti à l'heure.",
+   "words": [
+    "fuhr",
+    "ab"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist schon abgefahren.",
+   "fr": "Elle est déjà partie.",
+   "words": [
+    "ist",
+    "abgefahren"
+   ]
+  }
+ ],
+ "verstehen": [
+  {
+   "slot": "inf",
+   "text": "Ich kann dich nicht verstehen.",
+   "fr": "Je n'arrive pas à te comprendre.",
+   "words": [
+    "verstehen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er verstand kein Wort.",
+   "fr": "Il n'a pas compris un mot.",
+   "words": [
+    "verstand"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat die Frage nicht verstanden.",
+   "fr": "Elle n'a pas compris la question.",
+   "words": [
+    "hat",
+    "verstanden"
+   ]
+  }
+ ],
+ "bekommen": [
+  {
+   "slot": "inf",
+   "text": "Du wirst bald einen Brief bekommen.",
+   "fr": "Tu vas bientôt recevoir une lettre.",
+   "words": [
+    "bekommen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er bekam ein Fahrrad zum Geburtstag.",
+   "fr": "Il a reçu un vélo pour son anniversaire.",
+   "words": [
+    "bekam"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat eine gute Note bekommen.",
+   "fr": "Elle a reçu une bonne note.",
+   "words": [
+    "hat",
+    "bekommen"
+   ]
+  }
+ ],
+ "beschreiben": [
+  {
+   "slot": "inf",
+   "text": "Kannst du den Mann beschreiben?",
+   "fr": "Tu peux décrire l'homme ?",
+   "words": [
+    "beschreiben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er beschrieb den Weg genau.",
+   "fr": "Il a décrit le chemin précisément.",
+   "words": [
+    "beschrieb"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihr Dorf beschrieben.",
+   "fr": "Elle a décrit son village.",
+   "words": [
+    "hat",
+    "beschrieben"
+   ]
+  }
+ ],
+ "gefallen": [
+  {
+   "slot": "inf",
+   "text": "Das Geschenk wird dir gefallen.",
+   "fr": "Le cadeau va te plaire.",
+   "words": [
+    "gefallen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Stadt gefiel ihm sehr.",
+   "fr": "La ville lui a beaucoup plu.",
+   "words": [
+    "gefiel"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Film hat ihr gut gefallen.",
+   "fr": "Le film lui a bien plu.",
+   "words": [
+    "hat",
+    "gefallen"
+   ]
+  }
+ ],
+ "verlassen": [
+  {
+   "slot": "inf",
+   "text": "Ich muss das Haus um acht verlassen.",
+   "fr": "Je dois quitter la maison à huit heures.",
+   "words": [
+    "verlassen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er verließ das Zimmer ohne ein Wort.",
+   "fr": "Il a quitté la pièce sans un mot.",
+   "words": [
+    "verließ"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihre Heimat verlassen.",
+   "fr": "Elle a quitté son pays.",
+   "words": [
+    "hat",
+    "verlassen"
+   ]
+  }
+ ],
+ "können": [
+  {
+   "slot": "inf",
+   "text": "Morgen werde ich nicht kommen können.",
+   "fr": "Demain, je ne pourrai pas venir.",
+   "words": [
+    "können"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er konnte nicht schlafen.",
+   "fr": "Il ne pouvait pas dormir.",
+   "words": [
+    "konnte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat das nicht gekonnt.",
+   "fr": "Elle n'a pas pu le faire.",
+   "words": [
+    "hat",
+    "gekonnt"
+   ]
+  }
+ ],
+ "müssen": [
+  {
+   "slot": "inf",
+   "text": "Du wirst früh aufstehen müssen.",
+   "fr": "Tu vas devoir te lever tôt.",
+   "words": [
+    "müssen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er musste lange warten.",
+   "fr": "Il a dû attendre longtemps.",
+   "words": [
+    "musste"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat zum Arzt gemusst.",
+   "fr": "Elle a dû aller chez le médecin.",
+   "words": [
+    "hat",
+    "gemusst"
+   ]
+  }
+ ],
+ "dürfen": [
+  {
+   "slot": "inf",
+   "text": "Kinder sollten draußen spielen dürfen.",
+   "fr": "Les enfants devraient avoir le droit de jouer dehors.",
+   "words": [
+    "dürfen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er durfte lange aufbleiben.",
+   "fr": "Il avait le droit de veiller tard.",
+   "words": [
+    "durfte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das hat er nicht gedurft.",
+   "fr": "Il n'en avait pas le droit.",
+   "words": [
+    "hat",
+    "gedurft"
+   ]
+  }
+ ],
+ "wollen": [
+  {
+   "slot": "inf",
+   "text": "Das musst du wirklich wollen.",
+   "fr": "Il faut vraiment que tu le veuilles.",
+   "words": [
+    "wollen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie wollte Ärztin werden.",
+   "fr": "Elle voulait devenir médecin.",
+   "words": [
+    "wollte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat es so gewollt.",
+   "fr": "Il l'a voulu ainsi.",
+   "words": [
+    "hat",
+    "gewollt"
+   ]
+  }
+ ],
+ "sollen": [
+  {
+   "slot": "inf",
+   "text": "Der Zug hätte um acht ankommen sollen.",
+   "fr": "Le train était censé arriver à huit heures.",
+   "words": [
+    "sollen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er sollte um acht hier sein.",
+   "fr": "Il était censé être ici à huit heures.",
+   "words": [
+    "sollte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das hat er nicht gesollt.",
+   "fr": "Il n'était pas censé faire ça.",
+   "words": [
+    "hat",
+    "gesollt"
+   ]
+  }
+ ],
+ "mögen": [
+  {
+   "slot": "inf",
+   "text": "Ich werde dich immer mögen.",
+   "fr": "Je t'aimerai toujours bien.",
+   "words": [
+    "mögen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Als Kind mochte er keinen Spinat.",
+   "fr": "Enfant, il n'aimait pas les épinards.",
+   "words": [
+    "mochte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihn immer gemocht.",
+   "fr": "Elle l'a toujours bien aimé.",
+   "words": [
+    "hat",
+    "gemocht"
+   ]
+  }
+ ],
+ "heben": [
+  {
+   "slot": "inf",
+   "text": "Kannst du die Kiste heben?",
+   "fr": "Tu peux soulever la caisse ?",
+   "words": [
+    "heben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er hob das Kind in die Luft.",
+   "fr": "Il a soulevé l'enfant en l'air.",
+   "words": [
+    "hob"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat den schweren Koffer gehoben.",
+   "fr": "Elle a soulevé la lourde valise.",
+   "words": [
+    "hat",
+    "gehoben"
+   ]
+  }
+ ],
+ "dreschen": [
+  {
+   "slot": "inf",
+   "text": "Im Herbst wollen die Bauern das Korn dreschen.",
+   "fr": "En automne, les paysans veulent battre le blé.",
+   "words": [
+    "dreschen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Bauer drosch das Getreide.",
+   "fr": "Le paysan a battu les céréales.",
+   "words": [
+    "drosch"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Man hat das Korn mit der Hand gedroschen.",
+   "fr": "On a battu le blé à la main.",
+   "words": [
+    "hat",
+    "gedroschen"
+   ]
+  }
+ ],
+ "fechten": [
+  {
+   "slot": "inf",
+   "text": "Sie möchte fechten lernen.",
+   "fr": "Elle voudrait apprendre l'escrime.",
+   "words": [
+    "fechten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er focht bei den Olympischen Spielen.",
+   "fr": "Il a fait de l'escrime aux Jeux olympiques.",
+   "words": [
+    "focht"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat gegen die Weltmeisterin gefochten.",
+   "fr": "Elle a fait de l'escrime contre la championne du monde.",
+   "words": [
+    "hat",
+    "gefochten"
+   ]
+  }
+ ],
+ "flechten": [
+  {
+   "slot": "inf",
+   "text": "Kannst du mir die Haare flechten?",
+   "fr": "Tu peux me tresser les cheveux ?",
+   "words": [
+    "flechten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie flocht einen Korb aus Weiden.",
+   "fr": "Elle a tressé un panier en osier.",
+   "words": [
+    "flocht"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Mutter hat ihr die Haare geflochten.",
+   "fr": "Sa mère lui a tressé les cheveux.",
+   "words": [
+    "hat",
+    "geflochten"
+   ]
+  }
+ ],
+ "quellen": [
+  {
+   "slot": "inf",
+   "text": "Die Bohnen müssen im Wasser quellen.",
+   "fr": "Les haricots doivent gonfler dans l'eau.",
+   "words": [
+    "quellen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Wasser quoll aus der Erde.",
+   "fr": "L'eau jaillissait de la terre.",
+   "words": [
+    "quoll"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Reis ist im Topf gequollen.",
+   "fr": "Le riz a gonflé dans la casserole.",
+   "words": [
+    "ist",
+    "gequollen"
+   ]
+  }
+ ],
+ "scheren": [
+  {
+   "slot": "inf",
+   "text": "Im Frühling wird der Bauer die Schafe scheren.",
+   "fr": "Au printemps, le fermier va tondre les moutons.",
+   "words": [
+    "scheren"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er schor die Schafe vor dem Sommer.",
+   "fr": "Il a tondu les moutons avant l'été.",
+   "words": [
+    "schor"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Man hat ihm die Haare geschoren.",
+   "fr": "On lui a tondu les cheveux.",
+   "words": [
+    "hat",
+    "geschoren"
+   ]
+  }
+ ],
+ "schmelzen": [
+  {
+   "slot": "inf",
+   "text": "In der Sonne wird das Eis schmelzen.",
+   "fr": "Au soleil, la glace va fondre.",
+   "words": [
+    "schmelzen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Schnee schmolz in der Sonne.",
+   "fr": "La neige a fondu au soleil.",
+   "words": [
+    "schmolz"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Butter ist geschmolzen.",
+   "fr": "Le beurre a fondu.",
+   "words": [
+    "ist",
+    "geschmolzen"
+   ]
+  }
+ ],
+ "schwellen": [
+  {
+   "slot": "inf",
+   "text": "Dein Knöchel wird schwellen.",
+   "fr": "Ta cheville va enfler.",
+   "words": [
+    "schwellen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sein Gesicht schwoll nach dem Stich.",
+   "fr": "Son visage a enflé après la piqûre.",
+   "words": [
+    "schwoll"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Fluss ist nach dem Regen geschwollen.",
+   "fr": "La rivière a gonflé après la pluie.",
+   "words": [
+    "ist",
+    "geschwollen"
+   ]
+  }
+ ],
+ "erlöschen": [
+  {
+   "slot": "inf",
+   "text": "Das Feuer darf nicht erlöschen.",
+   "fr": "Le feu ne doit pas s'éteindre.",
+   "words": [
+    "erlöschen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Kerze erlosch im Wind.",
+   "fr": "La bougie s'est éteinte dans le vent.",
+   "words": [
+    "erlosch"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Licht ist plötzlich erloschen.",
+   "fr": "La lumière s'est soudain éteinte.",
+   "words": [
+    "ist",
+    "erloschen"
+   ]
+  }
+ ],
+ "schwören": [
+  {
+   "slot": "inf",
+   "text": "Kannst du das schwören?",
+   "fr": "Tu peux le jurer ?",
+   "words": [
+    "schwören"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er schwor, die Wahrheit zu sagen.",
+   "fr": "Il a juré de dire la vérité.",
+   "words": [
+    "schwor"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihm ewige Treue geschworen.",
+   "fr": "Elle lui a juré fidélité éternelle.",
+   "words": [
+    "hat",
+    "geschworen"
+   ]
+  }
+ ],
+ "lügen": [
+  {
+   "slot": "inf",
+   "text": "Du sollst nicht lügen.",
+   "fr": "Tu ne dois pas mentir.",
+   "words": [
+    "lügen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er log, ohne rot zu werden.",
+   "fr": "Il mentait sans rougir.",
+   "words": [
+    "log"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat noch nie gelogen.",
+   "fr": "Elle n'a jamais menti.",
+   "words": [
+    "hat",
+    "gelogen"
+   ]
+  }
+ ],
+ "saufen": [
+  {
+   "slot": "inf",
+   "text": "Die Pferde wollen am Fluss saufen.",
+   "fr": "Les chevaux veulent boire à la rivière.",
+   "words": [
+    "saufen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Kuh soff aus dem Eimer.",
+   "fr": "La vache a bu dans le seau.",
+   "words": [
+    "soff"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat auf der Party zu viel gesoffen.",
+   "fr": "Il a trop picolé à la fête.",
+   "words": [
+    "hat",
+    "gesoffen"
+   ]
+  }
+ ],
+ "saugen": [
+  {
+   "slot": "inf",
+   "text": "Das Baby will an der Flasche saugen.",
+   "fr": "Le bébé veut téter son biberon.",
+   "words": [
+    "saugen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Biene sog Nektar aus der Blüte.",
+   "fr": "L'abeille a aspiré le nectar de la fleur.",
+   "words": [
+    "sog"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Mücke hat Blut gesogen.",
+   "fr": "Le moustique a sucé du sang.",
+   "words": [
+    "hat",
+    "gesogen"
+   ]
+  }
+ ],
+ "backen": [
+  {
+   "slot": "inf",
+   "text": "Wir wollen einen Kuchen backen.",
+   "fr": "Nous voulons faire cuire un gâteau.",
+   "words": [
+    "backen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie backte Brot für die ganze Familie.",
+   "fr": "Elle faisait cuire du pain pour toute la famille.",
+   "words": [
+    "backte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat Kekse gebacken.",
+   "fr": "Il a fait cuire des biscuits.",
+   "words": [
+    "hat",
+    "gebacken"
+   ]
+  }
+ ],
+ "hauen": [
+  {
+   "slot": "inf",
+   "text": "Du sollst deinen Bruder nicht hauen.",
+   "fr": "Tu ne dois pas taper ton frère.",
+   "words": [
+    "hauen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er haute mit der Faust auf den Tisch.",
+   "fr": "Il a tapé du poing sur la table.",
+   "words": [
+    "haute"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Wer hat dich gehauen?",
+   "fr": "Qui t'a frappé ?",
+   "words": [
+    "hat",
+    "gehauen"
+   ]
+  }
+ ],
+ "mahlen": [
+  {
+   "slot": "inf",
+   "text": "Wir müssen den Kaffee mahlen.",
+   "fr": "Nous devons moudre le café.",
+   "words": [
+    "mahlen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Müller mahlte das Korn.",
+   "fr": "Le meunier a moulu le grain.",
+   "words": [
+    "mahlte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat den Pfeffer frisch gemahlen.",
+   "fr": "Elle a moulu le poivre frais.",
+   "words": [
+    "hat",
+    "gemahlen"
+   ]
+  }
+ ],
+ "melken": [
+  {
+   "slot": "inf",
+   "text": "Der Bauer muss die Kühe melken.",
+   "fr": "Le fermier doit traire les vaches.",
+   "words": [
+    "melken"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie melkte jeden Morgen die Ziege.",
+   "fr": "Elle trayait la chèvre chaque matin.",
+   "words": [
+    "melkte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat die Kühe gemolken.",
+   "fr": "Il a trait les vaches.",
+   "words": [
+    "hat",
+    "gemolken"
+   ]
+  }
+ ],
+ "salzen": [
+  {
+   "slot": "inf",
+   "text": "Du musst die Suppe noch salzen.",
+   "fr": "Tu dois encore saler la soupe.",
+   "words": [
+    "salzen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er salzte das Fleisch.",
+   "fr": "Il a salé la viande.",
+   "words": [
+    "salzte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat die Kartoffeln zu stark gesalzen.",
+   "fr": "Elle a trop salé les pommes de terre.",
+   "words": [
+    "hat",
+    "gesalzen"
+   ]
+  }
+ ],
+ "spalten": [
+  {
+   "slot": "inf",
+   "text": "Er muss noch Holz spalten.",
+   "fr": "Il doit encore fendre du bois.",
+   "words": [
+    "spalten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er spaltete den Stamm mit der Axt.",
+   "fr": "Il a fendu le tronc avec la hache.",
+   "words": [
+    "spaltete"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Blitz hat den Baum gespalten.",
+   "fr": "La foudre a fendu l'arbre.",
+   "words": [
+    "hat",
+    "gespalten"
+   ]
+  }
+ ],
+ "bersten": [
+  {
+   "slot": "inf",
+   "text": "Der Damm könnte bersten.",
+   "fr": "Le barrage pourrait éclater.",
+   "words": [
+    "bersten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Das Eis barst unter seinen Füßen.",
+   "fr": "La glace a éclaté sous ses pieds.",
+   "words": [
+    "barst"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Scheibe ist geborsten.",
+   "fr": "La vitre a éclaté.",
+   "words": [
+    "ist",
+    "geborsten"
+   ]
+  }
+ ],
+ "bewegen": [
+  {
+   "slot": "inf",
+   "text": "Nichts konnte ihn dazu bewegen, zu bleiben.",
+   "fr": "Rien n'a pu le décider à rester.",
+   "words": [
+    "bewegen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Ihre Rede bewog ihn zum Bleiben.",
+   "fr": "Son discours l'a décidé à rester.",
+   "words": [
+    "bewog"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Was hat dich zu diesem Schritt bewogen?",
+   "fr": "Qu'est-ce qui t'a incité à faire ce pas ?",
+   "words": [
+    "hat",
+    "bewogen"
+   ]
+  }
+ ],
+ "dingen": [
+  {
+   "slot": "inf",
+   "text": "Er wollte einen Mörder dingen.",
+   "fr": "Il voulait engager un tueur.",
+   "words": [
+    "dingen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Graf dingte zwei Diener.",
+   "fr": "Le comte a engagé deux serviteurs.",
+   "words": [
+    "dingte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Man hat einen Spion gedungen.",
+   "fr": "On a soudoyé un espion.",
+   "words": [
+    "hat",
+    "gedungen"
+   ]
+  }
+ ],
+ "dünken": [
+  {
+   "slot": "inf",
+   "text": "Das will mich seltsam dünken.",
+   "fr": "Cela me semble étrange.",
+   "words": [
+    "dünken"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Es dünkte ihn, er sei allein.",
+   "fr": "Il lui semblait qu'il était seul.",
+   "words": [
+    "dünkte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Es hat ihn gedünkt, dass sie lügt.",
+   "fr": "Il lui a semblé qu'elle mentait.",
+   "words": [
+    "hat",
+    "gedünkt"
+   ]
+  }
+ ],
+ "gären": [
+  {
+   "slot": "inf",
+   "text": "Der Most muss noch gären.",
+   "fr": "Le moût doit encore fermenter.",
+   "words": [
+    "gären"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Wein gor im Keller.",
+   "fr": "Le vin a fermenté à la cave.",
+   "words": [
+    "gor"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Saft hat lange gegoren.",
+   "fr": "Le jus a fermenté longtemps.",
+   "words": [
+    "hat",
+    "gegoren"
+   ]
+  }
+ ],
+ "genesen": [
+  {
+   "slot": "inf",
+   "text": "Er wird bald genesen.",
+   "fr": "Il va bientôt guérir.",
+   "words": [
+    "genesen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie genas schnell von der Grippe.",
+   "fr": "Elle s'est vite remise de la grippe.",
+   "words": [
+    "genas"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er ist von seiner Krankheit genesen.",
+   "fr": "Il s'est remis de sa maladie.",
+   "words": [
+    "ist",
+    "genesen"
+   ]
+  }
+ ],
+ "glimmen": [
+  {
+   "slot": "inf",
+   "text": "Die Kohlen werden noch lange glimmen.",
+   "fr": "Les braises vont encore rougeoyer longtemps.",
+   "words": [
+    "glimmen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Im Ofen glomm noch die Glut.",
+   "fr": "Dans le poêle, les braises rougeoyaient encore.",
+   "words": [
+    "glomm"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Die Zigarette hat noch geglommen.",
+   "fr": "La cigarette rougeoyait encore.",
+   "words": [
+    "hat",
+    "geglommen"
+   ]
+  }
+ ],
+ "kiesen": [
+  {
+   "slot": "inf",
+   "text": "Das Volk wird einen neuen König kiesen.",
+   "fr": "Le peuple va élire un nouveau roi.",
+   "words": [
+    "kiesen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er kor sie zu seiner Frau.",
+   "fr": "Il l'a choisie pour épouse.",
+   "words": [
+    "kor"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Volk hat ihn zum König gekoren.",
+   "fr": "Le peuple l'a élu roi.",
+   "words": [
+    "hat",
+    "gekoren"
+   ]
+  }
+ ],
+ "klimmen": [
+  {
+   "slot": "inf",
+   "text": "Er musste über die Mauer klimmen.",
+   "fr": "Il a dû grimper par-dessus le mur.",
+   "words": [
+    "klimmen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er klomm auf den Felsen.",
+   "fr": "Il a grimpé sur le rocher.",
+   "words": [
+    "klomm"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie ist auf den Baum geklommen.",
+   "fr": "Elle a grimpé dans l'arbre.",
+   "words": [
+    "ist",
+    "geklommen"
+   ]
+  }
+ ],
+ "schelten": [
+  {
+   "slot": "inf",
+   "text": "Du sollst ihn nicht schelten.",
+   "fr": "Tu ne dois pas le gronder.",
+   "words": [
+    "schelten"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Mutter schalt das Kind.",
+   "fr": "La mère a grondé l'enfant.",
+   "words": [
+    "schalt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Lehrer hat ihn gescholten.",
+   "fr": "Le maître l'a réprimandé.",
+   "words": [
+    "hat",
+    "gescholten"
+   ]
+  }
+ ],
+ "schinden": [
+  {
+   "slot": "inf",
+   "text": "Man darf Tiere nicht schinden.",
+   "fr": "On ne doit pas maltraiter les animaux.",
+   "words": [
+    "schinden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Bauer schindete seine Pferde.",
+   "fr": "Le fermier maltraitait ses chevaux.",
+   "words": [
+    "schindete"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat seine Arbeiter geschunden.",
+   "fr": "Il a exploité ses ouvriers.",
+   "words": [
+    "hat",
+    "geschunden"
+   ]
+  }
+ ],
+ "sieden": [
+  {
+   "slot": "inf",
+   "text": "Das Wasser muss sieden.",
+   "fr": "L'eau doit bouillir.",
+   "words": [
+    "sieden"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie sott die Eier zehn Minuten.",
+   "fr": "Elle a fait bouillir les œufs dix minutes.",
+   "words": [
+    "sott"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat das Fleisch gesotten.",
+   "fr": "Il a fait bouillir la viande.",
+   "words": [
+    "hat",
+    "gesotten"
+   ]
+  }
+ ],
+ "sinnen": [
+  {
+   "slot": "inf",
+   "text": "Er begann, auf Rache zu sinnen.",
+   "fr": "Il a commencé à songer à se venger.",
+   "words": [
+    "sinnen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sie sann lange über seine Worte.",
+   "fr": "Elle a longtemps médité ses paroles.",
+   "words": [
+    "sann"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat lange auf Rache gesonnen.",
+   "fr": "Il a longtemps songé à se venger.",
+   "words": [
+    "hat",
+    "gesonnen"
+   ]
+  }
+ ],
+ "speien": [
+  {
+   "slot": "inf",
+   "text": "Der Drache kann Feuer speien.",
+   "fr": "Le dragon sait cracher du feu.",
+   "words": [
+    "speien"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Drache spie Feuer.",
+   "fr": "Le dragon a craché du feu.",
+   "words": [
+    "spie"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Vulkan hat Lava gespien.",
+   "fr": "Le volcan a craché de la lave.",
+   "words": [
+    "hat",
+    "gespien"
+   ]
+  }
+ ],
+ "spleißen": [
+  {
+   "slot": "inf",
+   "text": "Der Seemann kann ein Seil spleißen.",
+   "fr": "Le marin sait épisser une corde.",
+   "words": [
+    "spleißen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er spliss das Tau.",
+   "fr": "Il a épissé le cordage.",
+   "words": [
+    "spliss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Er hat die beiden Taue gesplissen.",
+   "fr": "Il a épissé les deux cordages.",
+   "words": [
+    "hat",
+    "gesplissen"
+   ]
+  }
+ ],
+ "sprießen": [
+  {
+   "slot": "inf",
+   "text": "Bald wird das Gras sprießen.",
+   "fr": "Bientôt, l'herbe va pousser.",
+   "words": [
+    "sprießen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Überall spross das erste Grün.",
+   "fr": "Partout, la première verdure poussait.",
+   "words": [
+    "spross"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Im Garten ist der Salat gesprossen.",
+   "fr": "Dans le jardin, la salade a germé.",
+   "words": [
+    "ist",
+    "gesprossen"
+   ]
+  }
+ ],
+ "stieben": [
+  {
+   "slot": "inf",
+   "text": "Gleich werden die Funken stieben.",
+   "fr": "Les étincelles vont bientôt jaillir.",
+   "words": [
+    "stieben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Ein Funke stob aus dem Feuer.",
+   "fr": "Une étincelle a jailli du feu.",
+   "words": [
+    "stob"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Der Staub ist in alle Richtungen gestoben.",
+   "fr": "La poussière s'est dispersée dans toutes les directions.",
+   "words": [
+    "ist",
+    "gestoben"
+   ]
+  }
+ ],
+ "triefen": [
+  {
+   "slot": "inf",
+   "text": "Nach dem Regen wird das Dach triefen.",
+   "fr": "Après la pluie, le toit va ruisseler.",
+   "words": [
+    "triefen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sein Mantel triefte vor Nässe.",
+   "fr": "Son manteau ruisselait d'eau.",
+   "words": [
+    "triefte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Das Dach hat den ganzen Tag getrieft.",
+   "fr": "Le toit a dégoutté toute la journée.",
+   "words": [
+    "hat",
+    "getrieft"
+   ]
+  }
+ ],
+ "trügen": [
+  {
+   "slot": "inf",
+   "text": "Der Schein kann trügen.",
+   "fr": "Les apparences peuvent tromper.",
+   "words": [
+    "trügen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Sein Gefühl trog ihn nicht.",
+   "fr": "Son intuition ne le trompait pas.",
+   "words": [
+    "trog"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Ihr Gedächtnis hat sie getrogen.",
+   "fr": "Sa mémoire l'a trompée.",
+   "words": [
+    "hat",
+    "getrogen"
+   ]
+  }
+ ],
+ "verdrießen": [
+  {
+   "slot": "inf",
+   "text": "Das soll dich nicht verdrießen.",
+   "fr": "Cela ne doit pas te contrarier.",
+   "words": [
+    "verdrießen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Regen verdross ihn.",
+   "fr": "La pluie l'a contrarié.",
+   "words": [
+    "verdross"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Seine Antwort hat sie verdrossen.",
+   "fr": "Sa réponse l'a contrariée.",
+   "words": [
+    "hat",
+    "verdrossen"
+   ]
+  }
+ ],
+ "verschleißen": [
+  {
+   "slot": "inf",
+   "text": "Diese Schuhe werden schnell verschleißen.",
+   "fr": "Ces chaussures vont vite s'user.",
+   "words": [
+    "verschleißen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Er verschliss drei Paar Schuhe im Jahr.",
+   "fr": "Il usait trois paires de chaussures par an.",
+   "words": [
+    "verschliss"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihre Jacke völlig verschlissen.",
+   "fr": "Elle a complètement usé sa veste.",
+   "words": [
+    "hat",
+    "verschlissen"
+   ]
+  }
+ ],
+ "wägen": [
+  {
+   "slot": "inf",
+   "text": "Man muss jedes Wort wägen.",
+   "fr": "Il faut peser chaque mot.",
+   "words": [
+    "wägen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Der Richter wog die Argumente.",
+   "fr": "Le juge a soupesé les arguments.",
+   "words": [
+    "wog"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat ihre Worte gut gewogen.",
+   "fr": "Elle a bien pesé ses mots.",
+   "words": [
+    "hat",
+    "gewogen"
+   ]
+  }
+ ],
+ "weben": [
+  {
+   "slot": "inf",
+   "text": "Sie möchte einen Teppich weben.",
+   "fr": "Elle voudrait tisser un tapis.",
+   "words": [
+    "weben"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Die Spinne webte ein Netz.",
+   "fr": "L'araignée a tissé une toile.",
+   "words": [
+    "webte"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Sie hat den Stoff von Hand gewebt.",
+   "fr": "Elle a tissé le tissu à la main.",
+   "words": [
+    "hat",
+    "gewebt"
+   ]
+  }
+ ],
+ "zeihen": [
+  {
+   "slot": "inf",
+   "text": "Niemand darf ihn der Lüge zeihen.",
+   "fr": "Personne ne peut l'accuser de mensonge.",
+   "words": [
+    "zeihen"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Man zieh ihn des Verrats.",
+   "fr": "On l'a accusé de trahison.",
+   "words": [
+    "zieh"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Man hat ihn der Lüge geziehen.",
+   "fr": "On l'a accusé de mensonge.",
+   "words": [
+    "hat",
+    "geziehen"
+   ]
+  }
+ ]
+}

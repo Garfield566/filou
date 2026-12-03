@@ -1,0 +1,5020 @@
+{
+ "be": [
+  {
+   "slot": "inf",
+   "text": "I want to be a doctor.",
+   "fr": "Je veux être médecin.",
+   "words": [
+    "be"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She was very tired yesterday.",
+   "fr": "Elle était très fatiguée hier.",
+   "words": [
+    "was"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you ever been to London?",
+   "fr": "Tu as déjà été à Londres ?",
+   "words": [
+    "been"
+   ]
+  }
+ ],
+ "have": [
+  {
+   "slot": "inf",
+   "text": "We have a big garden.",
+   "fr": "Nous avons un grand jardin.",
+   "words": [
+    "have"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He had a red bike when he was young.",
+   "fr": "Il avait un vélo rouge quand il était jeune.",
+   "words": [
+    "had"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have had this car for ten years.",
+   "fr": "J'ai cette voiture depuis dix ans.",
+   "words": [
+    "had"
+   ]
+  }
+ ],
+ "do": [
+  {
+   "slot": "inf",
+   "text": "What do you want to do tonight?",
+   "fr": "Qu'est-ce que tu veux faire ce soir ?",
+   "words": [
+    "do"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I did my homework after dinner.",
+   "fr": "J'ai fait mes devoirs après le dîner.",
+   "words": [
+    "did"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you done the shopping?",
+   "fr": "Tu as fait les courses ?",
+   "words": [
+    "done"
+   ]
+  }
+ ],
+ "go": [
+  {
+   "slot": "inf",
+   "text": "I go to school by bus.",
+   "fr": "Je vais à l'école en bus.",
+   "words": [
+    "go"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We went to the beach last summer.",
+   "fr": "Nous sommes allés à la plage l'été dernier.",
+   "words": [
+    "went"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has gone to the market.",
+   "fr": "Elle est allée au marché.",
+   "words": [
+    "gone"
+   ]
+  }
+ ],
+ "come": [
+  {
+   "slot": "inf",
+   "text": "Can you come to my party?",
+   "fr": "Tu peux venir à ma fête ?",
+   "words": [
+    "come"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "My cousins came for dinner on Sunday.",
+   "fr": "Mes cousins sont venus dîner dimanche.",
+   "words": [
+    "came"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has come to help us.",
+   "fr": "Elle est venue nous aider.",
+   "words": [
+    "come"
+   ]
+  }
+ ],
+ "become": [
+  {
+   "slot": "inf",
+   "text": "He wants to become a pilot.",
+   "fr": "Il veut devenir pilote.",
+   "words": [
+    "become"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She became a teacher in 2010.",
+   "fr": "Elle est devenue professeure en 2010.",
+   "words": [
+    "became"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The town has become very popular.",
+   "fr": "La ville est devenue très populaire.",
+   "words": [
+    "become"
+   ]
+  }
+ ],
+ "run": [
+  {
+   "slot": "inf",
+   "text": "I run in the park every morning.",
+   "fr": "Je cours dans le parc tous les matins.",
+   "words": [
+    "run"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The children ran to the door.",
+   "fr": "Les enfants ont couru jusqu'à la porte.",
+   "words": [
+    "ran"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has run ten kilometres today.",
+   "fr": "Il a couru dix kilomètres aujourd'hui.",
+   "words": [
+    "run"
+   ]
+  }
+ ],
+ "lie": [
+  {
+   "slot": "inf",
+   "text": "I like to lie on the beach in the sun.",
+   "fr": "J'aime être allongé sur la plage au soleil.",
+   "words": [
+    "lie"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The cat lay in the sun all afternoon.",
+   "fr": "Le chat est resté allongé au soleil tout l'après-midi.",
+   "words": [
+    "lay"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has lain in bed all day.",
+   "fr": "Il est resté allongé au lit toute la journée.",
+   "words": [
+    "lain"
+   ]
+  }
+ ],
+ "see": [
+  {
+   "slot": "inf",
+   "text": "I can see the sea from my window.",
+   "fr": "Je vois la mer de ma fenêtre.",
+   "words": [
+    "see"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We saw a good film last night.",
+   "fr": "Nous avons vu un bon film hier soir.",
+   "words": [
+    "saw"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you seen my keys?",
+   "fr": "Tu as vu mes clés ?",
+   "words": [
+    "seen"
+   ]
+  }
+ ],
+ "eat": [
+  {
+   "slot": "inf",
+   "text": "Let's eat in the garden.",
+   "fr": "Mangeons dans le jardin.",
+   "words": [
+    "eat"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "They ate pizza on Friday.",
+   "fr": "Ils ont mangé une pizza vendredi.",
+   "words": [
+    "ate"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I haven't eaten anything today.",
+   "fr": "Je n'ai rien mangé aujourd'hui.",
+   "words": [
+    "eaten"
+   ]
+  }
+ ],
+ "fall": [
+  {
+   "slot": "inf",
+   "text": "Be careful, you might fall.",
+   "fr": "Fais attention, tu pourrais tomber.",
+   "words": [
+    "fall"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The old tree fell in the storm.",
+   "fr": "Le vieil arbre est tombé pendant la tempête.",
+   "words": [
+    "fell"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The baby has fallen off the bed.",
+   "fr": "Le bébé est tombé du lit.",
+   "words": [
+    "fallen"
+   ]
+  }
+ ],
+ "cut": [
+  {
+   "slot": "inf",
+   "text": "Can you cut the bread, please?",
+   "fr": "Tu peux couper le pain, s'il te plaît ?",
+   "words": [
+    "cut"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She cut her finger yesterday.",
+   "fr": "Elle s'est coupé le doigt hier.",
+   "words": [
+    "cut"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have cut the grass.",
+   "fr": "J'ai coupé l'herbe.",
+   "words": [
+    "cut"
+   ]
+  }
+ ],
+ "put": [
+  {
+   "slot": "inf",
+   "text": "Where should I put the box?",
+   "fr": "Où est-ce que je dois mettre la boîte ?",
+   "words": [
+    "put"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He put his coat on the chair this morning.",
+   "fr": "Il a mis son manteau sur la chaise ce matin.",
+   "words": [
+    "put"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have put the milk in the fridge.",
+   "fr": "J'ai mis le lait dans le frigo.",
+   "words": [
+    "put"
+   ]
+  }
+ ],
+ "let": [
+  {
+   "slot": "inf",
+   "text": "Please let me help you.",
+   "fr": "S'il te plaît, laisse-moi t'aider.",
+   "words": [
+    "let"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "My parents let me stay up late last night.",
+   "fr": "Mes parents m'ont laissé veiller tard hier soir.",
+   "words": [
+    "let"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "They have never let the dog sleep on the sofa.",
+   "fr": "Ils n'ont jamais laissé le chien dormir sur le canapé.",
+   "words": [
+    "let"
+   ]
+  }
+ ],
+ "set": [
+  {
+   "slot": "inf",
+   "text": "We need to set a date for the meeting.",
+   "fr": "Nous devons fixer une date pour la réunion.",
+   "words": [
+    "set"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The teacher set the rules on the first day.",
+   "fr": "Le professeur a fixé les règles le premier jour.",
+   "words": [
+    "set"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have they set a price for the house?",
+   "fr": "Est-ce qu'ils ont fixé un prix pour la maison ?",
+   "words": [
+    "set"
+   ]
+  }
+ ],
+ "hit": [
+  {
+   "slot": "inf",
+   "text": "Don't hit your brother!",
+   "fr": "Ne frappe pas ton frère !",
+   "words": [
+    "hit"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Someone hit me on the head yesterday.",
+   "fr": "Quelqu'un m'a frappé à la tête hier.",
+   "words": [
+    "hit"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The storm has hit the coast.",
+   "fr": "La tempête a frappé la côte.",
+   "words": [
+    "hit"
+   ]
+  }
+ ],
+ "hurt": [
+  {
+   "slot": "inf",
+   "text": "Don't hurt the cat.",
+   "fr": "Ne blesse pas le chat.",
+   "words": [
+    "hurt"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He hurt his leg playing football last week.",
+   "fr": "Il s'est blessé à la jambe en jouant au foot la semaine dernière.",
+   "words": [
+    "hurt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Two people have been hurt in the accident.",
+   "fr": "Deux personnes ont été blessées dans l'accident.",
+   "words": [
+    "hurt"
+   ]
+  }
+ ],
+ "shut": [
+  {
+   "slot": "inf",
+   "text": "Please shut the door.",
+   "fr": "S'il te plaît, ferme la porte.",
+   "words": [
+    "shut"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She shut the window because it was cold.",
+   "fr": "Elle a fermé la fenêtre parce qu'il faisait froid.",
+   "words": [
+    "shut"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The shop has shut for the day.",
+   "fr": "Le magasin a fermé pour la journée.",
+   "words": [
+    "shut"
+   ]
+  }
+ ],
+ "cost": [
+  {
+   "slot": "inf",
+   "text": "How much does this bag cost?",
+   "fr": "Combien coûte ce sac ?",
+   "words": [
+    "cost"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The tickets cost twenty pounds last year.",
+   "fr": "Les billets coûtaient vingt livres l'année dernière.",
+   "words": [
+    "cost"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The repairs have cost a lot of money.",
+   "fr": "Les réparations ont coûté beaucoup d'argent.",
+   "words": [
+    "cost"
+   ]
+  }
+ ],
+ "read": [
+  {
+   "slot": "inf",
+   "text": "I like to read in bed.",
+   "fr": "J'aime lire au lit.",
+   "words": [
+    "read"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She read the whole book last weekend.",
+   "fr": "Elle a lu tout le livre le week-end dernier.",
+   "words": [
+    "read"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you read his new novel?",
+   "fr": "Tu as lu son nouveau roman ?",
+   "words": [
+    "read"
+   ]
+  }
+ ],
+ "spread": [
+  {
+   "slot": "inf",
+   "text": "Rats can spread disease.",
+   "fr": "Les rats peuvent répandre des maladies.",
+   "words": [
+    "spread"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The news spread quickly through the village.",
+   "fr": "La nouvelle s'est répandue vite dans le village.",
+   "words": [
+    "spread"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The fire has spread to the forest.",
+   "fr": "Le feu s'est répandu jusqu'à la forêt.",
+   "words": [
+    "spread"
+   ]
+  }
+ ],
+ "quit": [
+  {
+   "slot": "inf",
+   "text": "I want to quit my job.",
+   "fr": "Je veux quitter mon travail.",
+   "words": [
+    "quit"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He quit the team after one season.",
+   "fr": "Il a quitté l'équipe après une saison.",
+   "words": [
+    "quit"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has quit her job at the bank.",
+   "fr": "Elle a quitté son poste à la banque.",
+   "words": [
+    "quit"
+   ]
+  }
+ ],
+ "bet": [
+  {
+   "slot": "inf",
+   "text": "I bet you can't do it.",
+   "fr": "Je parie que tu n'y arriveras pas.",
+   "words": [
+    "bet"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He bet ten euros on the match last night.",
+   "fr": "Il a parié dix euros sur le match hier soir.",
+   "words": [
+    "bet"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have never bet on a horse.",
+   "fr": "Je n'ai jamais parié sur un cheval.",
+   "words": [
+    "bet"
+   ]
+  }
+ ],
+ "burst": [
+  {
+   "slot": "inf",
+   "text": "The balloon will burst if you touch it.",
+   "fr": "Le ballon va éclater si tu le touches.",
+   "words": [
+    "burst"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "A pipe burst in the kitchen last night.",
+   "fr": "Un tuyau a éclaté dans la cuisine hier soir.",
+   "words": [
+    "burst"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The tyre has burst.",
+   "fr": "Le pneu a éclaté.",
+   "words": [
+    "burst"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "slot": "inf",
+   "text": "The fisherman wants to cast his net.",
+   "fr": "Le pêcheur veut jeter son filet.",
+   "words": [
+    "cast"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He cast a stone into the lake.",
+   "fr": "Il a jeté une pierre dans le lac.",
+   "words": [
+    "cast"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The net has been cast into the sea.",
+   "fr": "Le filet a été jeté à la mer.",
+   "words": [
+    "cast"
+   ]
+  }
+ ],
+ "broadcast": [
+  {
+   "slot": "inf",
+   "text": "They will broadcast the match live.",
+   "fr": "Ils vont diffuser le match en direct.",
+   "words": [
+    "broadcast"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The BBC broadcast the concert last night.",
+   "fr": "La BBC a diffusé le concert hier soir.",
+   "words": [
+    "broadcast"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The interview has been broadcast on the radio.",
+   "fr": "L'interview a été diffusée à la radio.",
+   "words": [
+    "broadcast"
+   ]
+  }
+ ],
+ "bid": [
+  {
+   "slot": "inf",
+   "text": "I want to bid for that old clock.",
+   "fr": "Je veux faire une offre pour cette vieille horloge.",
+   "words": [
+    "bid"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She bid fifty pounds for the painting yesterday.",
+   "fr": "Elle a fait une offre de cinquante livres pour le tableau hier.",
+   "words": [
+    "bid"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Nobody has bid for the car yet.",
+   "fr": "Personne n'a encore fait d'offre pour la voiture.",
+   "words": [
+    "bid"
+   ]
+  }
+ ],
+ "rid": [
+  {
+   "slot": "inf",
+   "text": "We must rid the house of mice.",
+   "fr": "Nous devons débarrasser la maison des souris.",
+   "words": [
+    "rid"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The new mayor rid the town of crime.",
+   "fr": "Le nouveau maire a débarrassé la ville de la criminalité.",
+   "words": [
+    "rid"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The garden has been rid of weeds.",
+   "fr": "Le jardin a été débarrassé des mauvaises herbes.",
+   "words": [
+    "rid"
+   ]
+  }
+ ],
+ "shed": [
+  {
+   "slot": "inf",
+   "text": "Snakes shed their skin.",
+   "fr": "Les serpents perdent leur peau.",
+   "words": [
+    "shed"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The trees shed their leaves early last autumn.",
+   "fr": "Les arbres ont perdu leurs feuilles tôt l'automne dernier.",
+   "words": [
+    "shed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has shed a few tears.",
+   "fr": "Elle a versé quelques larmes.",
+   "words": [
+    "shed"
+   ]
+  }
+ ],
+ "slit": [
+  {
+   "slot": "inf",
+   "text": "Slit the envelope with a knife.",
+   "fr": "Fends l'enveloppe avec un couteau.",
+   "words": [
+    "slit"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He slit the bag open with a knife.",
+   "fr": "Il a fendu le sac avec un couteau.",
+   "words": [
+    "slit"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The bag has been slit open with a knife.",
+   "fr": "Le sac a été fendu avec un couteau.",
+   "words": [
+    "slit"
+   ]
+  }
+ ],
+ "split": [
+  {
+   "slot": "inf",
+   "text": "We need to split the group into three teams.",
+   "fr": "Nous devons diviser le groupe en trois équipes.",
+   "words": [
+    "split"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We split the cake into eight pieces.",
+   "fr": "Nous avons divisé le gâteau en huit parts.",
+   "words": [
+    "split"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The class has been split into two groups.",
+   "fr": "La classe a été divisée en deux groupes.",
+   "words": [
+    "split"
+   ]
+  }
+ ],
+ "thrust": [
+  {
+   "slot": "inf",
+   "text": "Don't thrust him against the wall!",
+   "fr": "Ne le pousse pas violemment contre le mur !",
+   "words": [
+    "thrust"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He thrust the door open and ran out.",
+   "fr": "Il a poussé violemment la porte et il est sorti en courant.",
+   "words": [
+    "thrust"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The boat has been thrust onto the rocks by the waves.",
+   "fr": "Le bateau a été poussé violemment sur les rochers par les vagues.",
+   "words": [
+    "thrust"
+   ]
+  }
+ ],
+ "wed": [
+  {
+   "slot": "inf",
+   "text": "He wants to wed her in June.",
+   "fr": "Il veut l'épouser en juin.",
+   "words": [
+    "wed"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The prince wed a farmer's daughter.",
+   "fr": "Le prince a épousé la fille d'un fermier.",
+   "words": [
+    "wed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has finally wed his childhood sweetheart.",
+   "fr": "Il a enfin épousé son amour d'enfance.",
+   "words": [
+    "wed"
+   ]
+  }
+ ],
+ "wet": [
+  {
+   "slot": "inf",
+   "text": "Wet the cloth before you clean the table.",
+   "fr": "Mouille le chiffon avant de nettoyer la table.",
+   "words": [
+    "wet"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The baby wet the bed last night.",
+   "fr": "Le bébé a mouillé le lit hier soir.",
+   "words": [
+    "wet"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The rain has wet all the washing.",
+   "fr": "La pluie a mouillé tout le linge.",
+   "words": [
+    "wet"
+   ]
+  }
+ ],
+ "knit": [
+  {
+   "slot": "inf",
+   "text": "My grandmother likes to knit.",
+   "fr": "Ma grand-mère aime tricoter.",
+   "words": [
+    "knit"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She knit a scarf for me last winter.",
+   "fr": "Elle m'a tricoté une écharpe l'hiver dernier.",
+   "words": [
+    "knit"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have knit three hats this month.",
+   "fr": "J'ai tricoté trois bonnets ce mois-ci.",
+   "words": [
+    "knit"
+   ]
+  }
+ ],
+ "keep": [
+  {
+   "slot": "inf",
+   "text": "You can keep the change.",
+   "fr": "Tu peux garder la monnaie.",
+   "words": [
+    "keep"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She kept all his letters.",
+   "fr": "Elle a gardé toutes ses lettres.",
+   "words": [
+    "kept"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have kept your photo for years.",
+   "fr": "Je garde ta photo depuis des années.",
+   "words": [
+    "kept"
+   ]
+  }
+ ],
+ "sleep": [
+  {
+   "slot": "inf",
+   "text": "I can't sleep when it's hot.",
+   "fr": "Je n'arrive pas à dormir quand il fait chaud.",
+   "words": [
+    "sleep"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The baby slept all night.",
+   "fr": "Le bébé a dormi toute la nuit.",
+   "words": [
+    "slept"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I haven't slept for two days.",
+   "fr": "Je n'ai pas dormi depuis deux jours.",
+   "words": [
+    "slept"
+   ]
+  }
+ ],
+ "feel": [
+  {
+   "slot": "inf",
+   "text": "Some people don't feel the cold.",
+   "fr": "Certaines personnes ne ressentent pas le froid.",
+   "words": [
+    "feel"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She felt a lot of pain after the fall.",
+   "fr": "Elle a ressenti beaucoup de douleur après la chute.",
+   "words": [
+    "felt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have never felt such fear.",
+   "fr": "Je n'ai jamais ressenti une telle peur.",
+   "words": [
+    "felt"
+   ]
+  }
+ ],
+ "leave": [
+  {
+   "slot": "inf",
+   "text": "What time do you leave for work?",
+   "fr": "À quelle heure tu pars au travail ?",
+   "words": [
+    "leave"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The train left at six o'clock.",
+   "fr": "Le train est parti à six heures.",
+   "words": [
+    "left"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "They have already left.",
+   "fr": "Ils sont déjà partis.",
+   "words": [
+    "left"
+   ]
+  }
+ ],
+ "meet": [
+  {
+   "slot": "inf",
+   "text": "I'd like to meet your parents.",
+   "fr": "J'aimerais rencontrer tes parents.",
+   "words": [
+    "meet"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I met my wife at university.",
+   "fr": "J'ai rencontré ma femme à l'université.",
+   "words": [
+    "met"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you met my brother?",
+   "fr": "Tu as rencontré mon frère ?",
+   "words": [
+    "met"
+   ]
+  }
+ ],
+ "lose": [
+  {
+   "slot": "inf",
+   "text": "Don't lose your ticket.",
+   "fr": "Ne perds pas ton billet.",
+   "words": [
+    "lose"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We lost the match on Saturday.",
+   "fr": "Nous avons perdu le match samedi.",
+   "words": [
+    "lost"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have lost my phone.",
+   "fr": "J'ai perdu mon téléphone.",
+   "words": [
+    "lost"
+   ]
+  }
+ ],
+ "mean": [
+  {
+   "slot": "inf",
+   "text": "What does this word mean?",
+   "fr": "Que signifie ce mot ?",
+   "words": [
+    "mean"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "A red light meant danger.",
+   "fr": "Une lumière rouge signifiait un danger.",
+   "words": [
+    "meant"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "This word has meant different things over the centuries.",
+   "fr": "Ce mot a signifié différentes choses au fil des siècles.",
+   "words": [
+    "meant"
+   ]
+  }
+ ],
+ "send": [
+  {
+   "slot": "inf",
+   "text": "Can you send me the photos?",
+   "fr": "Tu peux m'envoyer les photos ?",
+   "words": [
+    "send"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I sent her a letter last week.",
+   "fr": "Je lui ai envoyé une lettre la semaine dernière.",
+   "words": [
+    "sent"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you sent the email?",
+   "fr": "Tu as envoyé le mail ?",
+   "words": [
+    "sent"
+   ]
+  }
+ ],
+ "spend": [
+  {
+   "slot": "inf",
+   "text": "I don't want to spend too much money.",
+   "fr": "Je ne veux pas dépenser trop d'argent.",
+   "words": [
+    "spend"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We spent a lot on the holiday last year.",
+   "fr": "Nous avons beaucoup dépensé pour les vacances l'année dernière.",
+   "words": [
+    "spent"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has spent all her savings.",
+   "fr": "Elle a dépensé toutes ses économies.",
+   "words": [
+    "spent"
+   ]
+  }
+ ],
+ "build": [
+  {
+   "slot": "inf",
+   "text": "They want to build a new school.",
+   "fr": "Ils veulent construire une nouvelle école.",
+   "words": [
+    "build"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "My grandfather built this house.",
+   "fr": "Mon grand-père a construit cette maison.",
+   "words": [
+    "built"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The bridge was built in 1900.",
+   "fr": "Le pont a été construit en 1900.",
+   "words": [
+    "built"
+   ]
+  }
+ ],
+ "lend": [
+  {
+   "slot": "inf",
+   "text": "Can you lend me your pen?",
+   "fr": "Tu peux me prêter ton stylo ?",
+   "words": [
+    "lend"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I lent him my car last weekend.",
+   "fr": "Je lui ai prêté ma voiture le week-end dernier.",
+   "words": [
+    "lent"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have lent that book to a friend.",
+   "fr": "J'ai prêté ce livre à un ami.",
+   "words": [
+    "lent"
+   ]
+  }
+ ],
+ "bend": [
+  {
+   "slot": "inf",
+   "text": "Bend your knees.",
+   "fr": "Plie les genoux.",
+   "words": [
+    "bend"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He bent the wire with his hands.",
+   "fr": "Il a plié le fil de fer avec ses mains.",
+   "words": [
+    "bent"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has bent the corner of the page.",
+   "fr": "Il a plié le coin de la page.",
+   "words": [
+    "bent"
+   ]
+  }
+ ],
+ "deal": [
+  {
+   "slot": "inf",
+   "text": "I have to deal with a difficult client.",
+   "fr": "Je dois traiter avec un client difficile.",
+   "words": [
+    "deal"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The police dealt with the problem quickly.",
+   "fr": "La police a traité le problème rapidement.",
+   "words": [
+    "dealt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Your request has been dealt with.",
+   "fr": "Ta demande a été traitée.",
+   "words": [
+    "dealt"
+   ]
+  }
+ ],
+ "lead": [
+  {
+   "slot": "inf",
+   "text": "She will lead the team next year.",
+   "fr": "Elle va mener l'équipe l'année prochaine.",
+   "words": [
+    "lead"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He led his country through the war.",
+   "fr": "Il a mené son pays pendant la guerre.",
+   "words": [
+    "led"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Our captain has led the team to victory.",
+   "fr": "Notre capitaine a mené l'équipe à la victoire.",
+   "words": [
+    "led"
+   ]
+  }
+ ],
+ "hold": [
+  {
+   "slot": "inf",
+   "text": "Hold my hand.",
+   "fr": "Tiens-moi la main.",
+   "words": [
+    "hold"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She held the baby in her arms.",
+   "fr": "Elle a tenu le bébé dans ses bras.",
+   "words": [
+    "held"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has held this job for ten years.",
+   "fr": "Il tient ce poste depuis dix ans.",
+   "words": [
+    "held"
+   ]
+  }
+ ],
+ "feed": [
+  {
+   "slot": "inf",
+   "text": "Don't forget to feed the cat.",
+   "fr": "N'oublie pas de nourrir le chat.",
+   "words": [
+    "feed"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We fed the ducks at the lake.",
+   "fr": "Nous avons nourri les canards au lac.",
+   "words": [
+    "fed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you fed the dog?",
+   "fr": "Tu as nourri le chien ?",
+   "words": [
+    "fed"
+   ]
+  }
+ ],
+ "flee": [
+  {
+   "slot": "inf",
+   "text": "They had to flee their country.",
+   "fr": "Ils ont dû fuir leur pays.",
+   "words": [
+    "flee"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The thieves fled before the police arrived.",
+   "fr": "Les voleurs ont fui avant l'arrivée de la police.",
+   "words": [
+    "fled"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Thousands of people have fled the war.",
+   "fr": "Des milliers de personnes ont fui la guerre.",
+   "words": [
+    "fled"
+   ]
+  }
+ ],
+ "breed": [
+  {
+   "slot": "inf",
+   "text": "Some farmers breed horses.",
+   "fr": "Certains fermiers élèvent des chevaux.",
+   "words": [
+    "breed"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "My uncle bred dogs for many years.",
+   "fr": "Mon oncle a élevé des chiens pendant de nombreuses années.",
+   "words": [
+    "bred"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "These sheep have been bred for their wool.",
+   "fr": "Ces moutons ont été élevés pour leur laine.",
+   "words": [
+    "bred"
+   ]
+  }
+ ],
+ "bleed": [
+  {
+   "slot": "inf",
+   "text": "Your nose is starting to bleed.",
+   "fr": "Ton nez commence à saigner.",
+   "words": [
+    "bleed"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "His knee bled after the fall.",
+   "fr": "Son genou a saigné après la chute.",
+   "words": [
+    "bled"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The cut has bled a lot.",
+   "fr": "La coupure a beaucoup saigné.",
+   "words": [
+    "bled"
+   ]
+  }
+ ],
+ "speed": [
+  {
+   "slot": "inf",
+   "text": "Don't speed in town.",
+   "fr": "Ne va pas trop vite en ville.",
+   "words": [
+    "speed"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The car sped down the road.",
+   "fr": "La voiture a filé à toute vitesse sur la route.",
+   "words": [
+    "sped"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The ambulance has just sped past the house.",
+   "fr": "L'ambulance vient de passer à toute vitesse devant la maison.",
+   "words": [
+    "sped"
+   ]
+  }
+ ],
+ "creep": [
+  {
+   "slot": "inf",
+   "text": "The cat likes to creep under the bed.",
+   "fr": "Le chat aime ramper sous le lit.",
+   "words": [
+    "creep"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The soldier crept towards the wall.",
+   "fr": "Le soldat a rampé vers le mur.",
+   "words": [
+    "crept"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "A spider has crept into my shoe.",
+   "fr": "Une araignée a rampé dans ma chaussure.",
+   "words": [
+    "crept"
+   ]
+  }
+ ],
+ "sweep": [
+  {
+   "slot": "inf",
+   "text": "Can you sweep the kitchen floor?",
+   "fr": "Tu peux balayer le sol de la cuisine ?",
+   "words": [
+    "sweep"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He swept the leaves from the path.",
+   "fr": "Il a balayé les feuilles du chemin.",
+   "words": [
+    "swept"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have swept the whole house.",
+   "fr": "J'ai balayé toute la maison.",
+   "words": [
+    "swept"
+   ]
+  }
+ ],
+ "weep": [
+  {
+   "slot": "inf",
+   "text": "The film made me weep.",
+   "fr": "Le film m'a fait pleurer.",
+   "words": [
+    "weep"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She wept when she heard the news.",
+   "fr": "Elle a pleuré en apprenant la nouvelle.",
+   "words": [
+    "wept"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have never wept so much.",
+   "fr": "Je n'ai jamais autant pleuré.",
+   "words": [
+    "wept"
+   ]
+  }
+ ],
+ "kneel": [
+  {
+   "slot": "inf",
+   "text": "Kneel down and look under the bed.",
+   "fr": "Agenouille-toi et regarde sous le lit.",
+   "words": [
+    "kneel"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She knelt beside the child.",
+   "fr": "Elle s'est agenouillée à côté de l'enfant.",
+   "words": [
+    "knelt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you ever knelt in a church?",
+   "fr": "Tu t'es déjà agenouillé dans une église ?",
+   "words": [
+    "knelt"
+   ]
+  }
+ ],
+ "dwell": [
+  {
+   "slot": "inf",
+   "text": "Few people dwell in this cold land.",
+   "fr": "Peu de gens demeurent sur cette terre froide.",
+   "words": [
+    "dwell"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "An old hermit dwelt in the forest.",
+   "fr": "Un vieil ermite demeurait dans la forêt.",
+   "words": [
+    "dwelt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Monks have dwelt here for centuries.",
+   "fr": "Des moines demeurent ici depuis des siècles.",
+   "words": [
+    "dwelt"
+   ]
+  }
+ ],
+ "burn": [
+  {
+   "slot": "inf",
+   "text": "Dry wood will burn quickly.",
+   "fr": "Le bois sec va brûler vite.",
+   "words": [
+    "burn"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I burnt the toast this morning.",
+   "fr": "J'ai brûlé le pain grillé ce matin.",
+   "words": [
+    "burnt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The old house has burnt down.",
+   "fr": "La vieille maison a entièrement brûlé.",
+   "words": [
+    "burnt"
+   ]
+  }
+ ],
+ "dream": [
+  {
+   "slot": "inf",
+   "text": "I often dream about flying.",
+   "fr": "Je rêve souvent que je vole.",
+   "words": [
+    "dream"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Last night I dreamt about my old school.",
+   "fr": "La nuit dernière, j'ai rêvé de mon ancienne école.",
+   "words": [
+    "dreamt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have always dreamt of visiting Japan.",
+   "fr": "J'ai toujours rêvé de visiter le Japon.",
+   "words": [
+    "dreamt"
+   ]
+  }
+ ],
+ "lean": [
+  {
+   "slot": "inf",
+   "text": "Don't lean out of the window.",
+   "fr": "Ne te penche pas par la fenêtre.",
+   "words": [
+    "lean"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She leant over the table to see the map.",
+   "fr": "Elle s'est penchée au-dessus de la table pour voir la carte.",
+   "words": [
+    "leant"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you ever leant out of a train window?",
+   "fr": "Tu t'es déjà penché par la fenêtre d'un train ?",
+   "words": [
+    "leant"
+   ]
+  }
+ ],
+ "leap": [
+  {
+   "slot": "inf",
+   "text": "The cat can leap onto the wall.",
+   "fr": "Le chat peut bondir sur le mur.",
+   "words": [
+    "leap"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The dog leapt over the fence.",
+   "fr": "Le chien a sauté par-dessus la clôture.",
+   "words": [
+    "leapt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Prices have leapt by 20%.",
+   "fr": "Les prix ont bondi de 20 %.",
+   "words": [
+    "leapt"
+   ]
+  }
+ ],
+ "learn": [
+  {
+   "slot": "inf",
+   "text": "I want to learn English.",
+   "fr": "Je veux apprendre l'anglais.",
+   "words": [
+    "learn"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She learnt to swim when she was five.",
+   "fr": "Elle a appris à nager à cinq ans.",
+   "words": [
+    "learnt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have learnt a lot this year.",
+   "fr": "J'ai beaucoup appris cette année.",
+   "words": [
+    "learnt"
+   ]
+  }
+ ],
+ "smell": [
+  {
+   "slot": "inf",
+   "text": "Flowers smell nice in spring.",
+   "fr": "Les fleurs sentent bon au printemps.",
+   "words": [
+    "smell"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The kitchen smelt of fresh bread.",
+   "fr": "La cuisine sentait le pain frais.",
+   "words": [
+    "smelt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have never smelt anything so good.",
+   "fr": "Je n'ai jamais rien senti d'aussi bon.",
+   "words": [
+    "smelt"
+   ]
+  }
+ ],
+ "spell": [
+  {
+   "slot": "inf",
+   "text": "How do you spell your name?",
+   "fr": "Comment tu épelles ton nom ?",
+   "words": [
+    "spell"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He spelt my name wrong.",
+   "fr": "Il a mal épelé mon nom.",
+   "words": [
+    "spelt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have I spelt it correctly?",
+   "fr": "Est-ce que je l'ai bien épelé ?",
+   "words": [
+    "spelt"
+   ]
+  }
+ ],
+ "spill": [
+  {
+   "slot": "inf",
+   "text": "Be careful not to spill the milk.",
+   "fr": "Fais attention à ne pas renverser le lait.",
+   "words": [
+    "spill"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I spilt coffee on my shirt.",
+   "fr": "J'ai renversé du café sur ma chemise.",
+   "words": [
+    "spilt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Someone has spilt water on the floor.",
+   "fr": "Quelqu'un a renversé de l'eau par terre.",
+   "words": [
+    "spilt"
+   ]
+  }
+ ],
+ "spoil": [
+  {
+   "slot": "inf",
+   "text": "Don't spoil the surprise.",
+   "fr": "Ne gâche pas la surprise.",
+   "words": [
+    "spoil"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The rain spoilt our picnic.",
+   "fr": "La pluie a gâché notre pique-nique.",
+   "words": [
+    "spoilt"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "His grandparents have spoilt him.",
+   "fr": "Ses grands-parents l'ont gâté.",
+   "words": [
+    "spoilt"
+   ]
+  }
+ ],
+ "buy": [
+  {
+   "slot": "inf",
+   "text": "I need to buy some bread.",
+   "fr": "Je dois acheter du pain.",
+   "words": [
+    "buy"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We bought a new car last month.",
+   "fr": "Nous avons acheté une nouvelle voiture le mois dernier.",
+   "words": [
+    "bought"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you bought the tickets?",
+   "fr": "Tu as acheté les billets ?",
+   "words": [
+    "bought"
+   ]
+  }
+ ],
+ "bring": [
+  {
+   "slot": "inf",
+   "text": "Can you bring some drinks?",
+   "fr": "Tu peux apporter des boissons ?",
+   "words": [
+    "bring"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She brought a cake to the party.",
+   "fr": "Elle a apporté un gâteau à la fête.",
+   "words": [
+    "brought"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have brought you a present.",
+   "fr": "Je t'ai apporté un cadeau.",
+   "words": [
+    "brought"
+   ]
+  }
+ ],
+ "think": [
+  {
+   "slot": "inf",
+   "text": "I think it's a good idea.",
+   "fr": "Je pense que c'est une bonne idée.",
+   "words": [
+    "think"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I thought you were at work.",
+   "fr": "Je pensais que tu étais au travail.",
+   "words": [
+    "thought"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you thought about my offer?",
+   "fr": "Tu as pensé à mon offre ?",
+   "words": [
+    "thought"
+   ]
+  }
+ ],
+ "fight": [
+  {
+   "slot": "inf",
+   "text": "The two dogs often fight.",
+   "fr": "Les deux chiens se battent souvent.",
+   "words": [
+    "fight"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The boys fought in the playground.",
+   "fr": "Les garçons se sont battus dans la cour.",
+   "words": [
+    "fought"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "They have fought for their rights.",
+   "fr": "Ils se sont battus pour leurs droits.",
+   "words": [
+    "fought"
+   ]
+  }
+ ],
+ "seek": [
+  {
+   "slot": "inf",
+   "text": "Many people seek help from the charity.",
+   "fr": "Beaucoup de gens cherchent de l'aide auprès de l'association.",
+   "words": [
+    "seek"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He sought advice from a lawyer.",
+   "fr": "Il a cherché conseil auprès d'un avocat.",
+   "words": [
+    "sought"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has always sought the truth.",
+   "fr": "Elle a toujours cherché la vérité.",
+   "words": [
+    "sought"
+   ]
+  }
+ ],
+ "teach": [
+  {
+   "slot": "inf",
+   "text": "She wants to teach music.",
+   "fr": "Elle veut enseigner la musique.",
+   "words": [
+    "teach"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She taught maths in a small village school.",
+   "fr": "Elle enseignait les maths dans une petite école de village.",
+   "words": [
+    "taught"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has taught English for twenty years.",
+   "fr": "Il enseigne l'anglais depuis vingt ans.",
+   "words": [
+    "taught"
+   ]
+  }
+ ],
+ "catch": [
+  {
+   "slot": "inf",
+   "text": "Try to catch the ball!",
+   "fr": "Essaie d'attraper le ballon !",
+   "words": [
+    "catch"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I caught a cold last week.",
+   "fr": "J'ai attrapé un rhume la semaine dernière.",
+   "words": [
+    "caught"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The police have caught the thief.",
+   "fr": "La police a attrapé le voleur.",
+   "words": [
+    "caught"
+   ]
+  }
+ ],
+ "make": [
+  {
+   "slot": "inf",
+   "text": "We make chairs in this workshop.",
+   "fr": "Nous fabriquons des chaises dans cet atelier.",
+   "words": [
+    "make"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "My father made this table himself.",
+   "fr": "Mon père a fabriqué cette table lui-même.",
+   "words": [
+    "made"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "These shoes are made in Italy.",
+   "fr": "Ces chaussures sont fabriquées en Italie.",
+   "words": [
+    "made"
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "slot": "inf",
+   "text": "I can't hear you.",
+   "fr": "Je ne t'entends pas.",
+   "words": [
+    "hear"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We heard a strange noise last night.",
+   "fr": "Nous avons entendu un bruit étrange hier soir.",
+   "words": [
+    "heard"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you heard the news?",
+   "fr": "Tu as entendu la nouvelle ?",
+   "words": [
+    "heard"
+   ]
+  }
+ ],
+ "pay": [
+  {
+   "slot": "inf",
+   "text": "Can I pay by card?",
+   "fr": "Je peux payer par carte ?",
+   "words": [
+    "pay"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I paid for the meal yesterday.",
+   "fr": "J'ai payé le repas hier.",
+   "words": [
+    "paid"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you paid the rent?",
+   "fr": "Tu as payé le loyer ?",
+   "words": [
+    "paid"
+   ]
+  }
+ ],
+ "say": [
+  {
+   "slot": "inf",
+   "text": "What did you say?",
+   "fr": "Qu'est-ce que tu as dit ?",
+   "words": [
+    "say"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She said goodbye and left.",
+   "fr": "Elle a dit au revoir et elle est partie.",
+   "words": [
+    "said"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has said nothing all day.",
+   "fr": "Elle n'a rien dit de toute la journée.",
+   "words": [
+    "said"
+   ]
+  }
+ ],
+ "sell": [
+  {
+   "slot": "inf",
+   "text": "They sell fresh fish at the market.",
+   "fr": "Ils vendent du poisson frais au marché.",
+   "words": [
+    "sell"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We sold our old house last year.",
+   "fr": "Nous avons vendu notre vieille maison l'année dernière.",
+   "words": [
+    "sold"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "All the tickets have been sold.",
+   "fr": "Tous les billets ont été vendus.",
+   "words": [
+    "sold"
+   ]
+  }
+ ],
+ "tell": [
+  {
+   "slot": "inf",
+   "text": "Can you tell me a story?",
+   "fr": "Tu peux me raconter une histoire ?",
+   "words": [
+    "tell"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "My grandmother told us funny stories.",
+   "fr": "Ma grand-mère nous racontait des histoires drôles.",
+   "words": [
+    "told"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has told that joke a hundred times.",
+   "fr": "Il a raconté cette blague cent fois.",
+   "words": [
+    "told"
+   ]
+  }
+ ],
+ "find": [
+  {
+   "slot": "inf",
+   "text": "I can't find my glasses.",
+   "fr": "Je ne trouve pas mes lunettes.",
+   "words": [
+    "find"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We found a nice hotel near the beach.",
+   "fr": "Nous avons trouvé un bel hôtel près de la plage.",
+   "words": [
+    "found"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you found your keys?",
+   "fr": "Tu as trouvé tes clés ?",
+   "words": [
+    "found"
+   ]
+  }
+ ],
+ "stand": [
+  {
+   "slot": "inf",
+   "text": "I don't like to stand on the bus.",
+   "fr": "Je n'aime pas être debout dans le bus.",
+   "words": [
+    "stand"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We stood at the back of the room.",
+   "fr": "Nous étions debout au fond de la salle.",
+   "words": [
+    "stood"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The guard has stood at the door all night.",
+   "fr": "Le garde est resté debout à la porte toute la nuit.",
+   "words": [
+    "stood"
+   ]
+  }
+ ],
+ "understand": [
+  {
+   "slot": "inf",
+   "text": "I don't understand this question.",
+   "fr": "Je ne comprends pas cette question.",
+   "words": [
+    "understand"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She understood everything he said.",
+   "fr": "Elle a compris tout ce qu'il a dit.",
+   "words": [
+    "understood"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you understood the rules?",
+   "fr": "Tu as compris les règles ?",
+   "words": [
+    "understood"
+   ]
+  }
+ ],
+ "sit": [
+  {
+   "slot": "inf",
+   "text": "I like to sit by the window.",
+   "fr": "J'aime être assis près de la fenêtre.",
+   "words": [
+    "sit"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We sat on the grass and talked.",
+   "fr": "Nous étions assis sur l'herbe et nous parlions.",
+   "words": [
+    "sat"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has sat at her desk all day.",
+   "fr": "Elle est restée assise à son bureau toute la journée.",
+   "words": [
+    "sat"
+   ]
+  }
+ ],
+ "win": [
+  {
+   "slot": "inf",
+   "text": "I hope we win the match.",
+   "fr": "J'espère que nous allons gagner le match.",
+   "words": [
+    "win"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She won first prize last year.",
+   "fr": "Elle a gagné le premier prix l'année dernière.",
+   "words": [
+    "won"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Our team has won three games.",
+   "fr": "Notre équipe a gagné trois matchs.",
+   "words": [
+    "won"
+   ]
+  }
+ ],
+ "get": [
+  {
+   "slot": "inf",
+   "text": "You need to get a visa.",
+   "fr": "Tu dois obtenir un visa.",
+   "words": [
+    "get"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She got a good mark in maths.",
+   "fr": "Elle a obtenu une bonne note en maths.",
+   "words": [
+    "got"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He had got a new job before he left.",
+   "fr": "Il avait obtenu un nouveau travail avant de partir.",
+   "words": [
+    "got"
+   ]
+  }
+ ],
+ "shoot": [
+  {
+   "slot": "inf",
+   "text": "Don't shoot!",
+   "fr": "Ne tire pas !",
+   "words": [
+    "shoot"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The hunter shot at the deer.",
+   "fr": "Le chasseur a tiré sur le cerf.",
+   "words": [
+    "shot"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has shot an arrow at the target.",
+   "fr": "Il a tiré une flèche sur la cible.",
+   "words": [
+    "shot"
+   ]
+  }
+ ],
+ "hang": [
+  {
+   "slot": "inf",
+   "text": "Where can I hang my coat?",
+   "fr": "Où est-ce que je peux accrocher mon manteau ?",
+   "words": [
+    "hang"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She hung the picture on the wall.",
+   "fr": "Elle a accroché le tableau au mur.",
+   "words": [
+    "hung"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "We have hung the lights on the tree.",
+   "fr": "Nous avons accroché les guirlandes lumineuses au sapin.",
+   "words": [
+    "hung"
+   ]
+  }
+ ],
+ "dig": [
+  {
+   "slot": "inf",
+   "text": "Dogs love to dig holes.",
+   "fr": "Les chiens adorent creuser des trous.",
+   "words": [
+    "dig"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We dug a hole for the tree.",
+   "fr": "Nous avons creusé un trou pour l'arbre.",
+   "words": [
+    "dug"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "They have dug a new well.",
+   "fr": "Ils ont creusé un nouveau puits.",
+   "words": [
+    "dug"
+   ]
+  }
+ ],
+ "stick": [
+  {
+   "slot": "inf",
+   "text": "Stick the stamp on the envelope.",
+   "fr": "Colle le timbre sur l'enveloppe.",
+   "words": [
+    "stick"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She stuck a photo on the fridge.",
+   "fr": "Elle a collé une photo sur le frigo.",
+   "words": [
+    "stuck"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Someone has stuck gum under the table.",
+   "fr": "Quelqu'un a collé du chewing-gum sous la table.",
+   "words": [
+    "stuck"
+   ]
+  }
+ ],
+ "shine": [
+  {
+   "slot": "inf",
+   "text": "The stars shine at night.",
+   "fr": "Les étoiles brillent la nuit.",
+   "words": [
+    "shine"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The sun shone all day yesterday.",
+   "fr": "Le soleil a brillé toute la journée hier.",
+   "words": [
+    "shone"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The sun has shone all week.",
+   "fr": "Le soleil a brillé toute la semaine.",
+   "words": [
+    "shone"
+   ]
+  }
+ ],
+ "light": [
+  {
+   "slot": "inf",
+   "text": "Can you light the candles?",
+   "fr": "Tu peux allumer les bougies ?",
+   "words": [
+    "light"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He lit a fire in the fireplace.",
+   "fr": "Il a allumé un feu dans la cheminée.",
+   "words": [
+    "lit"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you lit the oven?",
+   "fr": "Tu as allumé le four ?",
+   "words": [
+    "lit"
+   ]
+  }
+ ],
+ "slide": [
+  {
+   "slot": "inf",
+   "text": "The children like to slide on the ice.",
+   "fr": "Les enfants aiment glisser sur la glace.",
+   "words": [
+    "slide"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The book slid off the table.",
+   "fr": "Le livre a glissé de la table.",
+   "words": [
+    "slid"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The snow has slid off the roof.",
+   "fr": "La neige a glissé du toit.",
+   "words": [
+    "slid"
+   ]
+  }
+ ],
+ "swing": [
+  {
+   "slot": "inf",
+   "text": "The children swing in the garden.",
+   "fr": "Les enfants se balancent dans le jardin.",
+   "words": [
+    "swing"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He swung his legs under the table.",
+   "fr": "Il balançait les jambes sous la table.",
+   "words": [
+    "swung"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The monkey has swung from tree to tree.",
+   "fr": "Le singe s'est balancé d'arbre en arbre.",
+   "words": [
+    "swung"
+   ]
+  }
+ ],
+ "lay": [
+  {
+   "slot": "inf",
+   "text": "Lay the baby on the bed.",
+   "fr": "Pose le bébé sur le lit.",
+   "words": [
+    "lay"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She laid the plates on the table.",
+   "fr": "Elle a posé les assiettes sur la table.",
+   "words": [
+    "laid"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have laid your clothes on the chair.",
+   "fr": "J'ai posé tes vêtements sur la chaise.",
+   "words": [
+    "laid"
+   ]
+  }
+ ],
+ "bind": [
+  {
+   "slot": "inf",
+   "text": "Bind the papers with string.",
+   "fr": "Attache les papiers avec une ficelle.",
+   "words": [
+    "bind"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "They bound his hands with a rope.",
+   "fr": "Ils lui ont lié les mains avec une corde.",
+   "words": [
+    "bound"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The prisoner's hands had been bound with rope.",
+   "fr": "Les mains du prisonnier avaient été liées avec une corde.",
+   "words": [
+    "bound"
+   ]
+  }
+ ],
+ "grind": [
+  {
+   "slot": "inf",
+   "text": "I grind fresh coffee every morning.",
+   "fr": "Je mouds du café frais tous les matins.",
+   "words": [
+    "grind"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The miller ground the wheat into flour.",
+   "fr": "Le meunier a moulu le blé en farine.",
+   "words": [
+    "ground"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you ground the pepper?",
+   "fr": "Tu as moulu le poivre ?",
+   "words": [
+    "ground"
+   ]
+  }
+ ],
+ "wind": [
+  {
+   "slot": "inf",
+   "text": "Wind the rope around the post.",
+   "fr": "Enroule la corde autour du poteau.",
+   "words": [
+    "wind"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She wound the wool into a ball.",
+   "fr": "Elle a enroulé la laine en pelote.",
+   "words": [
+    "wound"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have wound the string around my finger.",
+   "fr": "J'ai enroulé la ficelle autour de mon doigt.",
+   "words": [
+    "wound"
+   ]
+  }
+ ],
+ "cling": [
+  {
+   "slot": "inf",
+   "text": "Small children cling to their mothers.",
+   "fr": "Les petits enfants s'accrochent à leur mère.",
+   "words": [
+    "cling"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The boy clung to the rope.",
+   "fr": "Le garçon s'est accroché à la corde.",
+   "words": [
+    "clung"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has clung to her dream for years.",
+   "fr": "Elle s'accroche à son rêve depuis des années.",
+   "words": [
+    "clung"
+   ]
+  }
+ ],
+ "fling": [
+  {
+   "slot": "inf",
+   "text": "Don't fling your clothes on the floor.",
+   "fr": "Ne jette pas tes vêtements par terre.",
+   "words": [
+    "fling"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He flung his bag onto the bed.",
+   "fr": "Il a jeté son sac sur le lit.",
+   "words": [
+    "flung"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has flung his shoes into the corner.",
+   "fr": "Il a jeté ses chaussures dans le coin.",
+   "words": [
+    "flung"
+   ]
+  }
+ ],
+ "sling": [
+  {
+   "slot": "inf",
+   "text": "Sling the bag over your shoulder.",
+   "fr": "Jette le sac sur ton épaule.",
+   "words": [
+    "sling"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He slung his jacket onto the chair.",
+   "fr": "Il a lancé sa veste sur la chaise.",
+   "words": [
+    "slung"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has slung her coat over her arm.",
+   "fr": "Elle a jeté son manteau sur le bras.",
+   "words": [
+    "slung"
+   ]
+  }
+ ],
+ "slink": [
+  {
+   "slot": "inf",
+   "text": "The cat tried to slink out of the room.",
+   "fr": "Le chat a essayé de s'esquiver hors de la pièce.",
+   "words": [
+    "slink"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The dog slunk away with its tail down.",
+   "fr": "Le chien s'est esquivé la queue basse.",
+   "words": [
+    "slunk"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has slunk out of the meeting.",
+   "fr": "Il s'est esquivé de la réunion.",
+   "words": [
+    "slunk"
+   ]
+  }
+ ],
+ "sting": [
+  {
+   "slot": "inf",
+   "text": "Bees only sting when they are afraid.",
+   "fr": "Les abeilles ne piquent que quand elles ont peur.",
+   "words": [
+    "sting"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "A wasp stung me on the arm.",
+   "fr": "Une guêpe m'a piqué au bras.",
+   "words": [
+    "stung"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have been stung by a bee.",
+   "fr": "J'ai été piqué par une abeille.",
+   "words": [
+    "stung"
+   ]
+  }
+ ],
+ "string": [
+  {
+   "slot": "inf",
+   "text": "Let's string these beads into a necklace.",
+   "fr": "Enfilons ces perles pour faire un collier.",
+   "words": [
+    "string"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She strung the pearls on a thread.",
+   "fr": "Elle a enfilé les perles sur un fil.",
+   "words": [
+    "strung"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The beads have been strung on a silver chain.",
+   "fr": "Les perles ont été enfilées sur une chaîne en argent.",
+   "words": [
+    "strung"
+   ]
+  }
+ ],
+ "wring": [
+  {
+   "slot": "inf",
+   "text": "Wring out the towel before you hang it.",
+   "fr": "Tords la serviette avant de l'étendre.",
+   "words": [
+    "wring"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She wrung out her wet hair.",
+   "fr": "Elle a tordu ses cheveux mouillés.",
+   "words": [
+    "wrung"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have wrung out the cloth.",
+   "fr": "J'ai tordu le chiffon.",
+   "words": [
+    "wrung"
+   ]
+  }
+ ],
+ "spin": [
+  {
+   "slot": "inf",
+   "text": "The wheels spin very fast.",
+   "fr": "Les roues tournent très vite.",
+   "words": [
+    "spin"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She spun around to look at me.",
+   "fr": "Elle a tourné sur elle-même pour me regarder.",
+   "words": [
+    "spun"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The spider has spun a web.",
+   "fr": "L'araignée a filé une toile.",
+   "words": [
+    "spun"
+   ]
+  }
+ ],
+ "spit": [
+  {
+   "slot": "inf",
+   "text": "Don't spit on the ground.",
+   "fr": "Ne crache pas par terre.",
+   "words": [
+    "spit"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The baby spat out the food.",
+   "fr": "Le bébé a craché la nourriture.",
+   "words": [
+    "spat"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has spat on the floor.",
+   "fr": "Il a craché par terre.",
+   "words": [
+    "spat"
+   ]
+  }
+ ],
+ "strike": [
+  {
+   "slot": "inf",
+   "text": "Lightning can strike the same place twice.",
+   "fr": "La foudre peut frapper deux fois au même endroit.",
+   "words": [
+    "strike"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Lightning struck the old church.",
+   "fr": "La foudre a frappé la vieille église.",
+   "words": [
+    "struck"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The town has been struck by a storm.",
+   "fr": "La ville a été frappée par une tempête.",
+   "words": [
+    "struck"
+   ]
+  }
+ ],
+ "begin": [
+  {
+   "slot": "inf",
+   "text": "The film will begin at eight.",
+   "fr": "Le film va commencer à huit heures.",
+   "words": [
+    "begin"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "It began to rain after lunch.",
+   "fr": "Il a commencé à pleuvoir après le déjeuner.",
+   "words": [
+    "began"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have the classes begun yet?",
+   "fr": "Les cours ont déjà commencé ?",
+   "words": [
+    "begun"
+   ]
+  }
+ ],
+ "drink": [
+  {
+   "slot": "inf",
+   "text": "You should drink more water.",
+   "fr": "Tu devrais boire plus d'eau.",
+   "words": [
+    "drink"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He drank three cups of coffee this morning.",
+   "fr": "Il a bu trois tasses de café ce matin.",
+   "words": [
+    "drank"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you drunk all the milk?",
+   "fr": "Tu as bu tout le lait ?",
+   "words": [
+    "drunk"
+   ]
+  }
+ ],
+ "ring": [
+  {
+   "slot": "inf",
+   "text": "The bell will ring at noon.",
+   "fr": "La cloche va sonner à midi.",
+   "words": [
+    "ring"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The phone rang in the middle of the night.",
+   "fr": "Le téléphone a sonné au milieu de la nuit.",
+   "words": [
+    "rang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The bell has rung, so the class is over.",
+   "fr": "La cloche a sonné, alors le cours est fini.",
+   "words": [
+    "rung"
+   ]
+  }
+ ],
+ "sing": [
+  {
+   "slot": "inf",
+   "text": "She likes to sing in the shower.",
+   "fr": "Elle aime chanter sous la douche.",
+   "words": [
+    "sing"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We sang songs around the fire.",
+   "fr": "Nous avons chanté des chansons autour du feu.",
+   "words": [
+    "sang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has sung in this choir for years.",
+   "fr": "Il chante dans cette chorale depuis des années.",
+   "words": [
+    "sung"
+   ]
+  }
+ ],
+ "sink": [
+  {
+   "slot": "inf",
+   "text": "This old boat might sink.",
+   "fr": "Ce vieux bateau pourrait couler.",
+   "words": [
+    "sink"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The Titanic sank in 1912.",
+   "fr": "Le Titanic a coulé en 1912.",
+   "words": [
+    "sank"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The ship has sunk to the bottom of the sea.",
+   "fr": "Le navire a coulé au fond de la mer.",
+   "words": [
+    "sunk"
+   ]
+  }
+ ],
+ "swim": [
+  {
+   "slot": "inf",
+   "text": "Can you swim?",
+   "fr": "Tu sais nager ?",
+   "words": [
+    "swim"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We swam in the lake last summer.",
+   "fr": "Nous avons nagé dans le lac l'été dernier.",
+   "words": [
+    "swam"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have never swum in the sea.",
+   "fr": "Je n'ai jamais nagé dans la mer.",
+   "words": [
+    "swum"
+   ]
+  }
+ ],
+ "shrink": [
+  {
+   "slot": "inf",
+   "text": "Wool can shrink in hot water.",
+   "fr": "La laine peut rétrécir dans l'eau chaude.",
+   "words": [
+    "shrink"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "My jumper shrank in the wash.",
+   "fr": "Mon pull a rétréci au lavage.",
+   "words": [
+    "shrank"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Your shirt has shrunk.",
+   "fr": "Ta chemise a rétréci.",
+   "words": [
+    "shrunk"
+   ]
+  }
+ ],
+ "stink": [
+  {
+   "slot": "inf",
+   "text": "Old fish can really stink.",
+   "fr": "Le vieux poisson peut vraiment puer.",
+   "words": [
+    "stink"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The kitchen stank of burnt onions.",
+   "fr": "La cuisine puait l'oignon brûlé.",
+   "words": [
+    "stank"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The rubbish has stunk all week.",
+   "fr": "Les poubelles ont pué toute la semaine.",
+   "words": [
+    "stunk"
+   ]
+  }
+ ],
+ "spring": [
+  {
+   "slot": "inf",
+   "text": "The tiger is ready to spring.",
+   "fr": "Le tigre est prêt à bondir.",
+   "words": [
+    "spring"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The cat sprang onto the table.",
+   "fr": "Le chat a bondi sur la table.",
+   "words": [
+    "sprang"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The dog has sprung over the gate.",
+   "fr": "Le chien a bondi par-dessus le portail.",
+   "words": [
+    "sprung"
+   ]
+  }
+ ],
+ "blow": [
+  {
+   "slot": "inf",
+   "text": "Blow out the candles!",
+   "fr": "Souffle les bougies !",
+   "words": [
+    "blow"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The wind blew all night.",
+   "fr": "Le vent a soufflé toute la nuit.",
+   "words": [
+    "blew"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The candles have been blown out.",
+   "fr": "Les bougies ont été soufflées.",
+   "words": [
+    "blown"
+   ]
+  }
+ ],
+ "fly": [
+  {
+   "slot": "inf",
+   "text": "Birds fly south in winter.",
+   "fr": "Les oiseaux volent vers le sud en hiver.",
+   "words": [
+    "fly"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "A bird flew into the kitchen.",
+   "fr": "Un oiseau est entré dans la cuisine en volant.",
+   "words": [
+    "flew"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The birds have flown away.",
+   "fr": "Les oiseaux se sont envolés.",
+   "words": [
+    "flown"
+   ]
+  }
+ ],
+ "grow": [
+  {
+   "slot": "inf",
+   "text": "Children grow so fast.",
+   "fr": "Les enfants grandissent si vite.",
+   "words": [
+    "grow"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He grew a lot last year.",
+   "fr": "Il a beaucoup grandi l'année dernière.",
+   "words": [
+    "grew"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "You have grown since last summer!",
+   "fr": "Tu as grandi depuis l'été dernier !",
+   "words": [
+    "grown"
+   ]
+  }
+ ],
+ "know": [
+  {
+   "slot": "inf",
+   "text": "I don't know the answer.",
+   "fr": "Je ne sais pas la réponse.",
+   "words": [
+    "know"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I knew the answer, but I forgot it.",
+   "fr": "Je savais la réponse, mais je l'ai oubliée.",
+   "words": [
+    "knew"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have always known that he was lying.",
+   "fr": "J'ai toujours su qu'il mentait.",
+   "words": [
+    "known"
+   ]
+  }
+ ],
+ "throw": [
+  {
+   "slot": "inf",
+   "text": "Throw me the ball!",
+   "fr": "Lance-moi le ballon !",
+   "words": [
+    "throw"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He threw the stick for the dog.",
+   "fr": "Il a lancé le bâton pour le chien.",
+   "words": [
+    "threw"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Someone has thrown a stone at the window.",
+   "fr": "Quelqu'un a lancé une pierre contre la fenêtre.",
+   "words": [
+    "thrown"
+   ]
+  }
+ ],
+ "draw": [
+  {
+   "slot": "inf",
+   "text": "Can you draw a cat?",
+   "fr": "Tu sais dessiner un chat ?",
+   "words": [
+    "draw"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She drew a map of the town.",
+   "fr": "Elle a dessiné un plan de la ville.",
+   "words": [
+    "drew"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The children have drawn pictures for you.",
+   "fr": "Les enfants ont dessiné des images pour toi.",
+   "words": [
+    "drawn"
+   ]
+  }
+ ],
+ "withdraw": [
+  {
+   "slot": "inf",
+   "text": "I need to withdraw some money.",
+   "fr": "Je dois retirer de l'argent.",
+   "words": [
+    "withdraw"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He withdrew two hundred euros from the bank.",
+   "fr": "Il a retiré deux cents euros à la banque.",
+   "words": [
+    "withdrew"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The product has been withdrawn from the shops.",
+   "fr": "Le produit a été retiré des magasins.",
+   "words": [
+    "withdrawn"
+   ]
+  }
+ ],
+ "show": [
+  {
+   "slot": "inf",
+   "text": "Can you show me the way?",
+   "fr": "Tu peux me montrer le chemin ?",
+   "words": [
+    "show"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She showed us her new flat.",
+   "fr": "Elle nous a montré son nouvel appartement.",
+   "words": [
+    "showed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has shown me his photos.",
+   "fr": "Il m'a montré ses photos.",
+   "words": [
+    "shown"
+   ]
+  }
+ ],
+ "break": [
+  {
+   "slot": "inf",
+   "text": "Be careful, don't break the glass.",
+   "fr": "Fais attention, ne casse pas le verre.",
+   "words": [
+    "break"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He broke his arm last winter.",
+   "fr": "Il s'est cassé le bras l'hiver dernier.",
+   "words": [
+    "broke"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Someone has broken the window.",
+   "fr": "Quelqu'un a cassé la fenêtre.",
+   "words": [
+    "broken"
+   ]
+  }
+ ],
+ "choose": [
+  {
+   "slot": "inf",
+   "text": "You can choose a cake.",
+   "fr": "Tu peux choisir un gâteau.",
+   "words": [
+    "choose"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She chose the blue dress.",
+   "fr": "Elle a choisi la robe bleue.",
+   "words": [
+    "chose"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you chosen a name for the baby?",
+   "fr": "Vous avez choisi un prénom pour le bébé ?",
+   "words": [
+    "chosen"
+   ]
+  }
+ ],
+ "freeze": [
+  {
+   "slot": "inf",
+   "text": "The lake will freeze if it gets colder.",
+   "fr": "Le lac va geler s'il fait plus froid.",
+   "words": [
+    "freeze"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The lake froze last winter.",
+   "fr": "Le lac a gelé l'hiver dernier.",
+   "words": [
+    "froze"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The pipes have frozen.",
+   "fr": "Les tuyaux ont gelé.",
+   "words": [
+    "frozen"
+   ]
+  }
+ ],
+ "speak": [
+  {
+   "slot": "inf",
+   "text": "Do you speak English?",
+   "fr": "Tu parles anglais ?",
+   "words": [
+    "speak"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He spoke to the manager yesterday.",
+   "fr": "Il a parlé au directeur hier.",
+   "words": [
+    "spoke"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have never spoken to her.",
+   "fr": "Je ne lui ai jamais parlé.",
+   "words": [
+    "spoken"
+   ]
+  }
+ ],
+ "steal": [
+  {
+   "slot": "inf",
+   "text": "It's wrong to steal.",
+   "fr": "C'est mal de voler.",
+   "words": [
+    "steal"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Someone stole my bag on the train.",
+   "fr": "Quelqu'un m'a volé mon sac dans le train.",
+   "words": [
+    "stole"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "My bike has been stolen.",
+   "fr": "Mon vélo a été volé.",
+   "words": [
+    "stolen"
+   ]
+  }
+ ],
+ "wake": [
+  {
+   "slot": "inf",
+   "text": "Please wake me at seven.",
+   "fr": "S'il te plaît, réveille-moi à sept heures.",
+   "words": [
+    "wake"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The noise woke the baby.",
+   "fr": "Le bruit a réveillé le bébé.",
+   "words": [
+    "woke"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The storm has woken everyone.",
+   "fr": "La tempête a réveillé tout le monde.",
+   "words": [
+    "woken"
+   ]
+  }
+ ],
+ "forget": [
+  {
+   "slot": "inf",
+   "text": "Don't forget your umbrella.",
+   "fr": "N'oublie pas ton parapluie.",
+   "words": [
+    "forget"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I forgot her birthday last year.",
+   "fr": "J'ai oublié son anniversaire l'année dernière.",
+   "words": [
+    "forgot"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have forgotten his name.",
+   "fr": "J'ai oublié son nom.",
+   "words": [
+    "forgotten"
+   ]
+  }
+ ],
+ "tear": [
+  {
+   "slot": "inf",
+   "text": "Don't tear the page.",
+   "fr": "Ne déchire pas la page.",
+   "words": [
+    "tear"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He tore the letter into pieces.",
+   "fr": "Il a déchiré la lettre en morceaux.",
+   "words": [
+    "tore"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have torn my jeans.",
+   "fr": "J'ai déchiré mon jean.",
+   "words": [
+    "torn"
+   ]
+  }
+ ],
+ "wear": [
+  {
+   "slot": "inf",
+   "text": "I wear glasses for reading.",
+   "fr": "Je porte des lunettes pour lire.",
+   "words": [
+    "wear"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She wore a red dress at the wedding.",
+   "fr": "Elle portait une robe rouge au mariage.",
+   "words": [
+    "wore"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have never worn a tie.",
+   "fr": "Je n'ai jamais porté de cravate.",
+   "words": [
+    "worn"
+   ]
+  }
+ ],
+ "swear": [
+  {
+   "slot": "inf",
+   "text": "Do you swear to tell the truth?",
+   "fr": "Tu jures de dire la vérité ?",
+   "words": [
+    "swear"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He swore he would never lie again.",
+   "fr": "Il a juré qu'il ne mentirait plus jamais.",
+   "words": [
+    "swore"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has sworn to keep the secret.",
+   "fr": "Elle a juré de garder le secret.",
+   "words": [
+    "sworn"
+   ]
+  }
+ ],
+ "bear": [
+  {
+   "slot": "inf",
+   "text": "I can't bear this noise.",
+   "fr": "Je ne supporte pas ce bruit.",
+   "words": [
+    "bear"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She bore the pain without a word.",
+   "fr": "Elle a supporté la douleur sans un mot.",
+   "words": [
+    "bore"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has borne a lot of stress this year.",
+   "fr": "Il a supporté beaucoup de stress cette année.",
+   "words": [
+    "borne"
+   ]
+  }
+ ],
+ "awake": [
+  {
+   "slot": "inf",
+   "text": "The princess will awake after a hundred years.",
+   "fr": "La princesse se réveillera dans cent ans.",
+   "words": [
+    "awake"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She awoke to the sound of birds.",
+   "fr": "Elle s'est réveillée au chant des oiseaux.",
+   "words": [
+    "awoke"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The whole town has awoken.",
+   "fr": "Toute la ville s'est réveillée.",
+   "words": [
+    "awoken"
+   ]
+  }
+ ],
+ "weave": [
+  {
+   "slot": "inf",
+   "text": "These women weave carpets by hand.",
+   "fr": "Ces femmes tissent des tapis à la main.",
+   "words": [
+    "weave"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She wove a basket from reeds.",
+   "fr": "Elle a tissé un panier avec des roseaux.",
+   "words": [
+    "wove"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "This cloth has been woven by hand.",
+   "fr": "Ce tissu a été tissé à la main.",
+   "words": [
+    "woven"
+   ]
+  }
+ ],
+ "tread": [
+  {
+   "slot": "inf",
+   "text": "Please don't tread on the grass.",
+   "fr": "S'il vous plaît, ne marchez pas sur l'herbe.",
+   "words": [
+    "tread"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He trod on my foot.",
+   "fr": "Il m'a marché sur le pied.",
+   "words": [
+    "trod"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has trodden on a nail.",
+   "fr": "Il a marché sur un clou.",
+   "words": [
+    "trodden"
+   ]
+  }
+ ],
+ "drive": [
+  {
+   "slot": "inf",
+   "text": "Can you drive?",
+   "fr": "Tu sais conduire ?",
+   "words": [
+    "drive"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She drove to work this morning.",
+   "fr": "Elle a conduit jusqu'au travail ce matin.",
+   "words": [
+    "drove"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have never driven a lorry.",
+   "fr": "Je n'ai jamais conduit de camion.",
+   "words": [
+    "driven"
+   ]
+  }
+ ],
+ "ride": [
+  {
+   "slot": "inf",
+   "text": "I ride my bike to school.",
+   "fr": "Je vais à l'école à vélo.",
+   "words": [
+    "ride"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We rode our bikes along the river.",
+   "fr": "Nous avons fait du vélo le long de la rivière.",
+   "words": [
+    "rode"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you ever ridden a horse?",
+   "fr": "Tu es déjà monté à cheval ?",
+   "words": [
+    "ridden"
+   ]
+  }
+ ],
+ "rise": [
+  {
+   "slot": "inf",
+   "text": "The sun will rise at six tomorrow.",
+   "fr": "Le soleil va se lever à six heures demain.",
+   "words": [
+    "rise"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The sun rose at six this morning.",
+   "fr": "Le soleil s'est levé à six heures ce matin.",
+   "words": [
+    "rose"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The sun has already risen.",
+   "fr": "Le soleil s'est déjà levé.",
+   "words": [
+    "risen"
+   ]
+  }
+ ],
+ "write": [
+  {
+   "slot": "inf",
+   "text": "I write to my grandmother every month.",
+   "fr": "J'écris à ma grand-mère tous les mois.",
+   "words": [
+    "write"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He wrote a letter to the mayor.",
+   "fr": "Il a écrit une lettre au maire.",
+   "words": [
+    "wrote"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has written three books.",
+   "fr": "Elle a écrit trois livres.",
+   "words": [
+    "written"
+   ]
+  }
+ ],
+ "bite": [
+  {
+   "slot": "inf",
+   "text": "Does your dog bite?",
+   "fr": "Est-ce que ton chien mord ?",
+   "words": [
+    "bite"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "A dog bit me on the leg yesterday.",
+   "fr": "Un chien m'a mordu à la jambe hier.",
+   "words": [
+    "bit"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has been bitten by a snake.",
+   "fr": "Il a été mordu par un serpent.",
+   "words": [
+    "bitten"
+   ]
+  }
+ ],
+ "hide": [
+  {
+   "slot": "inf",
+   "text": "Where can I hide the present?",
+   "fr": "Où est-ce que je peux cacher le cadeau ?",
+   "words": [
+    "hide"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She hid the key under the mat.",
+   "fr": "Elle a caché la clé sous le paillasson.",
+   "words": [
+    "hid"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have hidden the chocolate.",
+   "fr": "J'ai caché le chocolat.",
+   "words": [
+    "hidden"
+   ]
+  }
+ ],
+ "give": [
+  {
+   "slot": "inf",
+   "text": "Give me your hand.",
+   "fr": "Donne-moi la main.",
+   "words": [
+    "give"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He gave me a book for my birthday.",
+   "fr": "Il m'a donné un livre pour mon anniversaire.",
+   "words": [
+    "gave"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have given her my phone number.",
+   "fr": "Je lui ai donné mon numéro de téléphone.",
+   "words": [
+    "given"
+   ]
+  }
+ ],
+ "forgive": [
+  {
+   "slot": "inf",
+   "text": "Please forgive me.",
+   "fr": "S'il te plaît, pardonne-moi.",
+   "words": [
+    "forgive"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She forgave him in the end.",
+   "fr": "Elle lui a finalement pardonné.",
+   "words": [
+    "forgave"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Have you forgiven your brother?",
+   "fr": "Tu as pardonné à ton frère ?",
+   "words": [
+    "forgiven"
+   ]
+  }
+ ],
+ "shake": [
+  {
+   "slot": "inf",
+   "text": "Shake the bottle before you open it.",
+   "fr": "Secoue la bouteille avant de l'ouvrir.",
+   "words": [
+    "shake"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He shook the tree to get the apples.",
+   "fr": "Il a secoué l'arbre pour avoir les pommes.",
+   "words": [
+    "shook"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The earthquake has shaken the whole city.",
+   "fr": "Le tremblement de terre a secoué toute la ville.",
+   "words": [
+    "shaken"
+   ]
+  }
+ ],
+ "take": [
+  {
+   "slot": "inf",
+   "text": "Take an umbrella.",
+   "fr": "Prends un parapluie.",
+   "words": [
+    "take"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We took the train to Paris.",
+   "fr": "Nous avons pris le train pour Paris.",
+   "words": [
+    "took"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Who has taken my pen?",
+   "fr": "Qui a pris mon stylo ?",
+   "words": [
+    "taken"
+   ]
+  }
+ ],
+ "mistake": [
+  {
+   "slot": "inf",
+   "text": "People often mistake me for my sister.",
+   "fr": "Les gens me confondent souvent avec ma sœur.",
+   "words": [
+    "mistake"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "I mistook him for his brother.",
+   "fr": "Je l'ai confondu avec son frère.",
+   "words": [
+    "mistook"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has mistaken salt for sugar.",
+   "fr": "Elle a confondu le sel avec le sucre.",
+   "words": [
+    "mistaken"
+   ]
+  }
+ ],
+ "beat": [
+  {
+   "slot": "inf",
+   "text": "Our team will beat them.",
+   "fr": "Notre équipe va les battre.",
+   "words": [
+    "beat"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We beat them three to one.",
+   "fr": "Nous les avons battus trois à un.",
+   "words": [
+    "beat"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "They have never been beaten at home.",
+   "fr": "Ils n'ont jamais été battus à domicile.",
+   "words": [
+    "beaten"
+   ]
+  }
+ ],
+ "forbid": [
+  {
+   "slot": "inf",
+   "text": "I forbid you to go out.",
+   "fr": "Je t'interdis de sortir.",
+   "words": [
+    "forbid"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Her parents forbade her to see him.",
+   "fr": "Ses parents lui ont interdit de le voir.",
+   "words": [
+    "forbade"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Smoking is forbidden here.",
+   "fr": "Il est interdit de fumer ici.",
+   "words": [
+    "forbidden"
+   ]
+  }
+ ],
+ "strive": [
+  {
+   "slot": "inf",
+   "text": "We strive to do our best.",
+   "fr": "Nous nous efforçons de faire de notre mieux.",
+   "words": [
+    "strive"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She strove to finish on time.",
+   "fr": "Elle s'est efforcée de finir à temps.",
+   "words": [
+    "strove"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "They have striven to keep the shop open.",
+   "fr": "Ils se sont efforcés de garder le magasin ouvert.",
+   "words": [
+    "striven"
+   ]
+  }
+ ],
+ "arise": [
+  {
+   "slot": "inf",
+   "text": "Problems can arise at any time.",
+   "fr": "Des problèmes peuvent survenir à tout moment.",
+   "words": [
+    "arise"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "A problem arose during the trip.",
+   "fr": "Un problème est survenu pendant le voyage.",
+   "words": [
+    "arose"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "New questions have arisen.",
+   "fr": "De nouvelles questions sont survenues.",
+   "words": [
+    "arisen"
+   ]
+  }
+ ],
+ "stride": [
+  {
+   "slot": "inf",
+   "text": "He likes to stride across the fields.",
+   "fr": "Il aime marcher à grands pas à travers les champs.",
+   "words": [
+    "stride"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She strode into the room.",
+   "fr": "Elle est entrée dans la pièce à grands pas.",
+   "words": [
+    "strode"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has stridden ahead of the group.",
+   "fr": "Il est parti à grands pas devant le groupe.",
+   "words": [
+    "stridden"
+   ]
+  }
+ ],
+ "undergo": [
+  {
+   "slot": "inf",
+   "text": "He will undergo an operation next week.",
+   "fr": "Il va subir une opération la semaine prochaine.",
+   "words": [
+    "undergo"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The town underwent many changes.",
+   "fr": "La ville a subi beaucoup de changements.",
+   "words": [
+    "underwent"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The building has undergone repairs.",
+   "fr": "Le bâtiment a subi des réparations.",
+   "words": [
+    "undergone"
+   ]
+  }
+ ],
+ "overcome": [
+  {
+   "slot": "inf",
+   "text": "You can overcome your fear.",
+   "fr": "Tu peux surmonter ta peur.",
+   "words": [
+    "overcome"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She overcame many difficulties.",
+   "fr": "Elle a surmonté beaucoup de difficultés.",
+   "words": [
+    "overcame"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has overcome his illness.",
+   "fr": "Il a surmonté sa maladie.",
+   "words": [
+    "overcome"
+   ]
+  }
+ ],
+ "overtake": [
+  {
+   "slot": "inf",
+   "text": "Don't overtake on a bend.",
+   "fr": "Ne dépasse pas dans un virage.",
+   "words": [
+    "overtake"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "A lorry overtook us on the motorway.",
+   "fr": "Un camion nous a dépassés sur l'autoroute.",
+   "words": [
+    "overtook"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The red car has overtaken the bus.",
+   "fr": "La voiture rouge a dépassé le bus.",
+   "words": [
+    "overtaken"
+   ]
+  }
+ ],
+ "undertake": [
+  {
+   "slot": "inf",
+   "text": "They plan to undertake a long journey.",
+   "fr": "Ils prévoient d'entreprendre un long voyage.",
+   "words": [
+    "undertake"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He undertook the task alone.",
+   "fr": "Il a entrepris la tâche seul.",
+   "words": [
+    "undertook"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The city has undertaken major works.",
+   "fr": "La ville a entrepris de grands travaux.",
+   "words": [
+    "undertaken"
+   ]
+  }
+ ],
+ "withstand": [
+  {
+   "slot": "inf",
+   "text": "This house can withstand strong winds.",
+   "fr": "Cette maison peut résister à des vents violents.",
+   "words": [
+    "withstand"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The bridge withstood the flood.",
+   "fr": "Le pont a résisté à l'inondation.",
+   "words": [
+    "withstood"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The old wall has withstood many storms.",
+   "fr": "Le vieux mur a résisté à beaucoup de tempêtes.",
+   "words": [
+    "withstood"
+   ]
+  }
+ ],
+ "foresee": [
+  {
+   "slot": "inf",
+   "text": "Nobody can foresee the future.",
+   "fr": "Personne ne peut prévoir l'avenir.",
+   "words": [
+    "foresee"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We foresaw some problems.",
+   "fr": "Nous avons prévu quelques problèmes.",
+   "words": [
+    "foresaw"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "They hadn't foreseen the rain.",
+   "fr": "Ils n'avaient pas prévu la pluie.",
+   "words": [
+    "foreseen"
+   ]
+  }
+ ],
+ "uphold": [
+  {
+   "slot": "inf",
+   "text": "The court will uphold the ban.",
+   "fr": "Le tribunal va maintenir l'interdiction.",
+   "words": [
+    "uphold"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The court upheld the decision.",
+   "fr": "Le tribunal a maintenu la décision.",
+   "words": [
+    "upheld"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The ruling has been upheld on appeal.",
+   "fr": "La décision a été maintenue en appel.",
+   "words": [
+    "upheld"
+   ]
+  }
+ ],
+ "mislead": [
+  {
+   "slot": "inf",
+   "text": "Don't mislead your customers.",
+   "fr": "N'induis pas tes clients en erreur.",
+   "words": [
+    "mislead"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The map misled us.",
+   "fr": "La carte nous a induits en erreur.",
+   "words": [
+    "misled"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "We have been misled by the advert.",
+   "fr": "Nous avons été induits en erreur par la publicité.",
+   "words": [
+    "misled"
+   ]
+  }
+ ],
+ "sew": [
+  {
+   "slot": "inf",
+   "text": "Can you sew a button on my shirt?",
+   "fr": "Tu peux coudre un bouton sur ma chemise ?",
+   "words": [
+    "sew"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She sewed a dress for her daughter.",
+   "fr": "Elle a cousu une robe pour sa fille.",
+   "words": [
+    "sewed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "I have sewn up the hole in my sock.",
+   "fr": "J'ai cousu le trou de ma chaussette.",
+   "words": [
+    "sewn"
+   ]
+  }
+ ],
+ "sow": [
+  {
+   "slot": "inf",
+   "text": "Farmers sow wheat in autumn.",
+   "fr": "Les agriculteurs sèment le blé en automne.",
+   "words": [
+    "sow"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "We sowed carrots in the garden.",
+   "fr": "Nous avons semé des carottes dans le jardin.",
+   "words": [
+    "sowed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The seeds have been sown.",
+   "fr": "Les graines ont été semées.",
+   "words": [
+    "sown"
+   ]
+  }
+ ],
+ "mow": [
+  {
+   "slot": "inf",
+   "text": "I need to mow the lawn.",
+   "fr": "Je dois tondre la pelouse.",
+   "words": [
+    "mow"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He mowed the grass on Sunday.",
+   "fr": "Il a tondu l'herbe dimanche.",
+   "words": [
+    "mowed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The lawn has just been mown.",
+   "fr": "La pelouse vient d'être tondue.",
+   "words": [
+    "mown"
+   ]
+  }
+ ],
+ "saw": [
+  {
+   "slot": "inf",
+   "text": "You need to saw this plank in two.",
+   "fr": "Tu dois scier cette planche en deux.",
+   "words": [
+    "saw"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He sawed the branch off the tree.",
+   "fr": "Il a scié la branche de l'arbre.",
+   "words": [
+    "sawed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The logs have been sawn.",
+   "fr": "Les bûches ont été sciées.",
+   "words": [
+    "sawn"
+   ]
+  }
+ ],
+ "swell": [
+  {
+   "slot": "inf",
+   "text": "Your ankle will swell if you walk on it.",
+   "fr": "Ta cheville va gonfler si tu marches dessus.",
+   "words": [
+    "swell"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "His face swelled after the bee sting.",
+   "fr": "Son visage a gonflé après la piqûre d'abeille.",
+   "words": [
+    "swelled"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "My feet have swollen in the heat.",
+   "fr": "Mes pieds ont gonflé avec la chaleur.",
+   "words": [
+    "swollen"
+   ]
+  }
+ ],
+ "prove": [
+  {
+   "slot": "inf",
+   "text": "Can you prove it?",
+   "fr": "Tu peux le prouver ?",
+   "words": [
+    "prove"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The test proved that he was right.",
+   "fr": "Le test a prouvé qu'il avait raison.",
+   "words": [
+    "proved"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "It has been proven that smoking kills.",
+   "fr": "Il a été prouvé que le tabac tue.",
+   "words": [
+    "proven"
+   ]
+  }
+ ],
+ "abide": [
+  {
+   "slot": "inf",
+   "text": "I can't abide rude people.",
+   "fr": "Je ne supporte pas les gens impolis.",
+   "words": [
+    "abide"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The old man abode in a small hut.",
+   "fr": "Le vieil homme demeurait dans une petite cabane.",
+   "words": [
+    "abode"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has abode in this valley all his life.",
+   "fr": "Il a demeuré dans cette vallée toute sa vie.",
+   "words": [
+    "abode"
+   ]
+  }
+ ],
+ "beget": [
+  {
+   "slot": "inf",
+   "text": "Violence will only beget violence.",
+   "fr": "La violence ne fait qu'engendrer la violence.",
+   "words": [
+    "beget"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Abraham begot Isaac.",
+   "fr": "Abraham engendra Isaac.",
+   "words": [
+    "begot"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He was the only son begotten by the king.",
+   "fr": "C'était le seul fils engendré par le roi.",
+   "words": [
+    "begotten"
+   ]
+  }
+ ],
+ "behold": [
+  {
+   "slot": "inf",
+   "text": "Come and behold the view.",
+   "fr": "Viens contempler la vue.",
+   "words": [
+    "behold"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She beheld the sea for the first time.",
+   "fr": "Elle a contemplé la mer pour la première fois.",
+   "words": [
+    "beheld"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Nobody had ever beheld such a sight.",
+   "fr": "Personne n'avait jamais contemplé un tel spectacle.",
+   "words": [
+    "beheld"
+   ]
+  }
+ ],
+ "befall": [
+  {
+   "slot": "inf",
+   "text": "I hope no harm will befall you.",
+   "fr": "J'espère qu'aucun malheur ne t'arrivera.",
+   "words": [
+    "befall"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "A terrible accident befell the ship.",
+   "fr": "Un terrible accident est arrivé au navire.",
+   "words": [
+    "befell"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "Great misfortune has befallen the family.",
+   "fr": "Un grand malheur est arrivé à la famille.",
+   "words": [
+    "befallen"
+   ]
+  }
+ ],
+ "beseech": [
+  {
+   "slot": "inf",
+   "text": "I beseech you to listen.",
+   "fr": "Je te supplie d'écouter.",
+   "words": [
+    "beseech"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "She besought the king to spare her son.",
+   "fr": "Elle a supplié le roi d'épargner son fils.",
+   "words": [
+    "besought"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "They have besought him for help.",
+   "fr": "Ils l'ont supplié de les aider.",
+   "words": [
+    "besought"
+   ]
+  }
+ ],
+ "chide": [
+  {
+   "slot": "inf",
+   "text": "Don't chide the child for crying.",
+   "fr": "Ne gronde pas l'enfant parce qu'il pleure.",
+   "words": [
+    "chide"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "Her mother chided her for being late.",
+   "fr": "Sa mère l'a grondée parce qu'elle était en retard.",
+   "words": [
+    "chided"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "He has been chided by his boss.",
+   "fr": "Il a été grondé par son patron.",
+   "words": [
+    "chided"
+   ]
+  }
+ ],
+ "cleave": [
+  {
+   "slot": "inf",
+   "text": "The axe can cleave the log in two.",
+   "fr": "La hache peut fendre la bûche en deux.",
+   "words": [
+    "cleave"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He cleft the wood with one blow.",
+   "fr": "Il a fendu le bois d'un seul coup.",
+   "words": [
+    "cleft"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The rock has been cleft by lightning.",
+   "fr": "Le rocher a été fendu par la foudre.",
+   "words": [
+    "cleft"
+   ]
+  }
+ ],
+ "clothe": [
+  {
+   "slot": "inf",
+   "text": "They work hard to feed and clothe their children.",
+   "fr": "Ils travaillent dur pour nourrir et vêtir leurs enfants.",
+   "words": [
+    "clothe"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The church clothed the poor.",
+   "fr": "L'Église vêtait les pauvres.",
+   "words": [
+    "clothed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The children were clothed in white.",
+   "fr": "Les enfants étaient vêtus de blanc.",
+   "words": [
+    "clothed"
+   ]
+  }
+ ],
+ "forsake": [
+  {
+   "slot": "inf",
+   "text": "I will never forsake you.",
+   "fr": "Je ne t'abandonnerai jamais.",
+   "words": [
+    "forsake"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He forsook his family for money.",
+   "fr": "Il a abandonné sa famille pour de l'argent.",
+   "words": [
+    "forsook"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The village has been forsaken.",
+   "fr": "Le village a été abandonné.",
+   "words": [
+    "forsaken"
+   ]
+  }
+ ],
+ "gild": [
+  {
+   "slot": "inf",
+   "text": "They want to gild the frame.",
+   "fr": "Ils veulent dorer le cadre.",
+   "words": [
+    "gild"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The artist gilded the statue.",
+   "fr": "L'artiste a doré la statue.",
+   "words": [
+    "gilded"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The dome has been gilded.",
+   "fr": "Le dôme a été doré.",
+   "words": [
+    "gilded"
+   ]
+  }
+ ],
+ "gird": [
+  {
+   "slot": "inf",
+   "text": "The knight began to gird on his sword.",
+   "fr": "Le chevalier a commencé à ceindre son épée.",
+   "words": [
+    "gird"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He girded himself with a leather belt.",
+   "fr": "Il s'est ceint d'une ceinture de cuir.",
+   "words": [
+    "girded"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The castle is girded by high walls.",
+   "fr": "Le château est ceint de hauts murs.",
+   "words": [
+    "girded"
+   ]
+  }
+ ],
+ "heave": [
+  {
+   "slot": "inf",
+   "text": "Help me heave this box onto the lorry.",
+   "fr": "Aide-moi à soulever cette caisse pour la mettre dans le camion.",
+   "words": [
+    "heave"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "They heaved the boat out of the water.",
+   "fr": "Ils ont soulevé le bateau hors de l'eau.",
+   "words": [
+    "heaved"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The sacks have been heaved onto the cart.",
+   "fr": "Les sacs ont été soulevés et chargés sur la charrette.",
+   "words": [
+    "heaved"
+   ]
+  }
+ ],
+ "hew": [
+  {
+   "slot": "inf",
+   "text": "The men hew stone in the quarry.",
+   "fr": "Les hommes taillent la pierre dans la carrière.",
+   "words": [
+    "hew"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He hewed a path through the forest.",
+   "fr": "Il a taillé un chemin à travers la forêt.",
+   "words": [
+    "hewed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The steps have been hewn out of the rock.",
+   "fr": "Les marches ont été taillées dans le rocher.",
+   "words": [
+    "hewn"
+   ]
+  }
+ ],
+ "rend": [
+  {
+   "slot": "inf",
+   "text": "The news will rend her heart.",
+   "fr": "La nouvelle va lui déchirer le cœur.",
+   "words": [
+    "rend"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He rent his clothes in grief.",
+   "fr": "Il a déchiré ses vêtements de chagrin.",
+   "words": [
+    "rent"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The country has been rent by war.",
+   "fr": "Le pays a été déchiré par la guerre.",
+   "words": [
+    "rent"
+   ]
+  }
+ ],
+ "rive": [
+  {
+   "slot": "inf",
+   "text": "Frost can rive the rock.",
+   "fr": "Le gel peut fendre la roche.",
+   "words": [
+    "rive"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The storm rived the old oak.",
+   "fr": "La tempête a fendu le vieux chêne.",
+   "words": [
+    "rived"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The land was riven by the earthquake.",
+   "fr": "La terre a été fendue par le tremblement de terre.",
+   "words": [
+    "riven"
+   ]
+  }
+ ],
+ "shear": [
+  {
+   "slot": "inf",
+   "text": "It's time to shear the sheep.",
+   "fr": "C'est le moment de tondre les moutons.",
+   "words": [
+    "shear"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The farmer sheared fifty sheep.",
+   "fr": "Le fermier a tondu cinquante moutons.",
+   "words": [
+    "sheared"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The sheep have been shorn.",
+   "fr": "Les moutons ont été tondus.",
+   "words": [
+    "shorn"
+   ]
+  }
+ ],
+ "shoe": [
+  {
+   "slot": "inf",
+   "text": "The blacksmith will shoe the horse.",
+   "fr": "Le forgeron va ferrer le cheval.",
+   "words": [
+    "shoe"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He shod the horses before the trip.",
+   "fr": "Il a ferré les chevaux avant le voyage.",
+   "words": [
+    "shod"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The horse has been shod.",
+   "fr": "Le cheval a été ferré.",
+   "words": [
+    "shod"
+   ]
+  }
+ ],
+ "shrive": [
+  {
+   "slot": "inf",
+   "text": "The priest came to shrive the dying man.",
+   "fr": "Le prêtre est venu confesser le mourant.",
+   "words": [
+    "shrive"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The priest shrove the sinners.",
+   "fr": "Le prêtre a confessé les pécheurs.",
+   "words": [
+    "shrove"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "She has been shriven of her sins.",
+   "fr": "Elle a été absoute de ses péchés.",
+   "words": [
+    "shriven"
+   ]
+  }
+ ],
+ "slay": [
+  {
+   "slot": "inf",
+   "text": "The knight set out to slay the dragon.",
+   "fr": "Le chevalier est parti tuer le dragon.",
+   "words": [
+    "slay"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The hero slew the monster.",
+   "fr": "Le héros a tué le monstre.",
+   "words": [
+    "slew"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The dragon has been slain.",
+   "fr": "Le dragon a été tué.",
+   "words": [
+    "slain"
+   ]
+  }
+ ],
+ "smite": [
+  {
+   "slot": "inf",
+   "text": "The gods will smite the wicked.",
+   "fr": "Les dieux frapperont les méchants.",
+   "words": [
+    "smite"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "He smote his enemy with a sword.",
+   "fr": "Il a frappé son ennemi avec une épée.",
+   "words": [
+    "smote"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The city was smitten by plague.",
+   "fr": "La ville a été frappée par la peste.",
+   "words": [
+    "smitten"
+   ]
+  }
+ ],
+ "strew": [
+  {
+   "slot": "inf",
+   "text": "Don't strew your toys all over the floor.",
+   "fr": "N'éparpille pas tes jouets partout par terre.",
+   "words": [
+    "strew"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The wind strewed leaves across the path.",
+   "fr": "Le vent a éparpillé des feuilles sur le chemin.",
+   "words": [
+    "strewed"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The floor was strewn with papers.",
+   "fr": "Le sol était jonché de papiers.",
+   "words": [
+    "strewn"
+   ]
+  }
+ ],
+ "thrive": [
+  {
+   "slot": "inf",
+   "text": "These plants thrive in the sun.",
+   "fr": "Ces plantes prospèrent au soleil.",
+   "words": [
+    "thrive"
+   ]
+  },
+  {
+   "slot": "past",
+   "text": "The business thrived after the war.",
+   "fr": "L'entreprise a prospéré après la guerre.",
+   "words": [
+    "thrived"
+   ]
+  },
+  {
+   "slot": "part",
+   "text": "The town has thrived since the factory opened.",
+   "fr": "La ville prospère depuis l'ouverture de l'usine.",
+   "words": [
+    "thrived"
+   ]
+  }
+ ]
+}
