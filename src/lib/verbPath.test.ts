@@ -81,7 +81,9 @@ describe.each(['en', 'de'])('verbs challenges %s', (courseId) => {
 
   it('mixes the newest verbs with older ones, without asking a verb twice', () => {
     const challenge = challenges[4];
-    const steps = buildVerbChallenge(course, challenge.id, {}, Date.now(), seeded(3));
+    const [table, ...steps] = buildVerbChallenge(course, challenge.id, {}, Date.now(), seeded(3));
+    expect(table.kind).toBe('verbs');
+    if (table.kind === 'verbs') expect(table.family.verbs).toHaveLength(challenge.size);
     const ids = steps.map((step) => ('itemIds' in step ? step.itemIds[0] : ''));
     expect(steps).toHaveLength(challenge.size);
     expect(new Set(ids).size).toBe(ids.length);

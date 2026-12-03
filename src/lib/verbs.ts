@@ -21,6 +21,19 @@ export function formLabels(course: Course): string[] {
   return course.id === 'de' ? GERMAN_FORM_LABELS : ENGLISH_FORM_LABELS;
 }
 
+/**
+ * What an exercise shows of a verb: its French meaning only, so that the verb itself must be recalled. When two verbs
+ * share a meaning (hit and strike: frapper), their first letters tell them apart.
+ */
+export function verbCue(course: Course, verb: IrregularVerb): string {
+  const twins = verbFamilies(course).flatMap((family) => family.verbs).filter((other) => other.fr === verb.fr);
+  if (twins.length < 2) return verb.fr;
+  // As few letters as needed: strike and smite share their s.
+  let size = 1;
+  while (twins.some((other) => other !== verb && other.name.startsWith(verb.name.slice(0, size)))) size++;
+  return `${verb.fr} (${verb.name.slice(0, size)}…)`;
+}
+
 /** All of a verb's principal parts, read aloud and shown as the full answer. */
 export function spokenVerb(verb: IrregularVerb): string {
   return `${verb.name}, ${verb.forms.join(', ')}`;
@@ -57,8 +70,8 @@ function chooseForm(course: Course, item: Item, index: number, pool: Item[], rng
   return {
     kind: 'choice',
     itemIds: [item.id],
-    prompt: `Quel est le ${formLabels(course)[index]} de ce verbe ?`,
-    shown: `${verb.name} (${verb.fr})`,
+    prompt: `Quel est le ${formLabels(course)[index]} du verbe qui veut dire :`,
+    shown: verbCue(course, verb),
     shownIsTarget: false,
     audio: item.target,
     options: shuffle([answer, ...otherForms(item, index, pool, rng)], rng),
@@ -72,8 +85,8 @@ function typeForm(course: Course, item: Item, index: number): Exercise {
   return {
     kind: 'type',
     itemIds: [item.id],
-    prompt: `Écris le ${formLabels(course)[index]}`,
-    shown: `${verb.name} (${verb.fr})`,
+    prompt: `Écris le ${formLabels(course)[index]} du verbe qui veut dire :`,
+    shown: verbCue(course, verb),
     audio: item.target,
     autoplay: false,
     answers: [verb.forms[index], ...(verb.variants?.[index] ?? [])],
@@ -87,8 +100,8 @@ function typeAllForms(course: Course, item: Item): Exercise {
   return {
     kind: 'type',
     itemIds: [item.id],
-    prompt: `Écris : ${formLabels(course).join(', ')}`,
-    shown: `${verb.name} (${verb.fr})`,
+    prompt: `Écris : infinitif, ${formLabels(course).join(', ')}`,
+    shown: verbCue(course, verb),
     audio: item.target,
     autoplay: false,
     answers: allFormsAnswers(verb),
@@ -97,12 +110,15 @@ function typeAllForms(course: Course, item: Item): Exercise {
   };
 }
 
-/** Every accepted way of writing all the forms: the usual ones, or one form in another standard spelling. */
+/**
+ * Every accepted way of writing the infinitive and all the forms, since the infinitive is no longer shown: the usual
+ * spellings, or one form in another standard spelling.
+ */
 function allFormsAnswers(verb: IrregularVerb): string[] {
-  const answers = [verb.forms.join(' ')];
+  const answers = [[verb.name, ...verb.forms].join(' ')];
   verb.forms.forEach((_, index) => {
     for (const variant of verb.variants?.[index] ?? []) {
-      answers.push(verb.forms.map((form, position) => (position === index ? variant : form)).join(' '));
+      answers.push([verb.name, ...verb.forms.map((form, position) => (position === index ? variant : form))].join(' '));
     }
   });
   return answers;

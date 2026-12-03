@@ -4,7 +4,7 @@ import type { Exercise } from '../types';
 import { grade } from './grade';
 import type { Memory } from './memory';
 import { buildReview, dueItems, itemsOfCourse } from './session';
-import { buildVerbReview, buildVerbSession, familyProgress, verbExercise, verbFamilies, verbItems } from './verbs';
+import { buildVerbReview, buildVerbSession, familyProgress, verbCue, verbExercise, verbFamilies, verbItems } from './verbs';
 
 const now = new Date(2026, 2, 10, 12).getTime();
 const DAY = 24 * 60 * 60 * 1000;
@@ -47,7 +47,18 @@ describe.each(courses.map((course) => [course.label, course] as const))('%s verb
     expect(verbExercise(course, item, memoryOf(course, 3)).kind).toBe('type');
     const strong = verbExercise(course, item, memoryOf(course, 30));
     if (strong.kind !== 'type') throw new Error('expected a typed exercise');
-    expect(strong.answers[0]).toBe(item.verb!.forms.join(' '));
+    expect(strong.answers[0]).toBe([item.verb!.name, ...item.verb!.forms].join(' '));
+  });
+
+  it('shows only the French meaning, never the verb, and tells apart verbs that share it', () => {
+    const steps = verbItems(course).flatMap((item) => [0, 3, 30].map((halfLifeDays) => verbExercise(course, item, memoryOf(course, halfLifeDays))));
+    for (const step of steps) {
+      if (step.kind !== 'choice' && step.kind !== 'type') continue;
+      const verb = verbItems(course).find((item) => item.id === step.itemIds[0])!.verb!;
+      expect(step.shown?.split(/[ (),…]+/), step.shown).not.toContain(verb.name);
+    }
+    const cues = verbItems(course).map((item) => verbCue(course, item.verb!));
+    expect(new Set(cues).size).toBe(cues.length);
   });
 
   it('starts a mixed review with unseen verbs', () => {

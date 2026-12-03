@@ -41,7 +41,7 @@ export function ExerciseView({ course, step, draft, locked, onDraft, onSubmit, o
     case 'verbs':
       return (
         <>
-          <p className="eyebrow">Famille de verbes</p>
+          <p className="eyebrow">{step.eyebrow ?? 'Famille de verbes'}</p>
           <h1>{step.family.title}</h1>
           <VerbFamilyContent course={course} family={step.family} />
         </>

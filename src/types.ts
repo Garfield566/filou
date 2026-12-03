@@ -170,7 +170,7 @@ export type Exercise =
   | { kind: 'intro'; item: Item }
   | { kind: 'tip'; tip: Tip }
   | { kind: 'rule'; lesson: GrammarLesson }
-  | { kind: 'verbs'; family: VerbFamily }
+  | { kind: 'verbs'; family: VerbFamily; eyebrow?: string }
   | { kind: 'dialogue'; lesson: DialogueLesson }
   | { kind: 'usage'; word: string; usage: UsageDef; examples: UsageExample[] }
   | {

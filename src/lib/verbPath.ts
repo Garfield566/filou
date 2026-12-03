@@ -137,7 +137,19 @@ export function buildVerbChallenge(course: Course, challengeId: string, memory: 
   const older = weakest(challenge.verbs.filter((verb) => !fresh.has(verb)));
   const newest = weakest(challenge.newVerbs).slice(0, Math.max(Math.ceil(challenge.size / 2), challenge.size - older.length));
   const picked = [...newest, ...older.slice(0, challenge.size - newest.length)];
-  return shuffle(picked, rng).map((item) => verbExercise(course, item, memory, rng));
+  const asked = shuffle(picked, rng);
+  // The list of the verbs asked comes first, as in a lesson: one reads them again, then answers.
+  const table: Exercise = {
+    kind: 'verbs',
+    eyebrow: `Défi ${challenge.number}`,
+    family: {
+      id: challenge.id,
+      title: 'Les verbes de ce défi',
+      hint: 'Relis-les avant de commencer : on ne te montrera ensuite que leur sens en français.',
+      verbs: [...asked].map((item) => item.verb!).sort((a, b) => a.name.localeCompare(b.name)),
+    },
+  };
+  return [table, ...asked.map((item) => verbExercise(course, item, memory, rng))];
 }
 
 const strength = (memory: Memory, item: Item, now: number) => (memory[item.id] ? recall(memory[item.id], now) : -1);
