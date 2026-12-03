@@ -46,6 +46,9 @@ describe.each(['en', 'de'])('verbs path %s', (courseId) => {
     if (steps[0].kind === 'verbs') expect(steps[0].family.verbs).toEqual(lesson.verbs);
     const practised = new Set(steps.flatMap((step) => ('itemIds' in step ? step.itemIds : [])));
     for (const verb of lesson.verbs) expect(practised.has(verbItem(course, verb).id)).toBe(true);
+    // Making sentences is part of learning: every lesson translates verbs in sentences and builds some.
+    expect(steps.some((step) => step.kind === 'arrange')).toBe(true);
+    expect(steps.some((step) => step.kind === 'type' && step.shownIsTarget)).toBe(true);
     expect(buildVerbLesson(course, 'nothing', seeded(1))).toEqual([]);
   });
 

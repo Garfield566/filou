@@ -214,6 +214,10 @@ export type Exercise =
       /** Spelling is what is being tested, so typos are not forgiven. */
       strict?: boolean;
       sentenceId?: string;
+      /** `shown` is in the language learnt: it gets a speaker and its language tag. */
+      shownIsTarget?: boolean;
+      /** Words of `shown` to mark, in order: the verb whose meaning is asked (« ist … gegangen »). */
+      marked?: string[];
     };
 
 export type Card = Extract<Exercise, { kind: 'intro' | 'tip' | 'rule' | 'verbs' | 'dialogue' | 'usage' }>;

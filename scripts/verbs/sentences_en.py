@@ -13,7 +13,7 @@ SENTENCES = [
     ("have", "We have a big garden.", "Nous avons un grand jardin.",
      "He had a red bike when he was young.", "Il avait un vélo rouge quand il était jeune.",
      "I have had this car for ten years.", "J'ai cette voiture depuis dix ans."),
-    ("do", "What do you want to do tonight?", "Qu'est-ce que tu veux faire ce soir ?",
+    ("do", "I have nothing to do tonight.", "Je n'ai rien à faire ce soir.",
      "I did my homework after dinner.", "J'ai fait mes devoirs après le dîner.",
      "Have you done the shopping?", "Tu as fait les courses ?"),
     ("go", "I go to school by bus.", "Je vais à l'école en bus.",

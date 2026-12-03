@@ -4,7 +4,9 @@ import {
   englishVerbFamilies,
   germanVerbFamilies,
 } from '../data/irregularVerbs';
+import { verbSentences, type VerbSentence } from '../data/verbSentences';
 import type { Course, Exercise, IrregularVerb, Item, VerbFamily } from '../types';
+import { tokenize } from './grade';
 import { recall, type Memory } from './memory';
 import { shuffle, type Rng } from './random';
 
@@ -125,25 +127,113 @@ function allFormsAnswers(verb: IrregularVerb): string[] {
 }
 
 /**
- * The practice of a lesson of the verbs path: each verb chosen then written, and, to close, all the forms of the
- * first two verbs. The lesson's table comes before it.
+ * Where the words of a verb form are in a sentence, each found as a whole word after the previous one:
+ * [start, end] for each word found.
+ */
+export function markWords(text: string, words: string[]): [number, number][] {
+  const spans: [number, number][] = [];
+  let from = 0;
+  for (const word of words) {
+    const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const found = new RegExp(`(?<!\\p{L})${escaped}(?!\\p{L})`, 'iu').exec(text.slice(from));
+    if (!found) continue;
+    spans.push([from + found.index, from + found.index + word.length]);
+    from = from + found.index + word.length;
+  }
+  return spans;
+}
+
+/**
+ * Every French infinitive accepted for a verb: each meaning of its gloss (« jeter, lancer »), without the notes in
+ * brackets, and without the reflexive pronoun as well (« se pencher » or « pencher »).
+ */
+export function frenchInfinitives(verb: IrregularVerb): string[] {
+  const meanings = verb.fr
+    .split(/[,;]/)
+    .map((meaning) => meaning.replace(/\([^)]*\)/g, '').trim())
+    .filter(Boolean);
+  const bare = meanings.flatMap((meaning) => {
+    const match = /^(?:se |s')(.+)$/.exec(meaning);
+    return match ? [match[1]] : [];
+  });
+  return [...new Set([...meanings, ...bare])];
+}
+
+const pickSentence = (course: Course, verb: IrregularVerb, rng: Rng): VerbSentence | undefined => {
+  const sentences = verbSentences(course, verb.name);
+  return sentences.length ? sentences[Math.floor(rng() * sentences.length)] : undefined;
+};
+
+/** A sentence with the verb in bold, in any of its forms: write its infinitive in French. */
+export function translateVerb(course: Course, item: Item, rng: Rng = Math.random): Exercise | undefined {
+  const verb = item.verb!;
+  const sentence = pickSentence(course, verb, rng);
+  if (!sentence) return undefined;
+  return {
+    kind: 'type',
+    itemIds: [item.id],
+    prompt: 'Écris en français l\'infinitif du verbe en couleur',
+    shown: sentence.text,
+    shownIsTarget: true,
+    marked: sentence.words,
+    audio: sentence.text,
+    autoplay: false,
+    answers: frenchInfinitives(verb),
+    why: `${item.target} : ${verb.fr}. ${sentence.fr}`,
+  };
+}
+
+/** The French of a sentence: put its words back in order, with one wrong form of the verb among them. */
+export function buildVerbSentence(course: Course, item: Item, rng: Rng = Math.random): Exercise | undefined {
+  const verb = item.verb!;
+  const sentence = pickSentence(course, verb, rng);
+  if (!sentence) return undefined;
+  const words = tokenize(sentence.text);
+  const lower = new Set(words.map((word) => word.toLowerCase()));
+  const decoys = [verb.name, ...verb.forms].flatMap((form) => form.split(' ')).filter((word) => !lower.has(word.toLowerCase()));
+  const decoy = decoys.length ? [decoys[Math.floor(rng() * decoys.length)]] : [];
+  return {
+    kind: 'arrange',
+    itemIds: [item.id],
+    prompt: 'Construis la phrase',
+    shown: sentence.fr,
+    shownIsTarget: false,
+    audio: sentence.text,
+    autoplay: false,
+    bank: shuffle([...words, ...decoy], rng),
+    answers: [sentence.text],
+    why: `${sentence.text} (${item.target})`,
+  };
+}
+
+/**
+ * The practice of a lesson of the verbs path: for each verb, one question on a form (chosen, or written) and one on a
+ * sentence (its verb translated, or the sentence built), in turn; to close, all the forms of the first two verbs.
+ * The lesson's table comes before it.
  */
 export function verbLessonPractice(course: Course, items: Item[], pool: Item[], rng: Rng = Math.random): Exercise[] {
-  const practice = items.flatMap((item) => {
-    const last = item.verb!.forms.length - 1;
-    return [chooseForm(course, item, Math.floor(rng() * item.verb!.forms.length), pool, rng), typeForm(course, item, last)];
+  const practice = items.flatMap((item, index) => {
+    const verb = item.verb!;
+    const form =
+      index % 2 === 0 ? chooseForm(course, item, Math.floor(rng() * verb.forms.length), pool, rng) : typeForm(course, item, verb.forms.length - 1);
+    const sentence = index % 2 === 0 ? translateVerb(course, item, rng) : buildVerbSentence(course, item, rng);
+    return sentence ? [form, sentence] : [form];
   });
   return [...practice, ...items.slice(0, 2).map((item) => typeAllForms(course, item))];
 }
 
-/** Difficulty rises with memory: pick one form, then type one, then type them all. */
+/**
+ * Difficulty rises with memory: pick one form or translate the verb of a sentence, then type one form or build a
+ * sentence, then type all the forms.
+ */
 export function verbExercise(course: Course, item: Item, memory: Memory, rng: Rng = Math.random): Exercise {
   const halfLife = memory[item.id]?.halfLifeDays ?? 0;
   const pool = verbItems(course);
   const index = Math.floor(rng() * item.verb!.forms.length);
   if (halfLife >= STRONG_HALF_LIFE) return typeAllForms(course, item);
-  if (halfLife >= WEAK_HALF_LIFE) return typeForm(course, item, index);
-  return chooseForm(course, item, index, pool, rng);
+  const withSentence = rng() < 0.5;
+  if (halfLife >= WEAK_HALF_LIFE) return (withSentence && buildVerbSentence(course, item, rng)) || typeForm(course, item, index);
+  return (withSentence && translateVerb(course, item, rng)) || chooseForm(course, item, index, pool, rng);
 }
 
 const weakestFirst = (memory: Memory, now: number) => (a: Item, b: Item) => {

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { play, playSequence } from '../lib/audio';
 import { glossOf } from '../lib/gloss';
+import { markWords } from '../lib/verbs';
 import { findGroup } from '../lib/phrases';
 import { tokenize } from '../lib/grade';
 import { shuffle } from '../lib/random';
@@ -84,7 +85,20 @@ export function ExerciseView({ course, step, draft, locked, onDraft, onSubmit, o
       return (
         <>
           <h1>{step.prompt}</h1>
-          {step.shown ? <p className="sentence">{step.shown}</p> : <Listen course={course} text={step.audio} autoplay={step.autoplay} />}
+          {step.shown ? (
+            step.shownIsTarget ? (
+              <div className="sentence with-speaker">
+                <Speaker course={course} text={step.audio} />
+                <span lang={course.languageTag}>
+                  <MarkedWords text={step.shown} words={step.marked ?? []} />
+                </span>
+              </div>
+            ) : (
+              <p className="sentence">{step.shown}</p>
+            )
+          ) : (
+            <Listen course={course} text={step.audio} autoplay={step.autoplay} />
+          )}
           <TextAnswer course={course} draft={draft} locked={locked} onDraft={onDraft} onSubmit={onSubmit} />
         </>
       );
@@ -401,6 +415,18 @@ function Arrange({
       </div>
     </>
   );
+}
+
+/** A text with some of its words marked: the verb whose meaning is asked. */
+function MarkedWords({ text, words }: { text: string; words: string[] }) {
+  const parts: (string | JSX.Element)[] = [];
+  let from = 0;
+  markWords(text, words).forEach(([start, end]) => {
+    parts.push(text.slice(from, start), <mark className="focus" key={start}>{text.slice(start, end)}</mark>);
+    from = end;
+  });
+  parts.push(text.slice(from));
+  return <>{parts}</>;
 }
 
 /** A text with one of its groups marked: the group a question is about. */

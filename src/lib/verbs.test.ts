@@ -4,7 +4,19 @@ import type { Exercise } from '../types';
 import { grade } from './grade';
 import type { Memory } from './memory';
 import { buildReview, dueItems, itemsOfCourse } from './session';
-import { buildVerbReview, buildVerbSession, familyProgress, verbCue, verbExercise, verbFamilies, verbItems } from './verbs';
+import {
+  buildVerbReview,
+  buildVerbSentence,
+  buildVerbSession,
+  familyProgress,
+  frenchInfinitives,
+  translateVerb,
+  verbCue,
+  verbExercise,
+  verbFamilies,
+  verbItems,
+} from './verbs';
+import { normalize } from './grade';
 
 const now = new Date(2026, 2, 10, 12).getTime();
 const DAY = 24 * 60 * 60 * 1000;
@@ -43,8 +55,10 @@ describe.each(courses.map((course) => [course.label, course] as const))('%s verb
 
   it('raises difficulty with memory', () => {
     const item = verbItems(course)[0];
-    expect(verbExercise(course, item, {}).kind).toBe('choice');
-    expect(verbExercise(course, item, memoryOf(course, 3)).kind).toBe('type');
+    const weak = new Set(Array.from({ length: 30 }, () => verbExercise(course, item, {}).kind));
+    expect([...weak].sort()).toEqual(['choice', 'type']);
+    const middle = new Set(Array.from({ length: 30 }, () => verbExercise(course, item, memoryOf(course, 3)).kind));
+    expect([...middle].sort()).toEqual(['arrange', 'type']);
     const strong = verbExercise(course, item, memoryOf(course, 30));
     if (strong.kind !== 'type') throw new Error('expected a typed exercise');
     expect(strong.answers[0]).toBe([item.verb!.name, ...item.verb!.forms].join(' '));
@@ -53,7 +67,8 @@ describe.each(courses.map((course) => [course.label, course] as const))('%s verb
   it('shows only the French meaning, never the verb, and tells apart verbs that share it', () => {
     const steps = verbItems(course).flatMap((item) => [0, 3, 30].map((halfLifeDays) => verbExercise(course, item, memoryOf(course, halfLifeDays))));
     for (const step of steps) {
-      if (step.kind !== 'choice' && step.kind !== 'type') continue;
+      // The sentence exercises show the verb on purpose: what they ask is its meaning, or the order of the words.
+      if ((step.kind !== 'choice' && step.kind !== 'type') || (step.kind === 'type' && step.shownIsTarget)) continue;
       const verb = verbItems(course).find((item) => item.id === step.itemIds[0])!.verb!;
       expect(step.shown?.split(/[ (),…]+/), step.shown).not.toContain(verb.name);
     }
@@ -89,5 +104,42 @@ describe('verb forms', () => {
   it('keeps the principal parts in order', () => {
     expect(find('en', 'go').target).toBe('go, went, gone');
     expect(find('de', 'fahren').target).toBe('fahren, fährt, fuhr, ist gefahren');
+  });
+});
+
+describe.each(courses.map((course) => [course.label, course] as const))('%s verb sentences in exercises', (_, course) => {
+  it('asks the French infinitive of the verb in colour, and accepts each of its meanings', () => {
+    for (const item of verbItems(course)) {
+      const step = translateVerb(course, item, () => 0.99);
+      if (step?.kind !== 'type') throw new Error(`no translation for ${item.verb!.name}`);
+      expect(step.marked!.length).toBeGreaterThan(0);
+      for (const meaning of frenchInfinitives(item.verb!)) expect(grade(step.answers, meaning)).toBe('correct');
+      expect(step.answers).not.toContain('');
+    }
+  });
+
+  it('builds a sentence from words that hold the answer, plus one wrong form of the verb', () => {
+    for (const item of verbItems(course)) {
+      for (const seed of [0, 0.5, 0.99]) {
+        const step = buildVerbSentence(course, item, () => seed);
+        if (step?.kind !== 'arrange') throw new Error(`no sentence for ${item.verb!.name}`);
+        const bank = step.bank.map((word) => normalize(word));
+        const needed = normalize(step.answers[0]).split(' ');
+        for (const word of new Set(needed)) {
+          expect(bank.filter((each) => each.split(' ').includes(word)).length, `${step.answers[0]}: ${word}`).toBeGreaterThan(0);
+        }
+        expect(grade(step.answers, step.answers[0])).toBe('correct');
+      }
+    }
+  });
+});
+
+describe('French infinitives', () => {
+  it('reads every meaning of a gloss, without notes, and with or without the reflexive pronoun', () => {
+    const verb = (fr: string) => ({ name: 'x', fr, forms: [] });
+    expect(frenchInfinitives(verb('jeter, lancer'))).toEqual(['jeter', 'lancer']);
+    expect(frenchInfinitives(verb('élever (animaux)'))).toEqual(['élever']);
+    expect(frenchInfinitives(verb("s'agenouiller"))).toEqual(["s'agenouiller", 'agenouiller']);
+    expect(frenchInfinitives(verb('filer ; dérailler (fam.)'))).toEqual(['filer', 'dérailler']);
   });
 });

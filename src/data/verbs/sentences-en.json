@@ -54,8 +54,8 @@
  "do": [
   {
    "slot": "inf",
-   "text": "What do you want to do tonight?",
-   "fr": "Qu'est-ce que tu veux faire ce soir ?",
+   "text": "I have nothing to do tonight.",
+   "fr": "Je n'ai rien à faire ce soir.",
    "words": [
     "do"
    ]
