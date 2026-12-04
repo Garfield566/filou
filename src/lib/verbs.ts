@@ -183,15 +183,50 @@ export function translateVerb(course: Course, item: Item, rng: Rng = Math.random
   };
 }
 
-/** The French of a sentence: put its words back in order, with one wrong form of the verb among them. */
+const OTHER_VERB_DECOYS = 3;
+
+/** The word of a verb's form that changes from one verb to another: the participle of « hat gegessen », the verb of « stand auf ». */
+function slotWord(verb: IrregularVerb, slot: VerbSentence['slot']): string {
+  if (slot === 'inf') return verb.name;
+  // The verb before its particle (« stand auf »), the participle after its auxiliary (« ist aufgestanden »).
+  if (slot === 'past') return verb.forms[verb.forms.length - 2].split(' ')[0];
+  return verb.forms[verb.forms.length - 1].split(' ').at(-1)!;
+}
+
+/**
+ * The wrong words slipped into the bank of a verb sentence: the same form of other verbs, so that the verb must be
+ * known and not guessed from where it stands, and one other form of the verb itself. That form is never another
+ * tense of the sentence: with « have » and « driven », « drove » would make another correct sentence (« I never drove
+ * a lorry » for « Je n'ai jamais conduit de camion »), so a sentence in the past gets the infinitive. Verbs sharing
+ * a meaning are left out for the same reason.
+ */
+export function verbDecoys(course: Course, verb: IrregularVerb, sentence: VerbSentence, rng: Rng): string[] {
+  const taken = new Set(tokenize(sentence.text).map((word) => word.toLowerCase()));
+  const meanings = new Set(frenchInfinitives(verb));
+  const picked: string[] = [];
+  const add = (word: string) => {
+    if (word.includes(' ') || taken.has(word.toLowerCase())) return;
+    taken.add(word.toLowerCase());
+    picked.push(word);
+  };
+  add(sentence.slot === 'inf' ? slotWord(verb, 'past') : verb.name);
+  const others = verbFamilies(course)
+    .flatMap((family) => family.verbs)
+    .filter((other) => other.name !== verb.name && !frenchInfinitives(other).some((meaning) => meanings.has(meaning)));
+  for (const other of shuffle(others, rng)) {
+    if (picked.length > OTHER_VERB_DECOYS) break;
+    add(slotWord(other, sentence.slot));
+  }
+  return picked;
+}
+
+/** The French of a sentence: put its words back in order, with wrong verbs among them. */
 export function buildVerbSentence(course: Course, item: Item, rng: Rng = Math.random): Exercise | undefined {
   const verb = item.verb!;
   const sentence = pickSentence(course, verb, rng);
   if (!sentence) return undefined;
   const words = tokenize(sentence.text);
-  const lower = new Set(words.map((word) => word.toLowerCase()));
-  const decoys = [verb.name, ...verb.forms].flatMap((form) => form.split(' ')).filter((word) => !lower.has(word.toLowerCase()));
-  const decoy = decoys.length ? [decoys[Math.floor(rng() * decoys.length)]] : [];
+  const decoy = verbDecoys(course, verb, sentence, rng);
   return {
     kind: 'arrange',
     itemIds: [item.id],

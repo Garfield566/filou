@@ -12,11 +12,21 @@ import {
   frenchInfinitives,
   translateVerb,
   verbCue,
+  verbDecoys,
   verbExercise,
   verbFamilies,
   verbItems,
 } from './verbs';
-import { normalize } from './grade';
+import { normalize, tokenize } from './grade';
+import { verbSentences } from '../data/verbSentences';
+
+function seeded(seed: number) {
+  let state = seed;
+  return () => {
+    state = (state * 1103515245 + 12345) % 2147483648;
+    return state / 2147483648;
+  };
+}
 
 const now = new Date(2026, 2, 10, 12).getTime();
 const DAY = 24 * 60 * 60 * 1000;
@@ -118,7 +128,7 @@ describe.each(courses.map((course) => [course.label, course] as const))('%s verb
     }
   });
 
-  it('builds a sentence from words that hold the answer, plus one wrong form of the verb', () => {
+  it('builds a sentence from words that hold the answer, plus wrong verbs', () => {
     for (const item of verbItems(course)) {
       for (const seed of [0, 0.5, 0.99]) {
         const step = buildVerbSentence(course, item, () => seed);
@@ -129,6 +139,23 @@ describe.each(courses.map((course) => [course.label, course] as const))('%s verb
           expect(bank.filter((each) => each.split(' ').includes(word)).length, `${step.answers[0]}: ${word}`).toBeGreaterThan(0);
         }
         expect(grade(step.answers, step.answers[0])).toBe('correct');
+      }
+    }
+  });
+
+  it('slips in other verbs of the same form, never another tense of the verb itself', () => {
+    for (const item of verbItems(course)) {
+      const verb = item.verb!;
+      for (const sentence of verbSentences(course, verb.name)) {
+        const decoys = verbDecoys(course, verb, sentence, seeded(sentence.text.length));
+        expect(decoys.length, sentence.text).toBeGreaterThanOrEqual(3);
+        const words = new Set(tokenize(sentence.text).map((word) => word.toLowerCase()));
+        for (const decoy of decoys) expect(words.has(decoy.toLowerCase()), `${sentence.text}: ${decoy}`).toBe(false);
+        // « drove » with « I have never driven a lorry » would make a correct sentence of its own.
+        const otherTenses = verb.forms.flatMap((form) => form.split(' ')).filter((word) => word !== verb.name);
+        if (sentence.slot !== 'inf') for (const word of otherTenses) expect(decoys, sentence.text).not.toContain(word);
+        const twins = verbItems(course).filter((other) => other.verb!.name !== verb.name && frenchInfinitives(other.verb!).some((meaning) => frenchInfinitives(verb).includes(meaning)));
+        for (const twin of twins) expect(decoys).not.toContain(twin.verb!.name);
       }
     }
   });

@@ -13,7 +13,6 @@ import {
   phraseItems,
   phraseLessons,
   phraseTracks,
-  withContractions,
 } from './phrases';
 import { itemsOfCourse } from './session';
 import { verbLessons } from './verbPath';
@@ -93,7 +92,7 @@ describe('phrase lessons', () => {
     expect(steps[0].kind).toBe('rule');
     expect(steps.length).toBeGreaterThanOrEqual(9);
     const kinds = steps.map((step) => step.kind);
-    expect(kinds.lastIndexOf('choice')).toBeLessThan(kinds.lastIndexOf('type'));
+    expect(kinds.lastIndexOf('choice')).toBeLessThan(Math.max(kinds.lastIndexOf('type'), kinds.lastIndexOf('arrange')));
     for (const step of steps.slice(1)) {
       expect('itemIds' in step && step.itemIds).toEqual([phraseItemId(each, lessonId)]);
       if (step.kind === 'choice') {
@@ -153,15 +152,6 @@ describe('understanding and joining', () => {
   });
 });
 
-describe('English contractions', () => {
-  it('accepts the contracted « has » and « had » when translating', () => {
-    const answers = withContractions(['She has already left.', 'I had forgotten.', 'He is tired.']);
-    expect(grade(answers, "She's already left.")).toBe('correct');
-    expect(grade(answers, "I'd forgotten.")).toBe('correct');
-    expect(grade(answers, "He's tired.")).toBe('correct');
-    expect(grade(answers, 'I would forgotten.')).toBe('correct'); // how the grader reads « I'd »: harmless
-  });
-});
 
 describe('phrase reviews', () => {
   it('gives every notion an item reviewed with the others', () => {
@@ -209,18 +199,13 @@ describe('phrase challenges', () => {
     expect(buildPhraseChallenge(course, 'nothing', {}, Date.now())).toEqual([]);
   });
 
-  it('accepts every way of writing a sentence it asks to translate', () => {
+  it('never asks to type a whole sentence', () => {
     for (const { sentence } of sentences) expect(allOrders(sentence)[0]).toBe(sentence.text);
-    // Another tense that says the same thing (Perfekt for a Präteritum) is accepted too.
-    const item = phraseItems(course).find((candidate) => candidate.id === phraseItemId(course, 'de-temps-4:1'))!;
-    const sentence = item.phrase!.lesson.sentences.find((candidate) => candidate.alt?.length)!;
-    const only = { ...item, phrase: { ...item.phrase!, lesson: { ...item.phrase!.lesson, sentences: [sentence] } } };
-    const known = { [item.id]: { halfLifeDays: 30, lastSeen: Date.now() } };
-    const translations = Array.from({ length: 40 }, (_, seed) => phraseExercise(course, only, known, seeded(seed + 1))).filter(
-      (step) => step.kind === 'type' && step.prompt.startsWith('Écris en'),
-    );
-    expect(translations.length).toBeGreaterThan(0);
-    for (const step of translations) if (step.kind === 'type') expect(grade(step.answers, sentence.alt![0])).toBe('correct');
+    for (const lesson of phraseItems(course)) {
+      const known = { [lesson.id]: { halfLifeDays: 30, lastSeen: Date.now() } };
+      const step = phraseExercise(course, lesson, known, seeded(3));
+      expect(step.kind === 'type' && step.prompt.startsWith('Écris en')).toBe(false);
+    }
   });
 
   it('gives every track its own challenges', () => {

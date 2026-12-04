@@ -81,7 +81,9 @@ describe.each(courses.map((course) => [course.label, course] as const))('%s sess
     const weak = buildReview(course, seenMemory(course, 0.5), now, seeded(7));
     const strong = buildReview(course, seenMemory(course, 30), now, seeded(7));
     expect(weak.some((step) => step.kind === 'type')).toBe(false);
-    expect(strong.every((step) => step.kind === 'type')).toBe(true);
+    // Strong items are produced: typed, or built from words for a sentence, never typed whole in the target language.
+    expect(strong.every((step) => step.kind === 'type' || step.kind === 'arrange')).toBe(true);
+    expect(strong.some((step) => step.kind === 'type' && step.prompt.startsWith('Écris en') && /[.?!]$/.test(step.answers[0]))).toBe(false);
   });
 
   it('ignores items never seen', () => {

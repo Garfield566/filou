@@ -269,40 +269,13 @@ function combineExercise(course: Course, lesson: PhraseLesson, sentence: PhraseS
   };
 }
 
-/**
- * The same answers with « has » and « had » contracted: the grader reads « she's » as « she is » and « I'd » as
- * « I would », so « She's already left » or « I'd forgotten » must be listed to be accepted.
- */
-export function withContractions(answers: string[]): string[] {
-  const contracted = answers.flatMap((answer) => {
-    const variant = answer
-      .replace(/\b(he|she|it|there|that|who|what|someone|everyone|nobody) has\b/gi, "$1's")
-      .replace(/\b(I|you|he|she|it|we|they|there) had\b/gi, "$1'd");
-    return variant === answer ? [] : [variant];
-  });
-  return [...answers, ...contracted];
-}
-
-function translateExercise(course: Course, lesson: PhraseLesson, sentence: PhraseSentence): Exercise {
-  return {
-    kind: 'type',
-    itemIds: [phraseItemId(course, lesson.id)],
-    prompt: `Écris en ${course.name}`,
-    shown: sentence.fr,
-    audio: sentence.text,
-    autoplay: false,
-    answers: withContractions([...allOrders(sentence), ...(sentence.alt ?? [])]),
-    why: sentence.text,
-  };
-}
-
 /** The rule card of a lesson, shown with the grammar cards of the course. */
 export function ruleCard(lesson: PhraseLesson, unit: PhraseUnit): Exercise {
   const card: GrammarLesson = { kind: 'grammar', id: lesson.id, title: lesson.title, level: unit.level, questions: [], ...lesson.rule };
   return { kind: 'rule', lesson: card };
 }
 
-type Stage = 'recognise' | 'understand' | 'complete' | 'combine' | 'build' | 'restart' | 'write' | 'translate';
+type Stage = 'recognise' | 'understand' | 'complete' | 'combine' | 'build' | 'restart' | 'write';
 
 function exerciseAt(course: Course, lesson: PhraseLesson, sentence: PhraseSentence, stage: Stage, rng: Rng): Exercise | undefined {
   switch (stage) {
@@ -320,8 +293,6 @@ function exerciseAt(course: Course, lesson: PhraseLesson, sentence: PhraseSenten
       return buildExercise(course, lesson, sentence, rng);
     case 'restart':
       return restartExercise(course, lesson, sentence, rng);
-    case 'translate':
-      return translateExercise(course, lesson, sentence);
   }
 }
 
@@ -334,10 +305,9 @@ const LESSON_STAGES: [Stage, number][] = [
   ['understand', 2],
   ['complete', 3],
   ['combine', 2],
-  ['build', 3],
+  ['build', 4],
   ['restart', 2],
   ['write', 1],
-  ['translate', 2],
 ];
 
 /** A lesson: its rule, then its sentences through the five steps; a step a sentence cannot take is skipped. */
@@ -376,14 +346,14 @@ export function phraseExercise(course: Course, item: Item, memory: Memory, rng: 
       ? ['recognise', 'understand', 'complete', 'build']
       : halfLife < STRONG_HALF_LIFE
         ? ['combine', 'build', 'restart', 'write']
-        : ['translate', 'restart', 'write', 'understand'];
+        : ['build', 'restart', 'write', 'understand'];
   for (const sentence of shuffle(lesson.sentences, rng)) {
     for (const stage of shuffle(stages, rng)) {
       const exercise = exerciseAt(course, lesson, sentence, stage, rng);
       if (exercise) return exercise;
     }
   }
-  return translateExercise(course, lesson, lesson.sentences[0]);
+  return buildExercise(course, lesson, lesson.sentences[0], rng);
 }
 
 /** A challenge comes every two lessons of a track. */

@@ -314,7 +314,7 @@ function reviewExercise(
   }
   if (halfLife < WEAK_HALF_LIFE) return sentenceExercise(course, item, 'toFrench', pool, rng);
   if (halfLife < STRONG_HALF_LIFE) return sentenceExercise(course, item, 'listenBuild', pool, rng);
-  return sentenceExercise(course, item, rng() < 0.5 ? 'write' : 'dictation', pool, rng);
+  return sentenceExercise(course, item, rng() < 0.5 ? 'build' : 'dictation', pool, rng);
 }
 
 function firstRun(course: Course, unit: Unit, lesson: VocabLesson, rng: Rng): Exercise[] {
@@ -339,7 +339,7 @@ function firstRun(course: Course, unit: Unit, lesson: VocabLesson, rng: Rng): Ex
     }
   }
 
-  const modes: SentenceMode[] = ['build', 'listenBuild', 'toFrench', 'build', 'write', 'dictation'];
+  const modes: SentenceMode[] = ['build', 'listenBuild', 'toFrench', 'build', 'listenBuild', 'dictation'];
   sentences.forEach((item, index) => {
     steps.push(sentenceExercise(course, item, modes[index % modes.length], pool, rng));
   });
