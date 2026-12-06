@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { play } from '../lib/audio';
 import { grade, normalize, type Verdict } from '../lib/grade';
+import { MAX_HEARTS } from '../lib/progress';
 import type { Course, Exercise } from '../types';
 import { ExerciseView } from './ExerciseView';
 import { Mascot } from './Mascot';
@@ -8,7 +9,6 @@ import { Mascot } from './Mascot';
 interface Props {
   course: Course;
   steps: Exercise[];
-  hearts: number;
   onAnswer: (itemIds: string[], correct: boolean) => void;
   /** Records the finished session and returns the XP it earned. */
   onComplete: (perfect: boolean) => number;
@@ -25,13 +25,15 @@ function expectedAnswers(step: Exercise): string[] {
   return [];
 }
 
-export function SessionScreen({ course, steps, hearts, onAnswer, onComplete, onHideSentence, onExit }: Props) {
+export function SessionScreen({ course, steps, onAnswer, onComplete, onHideSentence, onExit }: Props) {
   // Missed exercises go back to the end of the queue until they are answered correctly.
   const [queue, setQueue] = useState(() => steps.map((_, index) => index));
   const [attempt, setAttempt] = useState(0);
   const [draft, setDraft] = useState('');
   const [verdict, setVerdict] = useState<Verdict | null>(null);
   const [mistakes, setMistakes] = useState(0);
+  // The lives belong to this session only: each mistake costs one, and with none left it starts over.
+  const [hearts, setHearts] = useState(MAX_HEARTS);
   const [failed, setFailed] = useState(false);
   const [xpGained, setXpGained] = useState<number | null>(null);
   const [reported, setReported] = useState<string | null>(null);
@@ -45,7 +47,10 @@ export function SessionScreen({ course, steps, hearts, onAnswer, onComplete, onH
     const correct = result !== 'wrong';
     setVerdict(result);
     if ('itemIds' in step) onAnswer(step.itemIds, correct);
-    if (!correct) setMistakes((count) => count + 1);
+    if (!correct) {
+      setMistakes((count) => count + 1);
+      setHearts((count) => Math.max(0, count - 1));
+    }
     if ('audio' in step && step.audio) play(course.id, step.audio);
   };
 
@@ -53,6 +58,16 @@ export function SessionScreen({ course, steps, hearts, onAnswer, onComplete, onH
     if (!draft.trim()) return;
     const strict = step.kind === 'choice' || (step.kind === 'type' && step.strict);
     settle(grade(expectedAnswers(step), draft, { allowTypo: step.kind === 'type' && !strict, exactAccents: strict }));
+  };
+
+  const restart = () => {
+    setQueue(steps.map((_, index) => index));
+    setHearts(MAX_HEARTS);
+    setMistakes(0);
+    setFailed(false);
+    setDraft('');
+    setVerdict(null);
+    setAttempt((count) => count + 1);
   };
 
   const advance = (requeue: boolean) => {
@@ -93,8 +108,11 @@ export function SessionScreen({ course, steps, hearts, onAnswer, onComplete, onH
       <div className="end">
         <Mascot mood="sad" size={140} />
         <h1>Plus de vies</h1>
-        <p>Tes vies reviennent une par une toutes les 30 minutes. Tu retenteras cette séance juste après.</p>
-        <button className="primary" autoFocus onClick={onExit}>
+        <p>Tu as fait {MAX_HEARTS} erreurs. Tu reprends la séance depuis le début, avec {MAX_HEARTS} vies.</p>
+        <button className="primary" autoFocus onClick={restart}>
+          Recommencer
+        </button>
+        <button className="ghost" onClick={onExit}>
           Retour au parcours
         </button>
       </div>
@@ -121,7 +139,7 @@ export function SessionScreen({ course, steps, hearts, onAnswer, onComplete, onH
         >
           <div style={{ width: `${(solved / steps.length) * 100}%` }} />
         </div>
-        <span title="Vies">❤️ {hearts}</span>
+        <span title={`Vies, sur ${MAX_HEARTS}`}>❤️ {hearts}</span>
       </header>
 
       <main className="lesson-body">

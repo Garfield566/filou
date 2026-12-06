@@ -1,8 +1,8 @@
 import type { BankWord } from '../types';
 import { remember, rememberHard, type Memory } from './memory';
 
+/** The lives of one session: a mistake costs one, and with none left the session starts over. */
 export const MAX_HEARTS = 5;
-export const HEART_REGEN_MS = 30 * 60 * 1000;
 export const DAILY_GOAL_XP = 20;
 export const LESSON_XP = 10;
 export const PERFECT_BONUS_XP = 5;
@@ -13,8 +13,6 @@ const STORAGE_KEY = 'filou.progress.v2';
 
 export interface Progress {
   xp: number;
-  hearts: number;
-  heartsUpdatedAt: number;
   streak: number;
   lastActiveDay: string | null;
   dailyXp: number;
@@ -22,7 +20,7 @@ export interface Progress {
   completedLessons: string[];
   activeCourse: string;
   memory: Memory;
-  /** Opens every lesson and removes the hearts limit, to try the whole course. */
+  /** Opens every lesson, to try the whole course. */
   testMode: boolean;
   /** Bank sentences the learner reported as bad, never shown again. */
   hiddenSentences: string[];
@@ -47,11 +45,9 @@ export interface Reading {
   finishedAt: number;
 }
 
-export function initialProgress(now: number): Progress {
+export function initialProgress(_now: number): Progress {
   return {
     xp: 0,
-    hearts: MAX_HEARTS,
-    heartsUpdatedAt: now,
     streak: 0,
     lastActiveDay: null,
     dailyXp: 0,
@@ -81,39 +77,15 @@ function previousDayKey(time: number): string {
   return dayKey(d.getTime());
 }
 
-export function refillHearts(progress: Progress, now: number): Progress {
-  if (progress.hearts >= MAX_HEARTS) {
-    return progress.heartsUpdatedAt === now ? progress : { ...progress, heartsUpdatedAt: now };
-  }
-  const gained = Math.floor((now - progress.heartsUpdatedAt) / HEART_REGEN_MS);
-  if (gained <= 0) return progress;
-  const hearts = Math.min(MAX_HEARTS, progress.hearts + gained);
-  return {
-    ...progress,
-    hearts,
-    heartsUpdatedAt: hearts === MAX_HEARTS ? now : progress.heartsUpdatedAt + gained * HEART_REGEN_MS,
-  };
-}
-
-export function msUntilNextHeart(progress: Progress, now: number): number {
-  if (progress.hearts >= MAX_HEARTS) return 0;
-  return Math.max(0, progress.heartsUpdatedAt + HEART_REGEN_MS - now);
-}
-
 export function recordAnswer(progress: Progress, itemIds: string[], correct: boolean, now: number): Progress {
-  const current = correct ? progress : refillHearts(progress, now);
-  const memory = { ...current.memory };
+  const memory = { ...progress.memory };
   for (const id of itemIds) memory[id] = remember(memory[id], correct, now);
-  return {
-    ...current,
-    memory,
-    hearts: correct || current.testMode ? current.hearts : Math.max(0, current.hearts - 1),
-  };
+  return { ...progress, memory };
 }
 
 export type ReviewGrade = 'good' | 'hard' | 'again';
 
-/** A review from outside the lessons, such as the strategy game: it only ever touches memory, never hearts. */
+/** A review from outside the lessons, such as the strategy game: it only ever touches memory. */
 export function recordReview(progress: Progress, itemIds: string[], grade: ReviewGrade, now: number): Progress {
   const memory = { ...progress.memory };
   for (const id of new Set(itemIds)) {
@@ -166,7 +138,11 @@ export function visibleDailyXp(progress: Progress, now: number): number {
 export function loadProgress(now: number): Progress {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved) return { ...initialProgress(now), ...(JSON.parse(saved) as Partial<Progress>) };
+    if (saved) {
+      // The lives of older versions were kept between sessions: they now belong to each session.
+      const { hearts: _hearts, heartsUpdatedAt: _updated, ...rest } = JSON.parse(saved) as Partial<Progress> & { hearts?: number; heartsUpdatedAt?: number };
+      return { ...initialProgress(now), ...rest };
+    }
   } catch {
     // Blocked or corrupted storage: start fresh rather than refuse to run.
   }

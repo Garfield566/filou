@@ -1,12 +1,10 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import {
-  HEART_REGEN_MS,
-  MAX_HEARTS,
   completeSession,
   initialProgress,
+  loadProgress,
   recordAnswer,
   recordReview,
-  refillHearts,
   visibleDailyXp,
   visibleStreak,
 } from './progress';
@@ -54,33 +52,28 @@ describe('xp', () => {
 });
 
 describe('answers', () => {
-  it('costs a heart and records every item only on a mistake', () => {
-    const wrong = recordAnswer({ ...initialProgress(noon), testMode: false }, ['a', 'b'], false, noon);
-    expect(wrong.hearts).toBe(MAX_HEARTS - 1);
+  it('records every item of an answer, right or wrong, and nothing else: lives belong to the session', () => {
+    const progress = { ...initialProgress(noon), testMode: false };
+    const wrong = recordAnswer(progress, ['a', 'b'], false, noon);
     expect(Object.keys(wrong.memory)).toEqual(['a', 'b']);
-    expect(recordAnswer(initialProgress(noon), ['a'], true, noon).hearts).toBe(MAX_HEARTS);
+    const { memory, ...rest } = wrong;
+    const { memory: _before, ...expected } = progress;
+    expect(rest).toEqual(expected);
+    expect('hearts' in wrong).toBe(false);
   });
 
   it('opens everything by default, so the whole course can be tried', () => {
     expect(initialProgress(noon).testMode).toBe(true);
   });
 
-  it('keeps every heart in test mode', () => {
-    const progress = { ...initialProgress(noon), testMode: true };
-    expect(recordAnswer(progress, ['a'], false, noon).hearts).toBe(MAX_HEARTS);
-  });
-
-  it('never goes below zero hearts', () => {
-    const progress = { ...initialProgress(noon), hearts: 0, testMode: false };
-    expect(recordAnswer(progress, ['a'], false, noon).hearts).toBe(0);
-  });
-
-  it('refills hearts over time and keeps partial progress toward the next one', () => {
-    const empty = { ...initialProgress(noon), hearts: 0 };
-    const later = refillHearts(empty, noon + 2.5 * HEART_REGEN_MS);
-    expect(later.hearts).toBe(2);
-    expect(later.heartsUpdatedAt).toBe(noon + 2 * HEART_REGEN_MS);
-    expect(refillHearts(empty, noon + 100 * HEART_REGEN_MS).hearts).toBe(MAX_HEARTS);
+  it('forgets the lives an older version saved', () => {
+    const saved = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (key: string) => saved.get(key) ?? null, setItem: (key: string, value: string) => saved.set(key, value) });
+    localStorage.setItem('filou.progress.v2', JSON.stringify({ ...initialProgress(noon), hearts: 0, heartsUpdatedAt: noon, xp: 7 }));
+    const loaded = loadProgress(noon);
+    expect(loaded.xp).toBe(7);
+    expect('hearts' in loaded || 'heartsUpdatedAt' in loaded).toBe(false);
+    vi.unstubAllGlobals();
   });
 });
 
@@ -108,8 +101,8 @@ describe('game reviews', () => {
   });
 
   it('changes nothing but memory, even on a failure outside test mode', () => {
-    const progress = { ...initialProgress(noon), hearts: 2, testMode: false };
-    const { memory, ...rest } = recordReview(progress, ['a'], 'again', noon + 4 * HEART_REGEN_MS);
+    const progress = { ...initialProgress(noon), testMode: false };
+    const { memory, ...rest } = recordReview(progress, ['a'], 'again', noon + 2 * DAY);
     const { memory: before, ...expected } = progress;
     expect(rest).toEqual(expected);
     expect(Object.keys(memory)).toEqual(['a']);

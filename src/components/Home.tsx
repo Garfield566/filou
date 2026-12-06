@@ -1,8 +1,6 @@
 import { courses, lessonsOf } from '../data/courses';
 import {
   DAILY_GOAL_XP,
-  MAX_HEARTS,
-  msUntilNextHeart,
   visibleDailyXp,
   visibleStreak,
   type Progress,
@@ -66,7 +64,6 @@ export function Home({
   const goalPercent = Math.min(100, (dailyXp / DAILY_GOAL_XP) * 100);
   const nextLesson = allLessons.find((lesson) => !done.has(lesson.id));
   const nextIndex = nextLesson ? allLessons.indexOf(nextLesson) : allLessons.length;
-  const noHearts = progress.hearts === 0 && !progress.testMode;
   const learned = itemsOfCourse(course).filter((item) => progress.memory[item.id]).length;
   const due = dueItems(course, progress.memory, now).length;
 
@@ -76,7 +73,6 @@ export function Home({
         <span className="brand">Filou</span>
         <span title="Série de jours">🔥 {visibleStreak(progress, now)}</span>
         <span title="Points d'expérience">⭐ {progress.xp}</span>
-        <span title={`Vies, sur ${MAX_HEARTS}`}>❤️ {progress.testMode ? '∞' : progress.hearts}</span>
       </header>
 
       <div className="course-switch" role="group" aria-label="Langue à apprendre">
@@ -115,12 +111,12 @@ export function Home({
         <PhrasePathTab
           course={course}
           progress={progress}
-          noHearts={noHearts}
+         
           onStartLesson={onStartPhraseLesson}
           onStartChallenge={onStartPhraseChallenge}
         />
       ) : tab === 'verbs' ? (
-        <VerbPathTab course={course} progress={progress} noHearts={noHearts} onStartLesson={onStartVerbLesson} onStartChallenge={onStartVerbChallenge} onReview={onReviewVerbs} />
+        <VerbPathTab course={course} progress={progress} onStartLesson={onStartVerbLesson} onStartChallenge={onStartVerbChallenge} onReview={onReviewVerbs} />
       ) : (
       <>
       <section className="hero">
@@ -137,7 +133,7 @@ export function Home({
       </section>
 
       {learned > 0 && (
-        <button className="review" disabled={noHearts} onClick={onReview}>
+        <button className="review" onClick={onReview}>
           <span>{due > 0 ? 'Révisions à faire' : "S'entraîner"}</span>
           <small>{due > 0 ? `${due} à revoir avant de les oublier` : 'Rien à revoir pour le moment'}</small>
         </button>
@@ -157,7 +153,7 @@ export function Home({
       </div>
 
       {course.bank.length > 0 && (
-        <button className="review" disabled={noHearts} onClick={onBank}>
+        <button className="review" onClick={onBank}>
           <span>Banque de mots : 5 nouveaux mots</span>
           <small>
             {learnedBankWords(course, progress.memory)} / {course.bank.length} mots vus
@@ -166,7 +162,7 @@ export function Home({
       )}
 
       {usageItems(course).length > 0 && (
-        <button className="review" disabled={noHearts} onClick={onUsages}>
+        <button className="review" onClick={onUsages}>
           <span>Mots outils : les usages du mot suivant</span>
           <small>
             {learnedUsages(course, progress.memory)} / {usageItems(course).length} usages vus
@@ -194,11 +190,6 @@ export function Home({
         <small>Vocabulaire et grammaire, avec l'état de chaque notion</small>
       </button>
 
-      {noHearts && (
-        <p className="notice">
-          Plus de vies ! La prochaine revient dans {Math.ceil(msUntilNextHeart(progress, now) / 60000)} min.
-        </p>
-      )}
 
       {course.units.map((unit, unitIndex) => (
         <section className="unit" key={unit.id}>
@@ -224,7 +215,7 @@ export function Home({
                 <button
                   key={lesson.id}
                   className={`tile${isDone ? ' done' : ''}${isNext ? ' next' : ''}`}
-                  disabled={locked || noHearts}
+                  disabled={locked}
                   onClick={() => onStart(lesson.id)}
                 >
                   <span className="tile-mark" aria-hidden="true">

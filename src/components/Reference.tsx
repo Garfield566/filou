@@ -36,7 +36,6 @@ export function Reference({
   const lessons = lessonsOf(course).filter((lesson): lesson is GrammarLesson => lesson.kind === 'grammar');
   const done = new Set(progress.completedLessons);
   const now = Date.now();
-  const noHearts = progress.hearts === 0 && !progress.testMode;
 
   return (
     <div className="home">
@@ -61,7 +60,7 @@ export function Reference({
 
       {tab === 'irregular' && (
         <>
-          <button className="primary verbs-mix" disabled={noHearts} onClick={onReviewVerbs}>
+          <button className="primary verbs-mix" onClick={onReviewVerbs}>
             12 verbes au hasard, les moins connus d'abord
           </button>
           {verbFamilies(course).map((family) => (
@@ -73,7 +72,7 @@ export function Reference({
                 </small>
               </summary>
               <VerbFamilyContent course={course} family={family} />
-              <button className="primary" disabled={noHearts} onClick={() => onLearnVerbs(family.id)}>
+              <button className="primary" onClick={() => onLearnVerbs(family.id)}>
                 Apprendre cette famille
               </button>
             </details>
@@ -93,25 +92,23 @@ export function Reference({
             </summary>
             <RuleContent course={course} lesson={lesson} />
             {(done.has(lesson.id) || progress.testMode) && (
-              <button className="primary" disabled={noHearts} onClick={() => onPractice(lesson.id)}>
+              <button className="primary" onClick={() => onPractice(lesson.id)}>
                 M'entraîner sur cette règle
               </button>
             )}
           </details>
         ))}
 
-      {tab === 'verbs' && <Conjugation course={course} noHearts={noHearts} onDrill={onDrill} />}
+      {tab === 'verbs' && <Conjugation course={course} onDrill={onDrill} />}
     </div>
   );
 }
 
 function Conjugation({
   course,
-  noHearts,
   onDrill,
 }: {
   course: Course;
-  noHearts: boolean;
   onDrill: (tenseId: string) => void;
 }) {
   const tenses = tensesOf(course);
@@ -156,7 +153,7 @@ function Conjugation({
           </tbody>
         </table>
       </div>
-      <button className="primary" disabled={noHearts} onClick={() => onDrill(tenseId)}>
+      <button className="primary" onClick={() => onDrill(tenseId)}>
         10 verbes au {tense.label}
       </button>
     </>

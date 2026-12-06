@@ -7,14 +7,13 @@ import type { Course } from '../types';
 interface Props {
   course: Course;
   progress: Progress;
-  noHearts: boolean;
   onStartLesson: (lessonId: string) => void;
   onStartChallenge: (challengeId: string) => void;
   onReview: () => void;
 }
 
 /** The irregular verbs as a path: one unit per family, lessons unlocked one after the other as in the course. */
-export function VerbPathTab({ course, progress, noHearts, onStartLesson, onStartChallenge, onReview }: Props) {
+export function VerbPathTab({ course, progress, onStartLesson, onStartChallenge, onReview }: Props) {
   const [mode, setMode] = useRemembered<'learn' | 'practise'>('verbs.mode', 'learn');
   const now = Date.now();
   const done = new Set(progress.completedLessons);
@@ -72,7 +71,7 @@ export function VerbPathTab({ course, progress, noHearts, onStartLesson, onStart
                 <button
                   key={challenge.id}
                   className={`tile${isDone ? ' done' : ''}${challenge === nextChallenge ? ' next' : ''}`}
-                  disabled={!isOpen || noHearts}
+                  disabled={!isOpen}
                   onClick={() => onStartChallenge(challenge.id)}
                 >
                   <span className="tile-mark" aria-hidden="true">
@@ -105,7 +104,7 @@ export function VerbPathTab({ course, progress, noHearts, onStartLesson, onStart
         </div>
       </section>
 
-      <button className="review" disabled={noHearts} onClick={onReview}>
+      <button className="review" onClick={onReview}>
         <span>Réviser les verbes</span>
         <small>Un mélange des verbes déjà vus, en commençant par ceux qui s'effacent</small>
       </button>
@@ -130,7 +129,7 @@ export function VerbPathTab({ course, progress, noHearts, onStartLesson, onStart
                 <button
                   key={lesson.id}
                   className={`tile${isDone ? ' done' : ''}${isNext ? ' next' : ''}`}
-                  disabled={locked || noHearts}
+                  disabled={locked}
                   onClick={() => onStartLesson(lesson.id)}
                 >
                   <span className="tile-mark" aria-hidden="true">

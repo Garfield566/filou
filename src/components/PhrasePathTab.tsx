@@ -7,13 +7,12 @@ import type { Course } from '../types';
 interface Props {
   course: Course;
   progress: Progress;
-  noHearts: boolean;
   onStartLesson: (lessonId: string) => void;
   onStartChallenge: (challengeId: string) => void;
 }
 
 /** How a sentence is built, as long paths: one per subject, lessons unlocked one after the other, and challenges. */
-export function PhrasePathTab({ course, progress, noHearts, onStartLesson, onStartChallenge }: Props) {
+export function PhrasePathTab({ course, progress, onStartLesson, onStartChallenge }: Props) {
   const tracks = phraseTracks(course);
   const [trackId, setTrackId] = useRemembered(`phrases.track.${course.id}`, tracks[0]?.id);
   const [mode, setMode] = useRemembered<'learn' | 'practise'>('phrases.mode', 'learn');
@@ -96,7 +95,7 @@ export function PhrasePathTab({ course, progress, noHearts, onStartLesson, onSta
                 <button
                   key={challenge.id}
                   className={`tile${isDone ? ' done' : ''}${challenge === nextChallenge ? ' next' : ''}`}
-                  disabled={!opened || noHearts}
+                  disabled={!opened}
                   onClick={() => onStartChallenge(challenge.id)}
                 >
                   <span className="tile-mark" aria-hidden="true">
@@ -148,7 +147,7 @@ export function PhrasePathTab({ course, progress, noHearts, onStartLesson, onSta
                 <button
                   key={lesson.id}
                   className={`tile${isDone ? ' done' : ''}${index === nextIndex ? ' next' : ''}`}
-                  disabled={locked || noHearts}
+                  disabled={locked}
                   onClick={() => onStartLesson(lesson.id)}
                 >
                   <span className="tile-mark" aria-hidden="true">

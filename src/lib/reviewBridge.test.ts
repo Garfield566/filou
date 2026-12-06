@@ -17,17 +17,18 @@ const lesson = lessonsOf(course).find(
 )!;
 const rule = ruleItemIds(course, lesson.id);
 
-/** Hearts low and old enough for any refill to show, outside test mode. */
+/** A learner outside test mode, with every item already seen. */
 function player(): Progress {
   const memory = Object.fromEntries([wordA, wordB, ...rule].map((id) => [id, { halfLifeDays: 4, lastSeen: start }]));
-  return { ...initialProgress(start), hearts: 2, testMode: false, memory };
+  return { ...initialProgress(start), testMode: false, memory };
 }
 
 function play(events: ReviewEvent[]): Progress {
   const before = player();
   const after = applyReviewEvents(course, before, events, now);
-  expect(after.hearts).toBe(before.hearts);
-  expect(after.heartsUpdatedAt).toBe(before.heartsUpdatedAt);
+  const { memory: _after, ...rest } = after;
+  const { memory: _before, ...expected } = before;
+  expect(rest).toEqual(expected);
   return after;
 }
 

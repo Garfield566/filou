@@ -8,12 +8,10 @@ import { SessionScreen } from './components/SessionScreen';
 import { courseById } from './data/courses';
 import { stopAudio } from './lib/audio';
 import {
-  MAX_HEARTS,
   completeSession,
   initialProgress,
   loadProgress,
   recordAnswer,
-  refillHearts,
   saveProgress,
 } from './lib/progress';
 import { buildConjugationDrill } from './lib/conjugation';
@@ -33,7 +31,7 @@ interface ActiveSession {
 }
 
 export function App() {
-  const [progress, setProgress] = useState(() => refillHearts(loadProgress(Date.now()), Date.now()));
+  const [progress, setProgress] = useState(() => loadProgress(Date.now()));
   const [session, setSession] = useState<ActiveSession | null>(null);
   const [showReference, setShowReference] = useState(false);
   const [referenceTab, setReferenceTab] = useState<ReferenceTab>('rules');
@@ -42,11 +40,6 @@ export function App() {
   const [showBackup, setShowBackup] = useState(false);
 
   useEffect(() => saveProgress(progress), [progress]);
-
-  useEffect(() => {
-    const timer = setInterval(() => setProgress((p) => refillHearts(p, Date.now())), 30_000);
-    return () => clearInterval(timer);
-  }, []);
 
   const readingWords = progress.readingWords[progress.activeCourse];
   const course = useMemo(() => withReadingWords(courseById(progress.activeCourse), readingWords), [progress.activeCourse, readingWords]);
@@ -119,7 +112,6 @@ export function App() {
         key={session.id}
         course={course}
         steps={session.steps}
-        hearts={progress.testMode ? MAX_HEARTS : progress.hearts}
         onAnswer={(itemIds, correct) => setProgress((p) => recordAnswer(p, itemIds, correct, Date.now()))}
         onComplete={(perfect) => {
           const result = completeSession(progress, session.lessonId, perfect, Date.now());
