@@ -118,17 +118,28 @@ function grammarExercise(item: Item, strong: boolean, rng: Rng): Exercise {
         why: note(question.fr),
         strict: true,
       };
-    case 'transform':
+    case 'transform': {
+      // Built from its words, never typed whole: the words of the source the answer drops are the wrong ones.
+      const words = tokenize(question.answers[0]);
+      const taken = new Set(words.map((word) => normalize(word)));
+      const decoys = tokenize(question.source).filter((word) => {
+        const key = normalize(word);
+        if (taken.has(key)) return false;
+        taken.add(key);
+        return true;
+      });
       return {
         ...common,
-        kind: 'type',
+        kind: 'arrange',
         prompt: question.instruction,
         shown: question.source,
+        shownIsTarget: false,
         autoplay: false,
+        bank: shuffle([...words, ...decoys], rng),
         answers: question.answers,
         why: note(question.fr),
-        strict: true,
       };
+    }
     case 'order':
       return {
         ...common,
@@ -232,7 +243,7 @@ function bankWords(answer: string, pool: string[], count: number, rng: Rng): str
   return shuffle([...answerWords, ...distractors], rng);
 }
 
-type SentenceMode = 'build' | 'listenBuild' | 'toFrench' | 'write' | 'dictation';
+type SentenceMode = 'build' | 'listenBuild' | 'toFrench' | 'write';
 
 function sentenceExercise(
   course: Course,
@@ -287,8 +298,6 @@ function sentenceExercise(
         autoplay: false,
         answers,
       };
-    case 'dictation':
-      return { ...common, kind: 'type', prompt: 'Écris ce que tu entends', autoplay: true, answers };
   }
 }
 
@@ -314,7 +323,7 @@ function reviewExercise(
   }
   if (halfLife < WEAK_HALF_LIFE) return sentenceExercise(course, item, 'toFrench', pool, rng);
   if (halfLife < STRONG_HALF_LIFE) return sentenceExercise(course, item, 'listenBuild', pool, rng);
-  return sentenceExercise(course, item, rng() < 0.5 ? 'build' : 'dictation', pool, rng);
+  return sentenceExercise(course, item, rng() < 0.5 ? 'build' : 'listenBuild', pool, rng);
 }
 
 function firstRun(course: Course, unit: Unit, lesson: VocabLesson, rng: Rng): Exercise[] {
@@ -339,7 +348,7 @@ function firstRun(course: Course, unit: Unit, lesson: VocabLesson, rng: Rng): Ex
     }
   }
 
-  const modes: SentenceMode[] = ['build', 'listenBuild', 'toFrench', 'build', 'listenBuild', 'dictation'];
+  const modes: SentenceMode[] = ['build', 'listenBuild', 'toFrench', 'build', 'listenBuild', 'build'];
   sentences.forEach((item, index) => {
     steps.push(sentenceExercise(course, item, modes[index % modes.length], pool, rng));
   });

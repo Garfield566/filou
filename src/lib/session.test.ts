@@ -4,6 +4,7 @@ import type { Exercise } from '../types';
 import { grade, normalize, tokenize } from './grade';
 import { remember, type Memory } from './memory';
 import { buildLesson, buildReview, dueItems, itemsOfCourse } from './session';
+import { bankItems, buildBankSession } from './wordBank';
 
 const DAY = 24 * 60 * 60 * 1000;
 const now = new Date(2026, 2, 10, 12).getTime();
@@ -96,5 +97,36 @@ describe.each(courses.map((course) => [course.label, course] as const))('%s sess
     const memory = { [item.id]: remember(undefined, true, now) };
     expect(dueItems(course, memory, now)).toEqual([]);
     expect(dueItems(course, memory, now + 2 * DAY).map((due) => due.id)).toEqual([item.id]);
+  });
+});
+
+describe.each(courses.map((course) => [course.label, course] as const))('%s: no whole sentence to type', (_, course) => {
+  it('builds every sentence from its words, in lessons and in reviews, at every level', () => {
+    const items = [...itemsOfCourse(course), ...bankItems(course)];
+    const steps: Exercise[] = [];
+    for (const halfLifeDays of [0.5, 3, 30]) {
+      const memory: Memory = Object.fromEntries(items.map((item) => [item.id, { halfLifeDays, lastSeen: now - 60 * DAY }]));
+      for (let seed = 1; seed < 20; seed++) {
+        steps.push(...buildReview(course, memory, now, seeded(seed)), ...buildBankSession(course, memory, new Set(), now, seeded(seed)));
+      }
+      for (const unit of course.units) {
+        for (const lesson of unit.lessons) {
+          steps.push(...buildLesson(course, unit, lesson, false, memory, now, seeded(3)), ...buildLesson(course, unit, lesson, true, memory, now, seeded(4)));
+        }
+      }
+    }
+    for (const step of steps) {
+      if (step.kind !== 'type') continue;
+      // What is typed is a word, a form, a missing group or an expression: never a sentence.
+      expect(step.prompt).not.toBe('Écris ce que tu entends');
+      expect(step.answers[0], step.prompt).not.toMatch(/[.?!]$/);
+      expect(step.answers[0].split(' ').length, `${step.prompt}: ${step.answers[0]}`).toBeLessThanOrEqual(5);
+    }
+    const transforms = steps.filter((step) => 'itemIds' in step && items.find((item) => item.id === step.itemIds[0])?.question?.type === 'transform');
+    expect(transforms.length).toBeGreaterThan(0);
+    for (const step of transforms) {
+      expect(step.kind).toBe('arrange');
+      expectSolvable(step);
+    }
   });
 });

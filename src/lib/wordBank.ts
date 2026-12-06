@@ -121,20 +121,7 @@ function writeWord(course: Course, item: Item): Exercise {
   };
 }
 
-function dictation(item: Item, sentence: BankSentence): Exercise {
-  return {
-    kind: 'type',
-    itemIds: [item.id],
-    prompt: 'Écris ce que tu entends',
-    audio: sentence.text,
-    autoplay: true,
-    answers: [sentence.text],
-    why: `« ${sentence.fr} »`,
-    sentenceId: sentence.id,
-  };
-}
-
-/** Difficulty rises with memory: recognise the word, rebuild a sentence, then write it unaided. */
+/** Difficulty rises with memory: recognise the word, rebuild a sentence, then rebuild it by ear. */
 export function bankExercise(course: Course, item: Item, memory: Memory, hidden: Set<string>, rng: Rng = Math.random): Exercise {
   if (item.word!.context) return contextExercise(course, item, memory, rng);
   const halfLife = memory[item.id]?.halfLifeDays ?? 0;
@@ -142,7 +129,7 @@ export function bankExercise(course: Course, item: Item, memory: Memory, hidden:
   const sentence = sentences[Math.floor(rng() * sentences.length)];
   const firstOption = rng() < 0.5;
 
-  if (halfLife >= STRONG_HALF_LIFE) return firstOption || !sentence ? writeWord(course, item) : dictation(item, sentence);
+  if (halfLife >= STRONG_HALF_LIFE) return firstOption || !sentence ? writeWord(course, item) : buildSentence(course, item, sentence, true, rng);
   if (halfLife >= WEAK_HALF_LIFE) {
     return firstOption || !sentence ? produce(course, item, rng) : buildSentence(course, item, sentence, false, rng);
   }
